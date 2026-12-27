@@ -5,6 +5,7 @@ Le socle commun de Portalrush : ce qui sert à toutes les îles. Chaque île a s
 | Île | Dépôt |
 |---|---|
 | **Pierrâme**, l'île où les pierres respirent | [Portalrush-pierrame](https://github.com/Alex-meta-strategist/Portalrush-pierrame) |
+| **Vallée des Golems**, où les pierres gravées se souviennent | [Portalrush-golems](https://github.com/Alex-meta-strategist/Portalrush-golems) |
 
 ## Ce qu'il y a ici
 
