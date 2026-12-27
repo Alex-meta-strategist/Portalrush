@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "arrivee": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "function": "portalrush:bienvenue"
+  }
+}

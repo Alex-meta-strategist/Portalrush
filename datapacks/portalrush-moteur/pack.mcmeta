@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Portalrush : moteur des monstres (animations, déplacements, blessures)",
+    "min_format": 107,
+    "max_format": 9999
+  }
+}
