@@ -1,0 +1,10233 @@
+{
+"categories": [
+"Tout",
+"Armes",
+"Armures",
+"Outils",
+"Consommables",
+"Ressources",
+"Blocs"
+],
+"objets": {
+"abandoned_camp_map": {
+"n": "Carte de camp abandonné",
+"c": 3,
+"img": "item/abandoned_camp_map",
+"etages": 1
+},
+"acacia_boat": {
+"n": "Bateau en acacia",
+"c": 3,
+"img": "item/acacia_boat",
+"etages": 1
+},
+"acacia_button": {
+"n": "Bouton en acacia",
+"c": 6,
+"img": "block/acacia_planks",
+"etages": 1
+},
+"acacia_chest_boat": {
+"n": "Bateau de stockage en acacia",
+"c": 3,
+"img": "item/acacia_chest_boat",
+"etages": 1
+},
+"acacia_door": {
+"n": "Porte en acacia",
+"c": 6,
+"img": "item/acacia_door",
+"etages": 1
+},
+"acacia_fence": {
+"n": "Barrière en acacia",
+"c": 6,
+"img": "block/acacia_planks",
+"etages": 1
+},
+"acacia_fence_gate": {
+"n": "Portillon en acacia",
+"c": 6,
+"img": "block/acacia_planks",
+"etages": 1
+},
+"acacia_hanging_sign": {
+"n": "Pancarte suspendue en acacia",
+"c": 6,
+"img": "item/acacia_hanging_sign",
+"etages": 1
+},
+"acacia_leaves": {
+"n": "Feuilles d'acacia",
+"c": 6,
+"img": "block/acacia_leaves",
+"etages": 1
+},
+"acacia_log": {
+"n": "Bûche d'acacia",
+"c": 6,
+"img": "block/acacia_log",
+"etages": 1
+},
+"acacia_planks": {
+"n": "Planches d'acacia",
+"c": 6,
+"img": "block/acacia_planks",
+"etages": 1
+},
+"acacia_pressure_plate": {
+"n": "Plaque de pression en acacia",
+"c": 6,
+"img": "block/acacia_planks",
+"etages": 1
+},
+"acacia_sapling": {
+"n": "Pousse d'acacia",
+"c": 6,
+"img": "block/acacia_sapling",
+"etages": 1
+},
+"acacia_shelf": {
+"n": "Étagère en acacia",
+"c": 6,
+"img": "block/stripped_acacia_log",
+"etages": 1
+},
+"acacia_sign": {
+"n": "Pancarte en acacia",
+"c": 6,
+"img": "item/acacia_sign",
+"etages": 1
+},
+"acacia_slab": {
+"n": "Dalle en acacia",
+"c": 6,
+"img": "block/acacia_planks",
+"etages": 1
+},
+"acacia_stairs": {
+"n": "Escalier en acacia",
+"c": 6,
+"img": "block/acacia_planks",
+"etages": 1
+},
+"acacia_trapdoor": {
+"n": "Trappe en acacia",
+"c": 6,
+"img": "block/acacia_trapdoor",
+"etages": 1
+},
+"acacia_wood": {
+"n": "Bois d'acacia",
+"c": 6,
+"img": "block/acacia_log",
+"etages": 1
+},
+"activator_rail": {
+"n": "Rails déclencheurs",
+"c": 6,
+"img": "block/activator_rail",
+"etages": 1
+},
+"allay_spawn_egg": {
+"n": "Oeuf d'apparition d'Allay",
+"c": 5,
+"img": "item/allay_spawn_egg",
+"etages": 1
+},
+"allium": {
+"n": "Allium",
+"c": 6,
+"img": "block/allium",
+"etages": 1
+},
+"amethyst_block": {
+"n": "Bloc d'améthyste",
+"c": 6,
+"img": "block/amethyst_block",
+"etages": 1
+},
+"amethyst_cluster": {
+"n": "Amas d'améthyste",
+"c": 6,
+"img": "block/amethyst_cluster",
+"etages": 1
+},
+"amethyst_shard": {
+"n": "Éclat d'améthyste",
+"c": 5,
+"img": "item/amethyst_shard",
+"etages": 1
+},
+"ancient_debris": {
+"n": "Débris antiques",
+"c": 5,
+"img": "block/ancient_debris_side",
+"etages": 1
+},
+"andesite": {
+"n": "Andésite",
+"c": 6,
+"img": "block/andesite",
+"etages": 1
+},
+"andesite_slab": {
+"n": "Dalle d'andésite",
+"c": 6,
+"img": "block/andesite",
+"etages": 1
+},
+"andesite_stairs": {
+"n": "Escalier en andésite",
+"c": 6,
+"img": "block/andesite",
+"etages": 1
+},
+"andesite_wall": {
+"n": "Muret d'andésite",
+"c": 6,
+"img": "block/andesite",
+"etages": 1
+},
+"angler_pottery_sherd": {
+"n": "Tesson de poterie de pêcheur",
+"c": 5,
+"img": "item/angler_pottery_sherd",
+"etages": 1
+},
+"anvil": {
+"n": "Enclume",
+"c": 6,
+"img": "block/anvil_top",
+"etages": 1
+},
+"apple": {
+"n": "Pomme",
+"c": 4,
+"img": "item/apple",
+"etages": 1
+},
+"archer_pottery_sherd": {
+"n": "Tesson de poterie d'archer",
+"c": 5,
+"img": "item/archer_pottery_sherd",
+"etages": 1
+},
+"armadillo_scute": {
+"n": "Écaille de tatou",
+"c": 5,
+"img": "item/armadillo_scute",
+"etages": 1
+},
+"armadillo_spawn_egg": {
+"n": "Oeuf d'apparition de tatou",
+"c": 5,
+"img": "item/armadillo_spawn_egg",
+"etages": 1
+},
+"armor_stand": {
+"n": "Porte-armure",
+"c": 5,
+"img": "item/armor_stand",
+"etages": 1
+},
+"arms_up_pottery_sherd": {
+"n": "Tesson de poterie de figure",
+"c": 5,
+"img": "item/arms_up_pottery_sherd",
+"etages": 1
+},
+"arrow": {
+"n": "Flèche",
+"c": 1,
+"img": "item/arrow",
+"etages": 1
+},
+"axolotl_bucket": {
+"n": "Axolotl dans un seau",
+"c": 3,
+"img": "item/axolotl_bucket",
+"etages": 1
+},
+"axolotl_spawn_egg": {
+"n": "Oeuf d'apparition d'axolotl",
+"c": 5,
+"img": "item/axolotl_spawn_egg",
+"etages": 1
+},
+"azalea": {
+"n": "Azalée",
+"c": 6,
+"img": "block/azalea_plant",
+"etages": 1
+},
+"azalea_leaves": {
+"n": "Feuilles d'azalée",
+"c": 6,
+"img": "block/azalea_leaves",
+"etages": 1
+},
+"azure_bluet": {
+"n": "Houstonie bleue",
+"c": 6,
+"img": "block/azure_bluet",
+"etages": 1
+},
+"baked_potato": {
+"n": "Pomme de terre cuite",
+"c": 4,
+"img": "item/baked_potato",
+"etages": 1
+},
+"bamboo": {
+"n": "Bambou",
+"c": 6,
+"img": "item/bamboo",
+"etages": 1
+},
+"bamboo_block": {
+"n": "Bloc de bambou",
+"c": 6,
+"img": "block/bamboo_block",
+"etages": 1
+},
+"bamboo_button": {
+"n": "Bouton en bambou",
+"c": 6,
+"img": "block/bamboo_planks",
+"etages": 1
+},
+"bamboo_chest_raft": {
+"n": "Radeau de stockage en bambou",
+"c": 3,
+"img": "item/bamboo_chest_raft",
+"etages": 1
+},
+"bamboo_door": {
+"n": "Porte en bambou",
+"c": 6,
+"img": "item/bamboo_door",
+"etages": 1
+},
+"bamboo_fence": {
+"n": "Barrière en bambou",
+"c": 6,
+"img": "block/bamboo_fence",
+"etages": 1
+},
+"bamboo_fence_gate": {
+"n": "Portillon en bambou",
+"c": 6,
+"img": "block/bamboo_fence_gate",
+"etages": 1
+},
+"bamboo_hanging_sign": {
+"n": "Pancarte suspendue en bambou",
+"c": 6,
+"img": "item/bamboo_hanging_sign",
+"etages": 1
+},
+"bamboo_mosaic": {
+"n": "Mosaïque de bambou",
+"c": 6,
+"img": "block/bamboo_mosaic",
+"etages": 1
+},
+"bamboo_mosaic_slab": {
+"n": "Dalle de mosaïque de bambou",
+"c": 6,
+"img": "block/bamboo_mosaic",
+"etages": 1
+},
+"bamboo_mosaic_stairs": {
+"n": "Escalier en mosaïque de bambou",
+"c": 6,
+"img": "block/bamboo_mosaic",
+"etages": 1
+},
+"bamboo_planks": {
+"n": "Planches de bambou",
+"c": 6,
+"img": "block/bamboo_planks",
+"etages": 1
+},
+"bamboo_pressure_plate": {
+"n": "Plaque de pression en bambou",
+"c": 6,
+"img": "block/bamboo_planks",
+"etages": 1
+},
+"bamboo_raft": {
+"n": "Radeau en bambou",
+"c": 3,
+"img": "item/bamboo_raft",
+"etages": 1
+},
+"bamboo_shelf": {
+"n": "Étagère en bambou",
+"c": 6,
+"img": "block/stripped_bamboo_block",
+"etages": 1
+},
+"bamboo_sign": {
+"n": "Pancarte en bambou",
+"c": 6,
+"img": "item/bamboo_sign",
+"etages": 1
+},
+"bamboo_slab": {
+"n": "Dalle en bambou",
+"c": 6,
+"img": "block/bamboo_planks",
+"etages": 1
+},
+"bamboo_stairs": {
+"n": "Escalier en bambou",
+"c": 6,
+"img": "block/bamboo_planks",
+"etages": 1
+},
+"bamboo_trapdoor": {
+"n": "Trappe en bambou",
+"c": 6,
+"img": "block/bamboo_trapdoor",
+"etages": 1
+},
+"barrel": {
+"n": "Tonneau",
+"c": 6,
+"img": "block/barrel_side",
+"etages": 1
+},
+"barrier": {
+"n": "Barrière invisible",
+"c": 6,
+"img": "item/barrier",
+"etages": 1
+},
+"basalt": {
+"n": "Basalte",
+"c": 6,
+"img": "block/basalt_side",
+"etages": 1
+},
+"bat_spawn_egg": {
+"n": "Oeuf d'apparition de chauve-souris",
+"c": 5,
+"img": "item/bat_spawn_egg",
+"etages": 1
+},
+"beacon": {
+"n": "Balise",
+"c": 6,
+"img": "block/glass",
+"etages": 1
+},
+"bedrock": {
+"n": "Bedrock",
+"c": 6,
+"img": "block/bedrock",
+"etages": 1
+},
+"bee_nest": {
+"n": "Nid d'abeilles",
+"c": 6,
+"img": "block/bee_nest_front",
+"etages": 1
+},
+"bee_spawn_egg": {
+"n": "Oeuf d'apparition d'abeille",
+"c": 5,
+"img": "item/bee_spawn_egg",
+"etages": 1
+},
+"beef": {
+"n": "Boeuf cru",
+"c": 4,
+"img": "item/beef",
+"etages": 1
+},
+"beehive": {
+"n": "Ruche",
+"c": 6,
+"img": "block/beehive_front",
+"etages": 1
+},
+"beetroot": {
+"n": "Betterave",
+"c": 4,
+"img": "item/beetroot",
+"etages": 1
+},
+"beetroot_seeds": {
+"n": "Graines de betterave",
+"c": 5,
+"img": "item/beetroot_seeds",
+"etages": 1
+},
+"beetroot_soup": {
+"n": "Soupe de betteraves",
+"c": 4,
+"img": "item/beetroot_soup",
+"etages": 1
+},
+"bell": {
+"n": "Cloche",
+"c": 6,
+"img": "item/bell",
+"etages": 1
+},
+"big_dripleaf": {
+"n": "Grande foliogoutte",
+"c": 6,
+"img": "block/big_dripleaf_side",
+"etages": 1
+},
+"birch_boat": {
+"n": "Bateau en bouleau",
+"c": 3,
+"img": "item/birch_boat",
+"etages": 1
+},
+"birch_button": {
+"n": "Bouton en bouleau",
+"c": 6,
+"img": "block/birch_planks",
+"etages": 1
+},
+"birch_chest_boat": {
+"n": "Bateau de stockage en bouleau",
+"c": 3,
+"img": "item/birch_chest_boat",
+"etages": 1
+},
+"birch_door": {
+"n": "Porte en bouleau",
+"c": 6,
+"img": "item/birch_door",
+"etages": 1
+},
+"birch_fence": {
+"n": "Barrière en bouleau",
+"c": 6,
+"img": "block/birch_planks",
+"etages": 1
+},
+"birch_fence_gate": {
+"n": "Portillon en bouleau",
+"c": 6,
+"img": "block/birch_planks",
+"etages": 1
+},
+"birch_hanging_sign": {
+"n": "Pancarte suspendue en bouleau",
+"c": 6,
+"img": "item/birch_hanging_sign",
+"etages": 1
+},
+"birch_leaves": {
+"n": "Feuilles de bouleau",
+"c": 6,
+"img": "block/birch_leaves",
+"etages": 1
+},
+"birch_log": {
+"n": "Bûche de bouleau",
+"c": 6,
+"img": "block/birch_log",
+"etages": 1
+},
+"birch_planks": {
+"n": "Planches de bouleau",
+"c": 6,
+"img": "block/birch_planks",
+"etages": 1
+},
+"birch_pressure_plate": {
+"n": "Plaque de pression en bouleau",
+"c": 6,
+"img": "block/birch_planks",
+"etages": 1
+},
+"birch_sapling": {
+"n": "Pousse de bouleau",
+"c": 6,
+"img": "block/birch_sapling",
+"etages": 1
+},
+"birch_shelf": {
+"n": "Étagère en bouleau",
+"c": 6,
+"img": "block/stripped_birch_log",
+"etages": 1
+},
+"birch_sign": {
+"n": "Pancarte en bouleau",
+"c": 6,
+"img": "item/birch_sign",
+"etages": 1
+},
+"birch_slab": {
+"n": "Dalle en bouleau",
+"c": 6,
+"img": "block/birch_planks",
+"etages": 1
+},
+"birch_stairs": {
+"n": "Escalier en bouleau",
+"c": 6,
+"img": "block/birch_planks",
+"etages": 1
+},
+"birch_trapdoor": {
+"n": "Trappe en bouleau",
+"c": 6,
+"img": "block/birch_trapdoor",
+"etages": 1
+},
+"birch_wood": {
+"n": "Bois de bouleau",
+"c": 6,
+"img": "block/birch_log",
+"etages": 1
+},
+"black_banner": {
+"n": "Bannière noire",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"black_bed": {
+"n": "Lit noir",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"black_bundle": {
+"n": "Sac noir",
+"c": 3,
+"img": "item/black_bundle",
+"etages": 1
+},
+"black_candle": {
+"n": "Bougie noire",
+"c": 6,
+"img": "item/black_candle",
+"etages": 1
+},
+"black_carpet": {
+"n": "Tapis noir",
+"c": 6,
+"img": "block/black_wool",
+"etages": 1
+},
+"black_concrete": {
+"n": "Béton noir",
+"c": 6,
+"img": "block/black_concrete",
+"etages": 1
+},
+"black_concrete_powder": {
+"n": "Béton noir en poudre",
+"c": 6,
+"img": "block/black_concrete_powder",
+"etages": 1
+},
+"black_concrete_slab": {
+"n": "Dalle de béton noir",
+"c": 6,
+"img": "block/black_concrete",
+"etages": 1
+},
+"black_concrete_stairs": {
+"n": "Escalier en béton noir",
+"c": 6,
+"img": "block/black_concrete",
+"etages": 1
+},
+"black_cushion": {
+"n": "Coussin noir",
+"c": 5,
+"img": "item/black_cushion",
+"etages": 1
+},
+"black_dye": {
+"n": "Teinture noire",
+"c": 5,
+"img": "item/black_dye",
+"etages": 1
+},
+"black_glazed_terracotta": {
+"n": "Terre cuite émaillée noire",
+"c": 6,
+"img": "block/black_glazed_terracotta",
+"etages": 1
+},
+"black_harness": {
+"n": "Harnais noir",
+"c": 2,
+"img": "item/black_harness",
+"etages": 1
+},
+"black_shulker_box": {
+"n": "Boîte de Shulker noire",
+"c": 6,
+"img": "block/black_shulker_box",
+"etages": 1
+},
+"black_stained_glass": {
+"n": "Verre noir",
+"c": 6,
+"img": "block/black_stained_glass",
+"etages": 1
+},
+"black_stained_glass_pane": {
+"n": "Vitre noire",
+"c": 6,
+"img": "block/black_stained_glass",
+"etages": 1
+},
+"black_terracotta": {
+"n": "Terre cuite noire",
+"c": 6,
+"img": "block/black_terracotta",
+"etages": 1
+},
+"black_wool": {
+"n": "Laine noire",
+"c": 6,
+"img": "block/black_wool",
+"etages": 1
+},
+"black_wool_slab": {
+"n": "Dalle de laine noire",
+"c": 6,
+"img": "block/black_wool",
+"etages": 1
+},
+"black_wool_stairs": {
+"n": "Escalier en laine noire",
+"c": 6,
+"img": "block/black_wool",
+"etages": 1
+},
+"blackstone": {
+"n": "Roche noire",
+"c": 6,
+"img": "block/blackstone",
+"etages": 1
+},
+"blackstone_slab": {
+"n": "Dalle de roche noire",
+"c": 6,
+"img": "block/blackstone",
+"etages": 1
+},
+"blackstone_stairs": {
+"n": "Escalier en roche noire",
+"c": 6,
+"img": "block/blackstone",
+"etages": 1
+},
+"blackstone_wall": {
+"n": "Muret de roche noire",
+"c": 6,
+"img": "block/blackstone",
+"etages": 1
+},
+"blade_pottery_sherd": {
+"n": "Tesson de poterie de lame",
+"c": 5,
+"img": "item/blade_pottery_sherd",
+"etages": 1
+},
+"blast_furnace": {
+"n": "Haut fourneau",
+"c": 6,
+"img": "block/blast_furnace_front",
+"etages": 1
+},
+"blaze_powder": {
+"n": "Poudre de Blaze",
+"c": 5,
+"img": "item/blaze_powder",
+"etages": 1
+},
+"blaze_rod": {
+"n": "Bâton de Blaze",
+"c": 5,
+"img": "item/blaze_rod",
+"etages": 1
+},
+"blaze_spawn_egg": {
+"n": "Oeuf d'apparition de Blaze",
+"c": 5,
+"img": "item/blaze_spawn_egg",
+"etages": 1
+},
+"blue_banner": {
+"n": "Bannière bleue",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"blue_bed": {
+"n": "Lit bleu",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"blue_bundle": {
+"n": "Sac bleu",
+"c": 3,
+"img": "item/blue_bundle",
+"etages": 1
+},
+"blue_candle": {
+"n": "Bougie bleue",
+"c": 6,
+"img": "item/blue_candle",
+"etages": 1
+},
+"blue_carpet": {
+"n": "Tapis bleu",
+"c": 6,
+"img": "block/blue_wool",
+"etages": 1
+},
+"blue_concrete": {
+"n": "Béton bleu",
+"c": 6,
+"img": "block/blue_concrete",
+"etages": 1
+},
+"blue_concrete_powder": {
+"n": "Béton bleu en poudre",
+"c": 6,
+"img": "block/blue_concrete_powder",
+"etages": 1
+},
+"blue_concrete_slab": {
+"n": "Dalle de béton bleu",
+"c": 6,
+"img": "block/blue_concrete",
+"etages": 1
+},
+"blue_concrete_stairs": {
+"n": "Escalier en béton bleu",
+"c": 6,
+"img": "block/blue_concrete",
+"etages": 1
+},
+"blue_cushion": {
+"n": "Coussin bleu",
+"c": 5,
+"img": "item/blue_cushion",
+"etages": 1
+},
+"blue_dye": {
+"n": "Teinture bleue",
+"c": 5,
+"img": "item/blue_dye",
+"etages": 1
+},
+"blue_egg": {
+"n": "Oeuf bleu",
+"c": 5,
+"img": "item/blue_egg",
+"etages": 1
+},
+"blue_glazed_terracotta": {
+"n": "Terre cuite émaillée bleue",
+"c": 6,
+"img": "block/blue_glazed_terracotta",
+"etages": 1
+},
+"blue_harness": {
+"n": "Harnais bleu",
+"c": 2,
+"img": "item/blue_harness",
+"etages": 1
+},
+"blue_ice": {
+"n": "Glace bleue",
+"c": 6,
+"img": "block/blue_ice",
+"etages": 1
+},
+"blue_orchid": {
+"n": "Orchidée bleue",
+"c": 6,
+"img": "block/blue_orchid",
+"etages": 1
+},
+"blue_shulker_box": {
+"n": "Boîte de Shulker bleue",
+"c": 6,
+"img": "block/blue_shulker_box",
+"etages": 1
+},
+"blue_stained_glass": {
+"n": "Verre bleu",
+"c": 6,
+"img": "block/blue_stained_glass",
+"etages": 1
+},
+"blue_stained_glass_pane": {
+"n": "Vitre bleue",
+"c": 6,
+"img": "block/blue_stained_glass",
+"etages": 1
+},
+"blue_terracotta": {
+"n": "Terre cuite bleue",
+"c": 6,
+"img": "block/blue_terracotta",
+"etages": 1
+},
+"blue_wool": {
+"n": "Laine bleue",
+"c": 6,
+"img": "block/blue_wool",
+"etages": 1
+},
+"blue_wool_slab": {
+"n": "Dalle de laine bleue",
+"c": 6,
+"img": "block/blue_wool",
+"etages": 1
+},
+"blue_wool_stairs": {
+"n": "Escalier en laine bleue",
+"c": 6,
+"img": "block/blue_wool",
+"etages": 1
+},
+"bogged_spawn_egg": {
+"n": "Oeuf d'apparition d'embourbé",
+"c": 5,
+"img": "item/bogged_spawn_egg",
+"etages": 1
+},
+"bolt_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/bolt_armor_trim_smithing_template",
+"etages": 1
+},
+"bone": {
+"n": "Os",
+"c": 5,
+"img": "item/bone",
+"etages": 1
+},
+"bone_block": {
+"n": "Bloc d'os",
+"c": 6,
+"img": "block/bone_block_side",
+"etages": 1
+},
+"bone_meal": {
+"n": "Poudre d'os",
+"c": 5,
+"img": "item/bone_meal",
+"etages": 1
+},
+"book": {
+"n": "Livre",
+"c": 5,
+"img": "item/book",
+"etages": 1
+},
+"bookshelf": {
+"n": "Bibliothèque",
+"c": 6,
+"img": "block/bookshelf",
+"etages": 1
+},
+"bordure_indented_banner_pattern": {
+"n": "Motif de bordure cannelée pour bannière",
+"c": 5,
+"img": "item/bordure_indented_banner_pattern",
+"etages": 1
+},
+"bow": {
+"n": "Arc",
+"c": 1,
+"img": "item/bow",
+"etages": 1
+},
+"bowl": {
+"n": "Bol",
+"c": 5,
+"img": "item/bowl",
+"etages": 1
+},
+"brain_coral": {
+"n": "Corail cerveau",
+"c": 6,
+"img": "block/brain_coral",
+"etages": 1
+},
+"brain_coral_block": {
+"n": "Bloc de corail cerveau",
+"c": 6,
+"img": "block/brain_coral_block",
+"etages": 1
+},
+"brain_coral_fan": {
+"n": "Gorgone de corail cerveau",
+"c": 6,
+"img": "block/brain_coral_fan",
+"etages": 1
+},
+"bread": {
+"n": "Pain",
+"c": 4,
+"img": "item/bread",
+"etages": 1
+},
+"breeze_rod": {
+"n": "Bâton de Breeze",
+"c": 5,
+"img": "item/breeze_rod",
+"etages": 1
+},
+"breeze_spawn_egg": {
+"n": "Oeuf d'apparition de Breeze",
+"c": 5,
+"img": "item/breeze_spawn_egg",
+"etages": 1
+},
+"brewer_pottery_sherd": {
+"n": "Tesson de poterie d'alchimiste",
+"c": 5,
+"img": "item/brewer_pottery_sherd",
+"etages": 1
+},
+"brewing_stand": {
+"n": "Alambic",
+"c": 6,
+"img": "item/brewing_stand",
+"etages": 1
+},
+"brick": {
+"n": "Brique",
+"c": 5,
+"img": "item/brick",
+"etages": 1
+},
+"brick_slab": {
+"n": "Dalle de briques",
+"c": 6,
+"img": "block/bricks",
+"etages": 1
+},
+"brick_stairs": {
+"n": "Escalier en briques",
+"c": 6,
+"img": "block/bricks",
+"etages": 1
+},
+"brick_wall": {
+"n": "Muret de briques",
+"c": 6,
+"img": "block/bricks",
+"etages": 1
+},
+"bricks": {
+"n": "Briques",
+"c": 6,
+"img": "block/bricks",
+"etages": 1
+},
+"brittle_ice": {
+"n": "Glace fragile",
+"c": 6,
+"img": "block/brittle_ice_0",
+"etages": 1
+},
+"brown_banner": {
+"n": "Bannière marron",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"brown_bed": {
+"n": "Lit marron",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"brown_bundle": {
+"n": "Sac marron",
+"c": 3,
+"img": "item/brown_bundle",
+"etages": 1
+},
+"brown_candle": {
+"n": "Bougie marron",
+"c": 6,
+"img": "item/brown_candle",
+"etages": 1
+},
+"brown_carpet": {
+"n": "Tapis marron",
+"c": 6,
+"img": "block/brown_wool",
+"etages": 1
+},
+"brown_concrete": {
+"n": "Béton marron",
+"c": 6,
+"img": "block/brown_concrete",
+"etages": 1
+},
+"brown_concrete_powder": {
+"n": "Béton marron en poudre",
+"c": 6,
+"img": "block/brown_concrete_powder",
+"etages": 1
+},
+"brown_concrete_slab": {
+"n": "Dalle de béton marron",
+"c": 6,
+"img": "block/brown_concrete",
+"etages": 1
+},
+"brown_concrete_stairs": {
+"n": "Escalier en béton marron",
+"c": 6,
+"img": "block/brown_concrete",
+"etages": 1
+},
+"brown_cushion": {
+"n": "Coussin marron",
+"c": 5,
+"img": "item/brown_cushion",
+"etages": 1
+},
+"brown_dye": {
+"n": "Teinture marron",
+"c": 5,
+"img": "item/brown_dye",
+"etages": 1
+},
+"brown_egg": {
+"n": "Oeuf brun",
+"c": 5,
+"img": "item/brown_egg",
+"etages": 1
+},
+"brown_glazed_terracotta": {
+"n": "Terre cuite émaillée marron",
+"c": 6,
+"img": "block/brown_glazed_terracotta",
+"etages": 1
+},
+"brown_harness": {
+"n": "Harnais marron",
+"c": 2,
+"img": "item/brown_harness",
+"etages": 1
+},
+"brown_mushroom": {
+"n": "Champignon brun",
+"c": 6,
+"img": "block/brown_mushroom",
+"etages": 1
+},
+"brown_mushroom_block": {
+"n": "Bloc de champignon brun",
+"c": 6,
+"img": "block/brown_mushroom_block",
+"etages": 1
+},
+"brown_shulker_box": {
+"n": "Boîte de Shulker marron",
+"c": 6,
+"img": "block/brown_shulker_box",
+"etages": 1
+},
+"brown_stained_glass": {
+"n": "Verre marron",
+"c": 6,
+"img": "block/brown_stained_glass",
+"etages": 1
+},
+"brown_stained_glass_pane": {
+"n": "Vitre marron",
+"c": 6,
+"img": "block/brown_stained_glass",
+"etages": 1
+},
+"brown_terracotta": {
+"n": "Terre cuite marron",
+"c": 6,
+"img": "block/brown_terracotta",
+"etages": 1
+},
+"brown_wool": {
+"n": "Laine marron",
+"c": 6,
+"img": "block/brown_wool",
+"etages": 1
+},
+"brown_wool_slab": {
+"n": "Dalle de laine marron",
+"c": 6,
+"img": "block/brown_wool",
+"etages": 1
+},
+"brown_wool_stairs": {
+"n": "Escalier en laine marron",
+"c": 6,
+"img": "block/brown_wool",
+"etages": 1
+},
+"brush": {
+"n": "Pinceau",
+"c": 3,
+"img": "item/brush",
+"etages": 1
+},
+"bubble_coral": {
+"n": "Corail bulles",
+"c": 6,
+"img": "block/bubble_coral",
+"etages": 1
+},
+"bubble_coral_block": {
+"n": "Bloc de corail bulles",
+"c": 6,
+"img": "block/bubble_coral_block",
+"etages": 1
+},
+"bubble_coral_fan": {
+"n": "Gorgone de corail bulles",
+"c": 6,
+"img": "block/bubble_coral_fan",
+"etages": 1
+},
+"bucket": {
+"n": "Seau",
+"c": 3,
+"img": "item/bucket",
+"etages": 1
+},
+"budding_amethyst": {
+"n": "Druse d'améthyste",
+"c": 6,
+"img": "block/budding_amethyst",
+"etages": 1
+},
+"bundle": {
+"n": "Sac",
+"c": 3,
+"img": "item/bundle",
+"etages": 1
+},
+"buried_ancient_city_map": {
+"n": "Carte d'ancienne cité souterraine",
+"c": 3,
+"img": "item/buried_ancient_city_map",
+"etages": 1
+},
+"buried_mineshaft_map": {
+"n": "Carte de puits de mine souterrain",
+"c": 3,
+"img": "item/buried_mineshaft_map",
+"etages": 1
+},
+"buried_treasure_map": {
+"n": "Carte au trésor",
+"c": 3,
+"img": "item/buried_treasure_map",
+"etages": 1
+},
+"buried_trial_chambers_map": {
+"n": "Carte de chambres des épreuves souterraines",
+"c": 3,
+"img": "item/buried_trial_chambers_map",
+"etages": 1
+},
+"burn_pottery_sherd": {
+"n": "Tesson de poterie de feu",
+"c": 5,
+"img": "item/burn_pottery_sherd",
+"etages": 1
+},
+"bush": {
+"n": "Buisson",
+"c": 6,
+"img": "block/bush",
+"etages": 1
+},
+"cactus": {
+"n": "Cactus",
+"c": 6,
+"img": "block/cactus_side",
+"etages": 1
+},
+"cactus_flower": {
+"n": "Fleur de cactus",
+"c": 6,
+"img": "block/cactus_flower",
+"etages": 1
+},
+"cake": {
+"n": "Gâteau",
+"c": 4,
+"img": "item/cake",
+"etages": 1
+},
+"calcite": {
+"n": "Calcite",
+"c": 6,
+"img": "block/calcite",
+"etages": 1
+},
+"calcite_pillar": {
+"n": "Pilier de calcite",
+"c": 6,
+"img": "block/calcite_pillar_side",
+"etages": 1
+},
+"calcite_slab": {
+"n": "Dalle de calcite",
+"c": 6,
+"img": "block/calcite",
+"etages": 1
+},
+"calcite_stairs": {
+"n": "Escalier en calcite",
+"c": 6,
+"img": "block/calcite",
+"etages": 1
+},
+"calcite_wall": {
+"n": "Muret de calcite",
+"c": 6,
+"img": "block/calcite",
+"etages": 1
+},
+"calibrated_sculk_sensor": {
+"n": "Capteur sculk calibré",
+"c": 6,
+"img": "block/sculk_sensor_side",
+"etages": 1
+},
+"camel_husk_spawn_egg": {
+"n": "Oeuf d'apparition de dromadaire momifié",
+"c": 5,
+"img": "item/camel_husk_spawn_egg",
+"etages": 1
+},
+"camel_spawn_egg": {
+"n": "Oeuf d'apparition de dromadaire",
+"c": 5,
+"img": "item/camel_spawn_egg",
+"etages": 1
+},
+"campfire": {
+"n": "Feu de camp",
+"c": 6,
+"img": "item/campfire",
+"etages": 1
+},
+"candle": {
+"n": "Bougie",
+"c": 6,
+"img": "item/candle",
+"etages": 1
+},
+"carrot": {
+"n": "Carotte",
+"c": 4,
+"img": "item/carrot",
+"etages": 1
+},
+"carrot_on_a_stick": {
+"n": "Carotte sur un bâton",
+"c": 3,
+"img": "item/carrot_on_a_stick",
+"etages": 1
+},
+"cartography_table": {
+"n": "Table de cartographie",
+"c": 6,
+"img": "block/cartography_table_side3",
+"etages": 1
+},
+"carved_pumpkin": {
+"n": "Citrouille sculptée",
+"c": 6,
+"img": "block/carved_pumpkin",
+"etages": 1
+},
+"cat_spawn_egg": {
+"n": "Oeuf d'apparition de chat",
+"c": 5,
+"img": "item/cat_spawn_egg",
+"etages": 1
+},
+"cauldron": {
+"n": "Chaudron",
+"c": 6,
+"img": "item/cauldron",
+"etages": 1
+},
+"cave_spider_spawn_egg": {
+"n": "Oeuf d'apparition d'araignée venimeuse",
+"c": 5,
+"img": "item/cave_spider_spawn_egg",
+"etages": 1
+},
+"chain_command_block": {
+"n": "Bloc de commande en chaîne",
+"c": 6,
+"img": "block/chain_command_block_front",
+"etages": 4
+},
+"chainmail_boots": {
+"n": "Bottes de mailles",
+"c": 2,
+"img": "item/chainmail_boots",
+"etages": 1
+},
+"chainmail_chestplate": {
+"n": "Cotte de mailles",
+"c": 2,
+"img": "item/chainmail_chestplate",
+"etages": 1
+},
+"chainmail_helmet": {
+"n": "Casque de mailles",
+"c": 2,
+"img": "item/chainmail_helmet",
+"etages": 1
+},
+"chainmail_leggings": {
+"n": "Jambières de mailles",
+"c": 2,
+"img": "item/chainmail_leggings",
+"etages": 1
+},
+"charcoal": {
+"n": "Charbon de bois",
+"c": 5,
+"img": "item/charcoal",
+"etages": 1
+},
+"cherry_boat": {
+"n": "Bateau en cerisier",
+"c": 3,
+"img": "item/cherry_boat",
+"etages": 1
+},
+"cherry_button": {
+"n": "Bouton en cerisier",
+"c": 6,
+"img": "block/cherry_planks",
+"etages": 1
+},
+"cherry_chest_boat": {
+"n": "Bateau de stockage en cerisier",
+"c": 3,
+"img": "item/cherry_chest_boat",
+"etages": 1
+},
+"cherry_door": {
+"n": "Porte en cerisier",
+"c": 6,
+"img": "item/cherry_door",
+"etages": 1
+},
+"cherry_fence": {
+"n": "Barrière en cerisier",
+"c": 6,
+"img": "block/cherry_planks",
+"etages": 1
+},
+"cherry_fence_gate": {
+"n": "Portillon en cerisier",
+"c": 6,
+"img": "block/cherry_planks",
+"etages": 1
+},
+"cherry_hanging_sign": {
+"n": "Pancarte suspendue en cerisier",
+"c": 6,
+"img": "item/cherry_hanging_sign",
+"etages": 1
+},
+"cherry_leaves": {
+"n": "Feuilles de cerisier",
+"c": 6,
+"img": "block/cherry_leaves",
+"etages": 1
+},
+"cherry_log": {
+"n": "Bûche de cerisier",
+"c": 6,
+"img": "block/cherry_log",
+"etages": 1
+},
+"cherry_planks": {
+"n": "Planches de cerisier",
+"c": 6,
+"img": "block/cherry_planks",
+"etages": 1
+},
+"cherry_pressure_plate": {
+"n": "Plaque de pression en cerisier",
+"c": 6,
+"img": "block/cherry_planks",
+"etages": 1
+},
+"cherry_sapling": {
+"n": "Pousse de cerisier",
+"c": 6,
+"img": "block/cherry_sapling",
+"etages": 1
+},
+"cherry_shelf": {
+"n": "Étagère en cerisier",
+"c": 6,
+"img": "block/stripped_cherry_log",
+"etages": 1
+},
+"cherry_sign": {
+"n": "Pancarte en cerisier",
+"c": 6,
+"img": "item/cherry_sign",
+"etages": 1
+},
+"cherry_slab": {
+"n": "Dalle en cerisier",
+"c": 6,
+"img": "block/cherry_planks",
+"etages": 1
+},
+"cherry_stairs": {
+"n": "Escalier en cerisier",
+"c": 6,
+"img": "block/cherry_planks",
+"etages": 1
+},
+"cherry_trapdoor": {
+"n": "Trappe en cerisier",
+"c": 6,
+"img": "block/cherry_trapdoor",
+"etages": 1
+},
+"cherry_wood": {
+"n": "Bois de cerisier",
+"c": 6,
+"img": "block/cherry_log",
+"etages": 1
+},
+"chest": {
+"n": "Coffre",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"chest_minecart": {
+"n": "Wagonnet de stockage",
+"c": 3,
+"img": "item/chest_minecart",
+"etages": 1
+},
+"chicken": {
+"n": "Poulet cru",
+"c": 4,
+"img": "item/chicken",
+"etages": 1
+},
+"chicken_spawn_egg": {
+"n": "Oeuf d'apparition de poule",
+"c": 5,
+"img": "item/chicken_spawn_egg",
+"etages": 1
+},
+"chipped_anvil": {
+"n": "Enclume ébréchée",
+"c": 6,
+"img": "block/chipped_anvil_top",
+"etages": 1
+},
+"chiseled_bookshelf": {
+"n": "Bibliothèque sculptée",
+"c": 6,
+"img": "block/chiseled_bookshelf_empty",
+"etages": 1
+},
+"chiseled_cinnabar": {
+"n": "Cinabre sculpté",
+"c": 6,
+"img": "block/chiseled_cinnabar",
+"etages": 1
+},
+"chiseled_copper": {
+"n": "Cuivre sculpté",
+"c": 6,
+"img": "block/chiseled_copper",
+"etages": 1
+},
+"chiseled_deepslate": {
+"n": "Ardoise des abîmes sculptée",
+"c": 6,
+"img": "block/chiseled_deepslate",
+"etages": 1
+},
+"chiseled_nether_bricks": {
+"n": "Briques du Nether sculptées",
+"c": 6,
+"img": "block/chiseled_nether_bricks",
+"etages": 1
+},
+"chiseled_packed_ice": {
+"n": "Glace compactée sculptée",
+"c": 6,
+"img": "block/chiseled_packed_ice",
+"etages": 1
+},
+"chiseled_polished_blackstone": {
+"n": "Pierre noire sculptée",
+"c": 6,
+"img": "block/chiseled_polished_blackstone",
+"etages": 1
+},
+"chiseled_quartz_block": {
+"n": "Bloc de quartz sculpté",
+"c": 6,
+"img": "block/chiseled_quartz_block",
+"etages": 1
+},
+"chiseled_red_sandstone": {
+"n": "Grès rouge sculpté",
+"c": 6,
+"img": "block/chiseled_red_sandstone",
+"etages": 1
+},
+"chiseled_resin_bricks": {
+"n": "Briques de résine sculptées",
+"c": 6,
+"img": "block/chiseled_resin_bricks",
+"etages": 1
+},
+"chiseled_sandstone": {
+"n": "Grès sculpté",
+"c": 6,
+"img": "block/chiseled_sandstone",
+"etages": 1
+},
+"chiseled_soulshale": {
+"n": "Schiste des âmes sculpté",
+"c": 6,
+"img": "block/chiseled_soulshale",
+"etages": 1
+},
+"chiseled_stone_bricks": {
+"n": "Pierre sculptée",
+"c": 6,
+"img": "block/chiseled_stone_bricks",
+"etages": 1
+},
+"chiseled_sulfur": {
+"n": "Soufre sculpté",
+"c": 6,
+"img": "block/chiseled_sulfur",
+"etages": 1
+},
+"chiseled_tuff": {
+"n": "Tuf sculpté",
+"c": 6,
+"img": "block/chiseled_tuff",
+"etages": 1
+},
+"chiseled_tuff_bricks": {
+"n": "Tuf taillé sculpté",
+"c": 6,
+"img": "block/chiseled_tuff_bricks",
+"etages": 1
+},
+"chorus_flower": {
+"n": "Fleur de chorus",
+"c": 6,
+"img": "block/chorus_flower",
+"etages": 1
+},
+"chorus_fruit": {
+"n": "Chorus",
+"c": 4,
+"img": "item/chorus_fruit",
+"etages": 1
+},
+"chorus_plant": {
+"n": "Plante de chorus",
+"c": 6,
+"img": "block/chorus_plant",
+"etages": 1
+},
+"cinnabar": {
+"n": "Cinabre",
+"c": 6,
+"img": "block/cinnabar",
+"etages": 1
+},
+"cinnabar_brick_slab": {
+"n": "Dalle de cinabre taillé",
+"c": 6,
+"img": "block/cinnabar_bricks",
+"etages": 1
+},
+"cinnabar_brick_stairs": {
+"n": "Escalier en cinabre taillé",
+"c": 6,
+"img": "block/cinnabar_bricks",
+"etages": 1
+},
+"cinnabar_brick_wall": {
+"n": "Muret de cinabre taillé",
+"c": 6,
+"img": "block/cinnabar_bricks",
+"etages": 1
+},
+"cinnabar_bricks": {
+"n": "Cinabre taillé",
+"c": 6,
+"img": "block/cinnabar_bricks",
+"etages": 1
+},
+"cinnabar_slab": {
+"n": "Dalle de cinabre",
+"c": 6,
+"img": "block/cinnabar",
+"etages": 1
+},
+"cinnabar_stairs": {
+"n": "Escalier en cinabre",
+"c": 6,
+"img": "block/cinnabar",
+"etages": 1
+},
+"cinnabar_wall": {
+"n": "Muret de cinabre",
+"c": 6,
+"img": "block/cinnabar",
+"etages": 1
+},
+"clay": {
+"n": "Argile",
+"c": 6,
+"img": "block/clay",
+"etages": 1
+},
+"clay_ball": {
+"n": "Motte d'argile",
+"c": 5,
+"img": "item/clay_ball",
+"etages": 1
+},
+"clock": {
+"n": "Montre",
+"c": 3,
+"img": "item/clock_00",
+"etages": 1
+},
+"closed_eyeblossom": {
+"n": "Oeilchidée fermée",
+"c": 6,
+"img": "block/closed_eyeblossom",
+"etages": 1
+},
+"coal": {
+"n": "Charbon",
+"c": 5,
+"img": "item/coal",
+"etages": 1
+},
+"coal_block": {
+"n": "Bloc de charbon",
+"c": 6,
+"img": "block/coal_block",
+"etages": 1
+},
+"coal_ore": {
+"n": "Minerai de charbon",
+"c": 5,
+"img": "block/coal_ore",
+"etages": 1
+},
+"coarse_dirt": {
+"n": "Terre stérile",
+"c": 6,
+"img": "block/coarse_dirt",
+"etages": 1
+},
+"coast_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/coast_armor_trim_smithing_template",
+"etages": 1
+},
+"cobbled_deepslate": {
+"n": "Pierres des abîmes",
+"c": 6,
+"img": "block/cobbled_deepslate",
+"etages": 1
+},
+"cobbled_deepslate_slab": {
+"n": "Dalle de pierres des abîmes",
+"c": 6,
+"img": "block/cobbled_deepslate",
+"etages": 1
+},
+"cobbled_deepslate_stairs": {
+"n": "Escalier en pierres des abîmes",
+"c": 6,
+"img": "block/cobbled_deepslate",
+"etages": 1
+},
+"cobbled_deepslate_wall": {
+"n": "Muret de pierres des abîmes",
+"c": 6,
+"img": "block/cobbled_deepslate",
+"etages": 1
+},
+"cobblestone": {
+"n": "Pierres",
+"c": 6,
+"img": "block/cobblestone",
+"etages": 1
+},
+"cobblestone_slab": {
+"n": "Dalle de pierres",
+"c": 6,
+"img": "block/cobblestone",
+"etages": 1
+},
+"cobblestone_stairs": {
+"n": "Escalier en pierres",
+"c": 6,
+"img": "block/cobblestone",
+"etages": 1
+},
+"cobblestone_wall": {
+"n": "Muret de pierres",
+"c": 6,
+"img": "block/cobblestone",
+"etages": 1
+},
+"cobweb": {
+"n": "Toile d'araignée",
+"c": 6,
+"img": "block/cobweb",
+"etages": 1
+},
+"cocoa_beans": {
+"n": "Fèves de cacao",
+"c": 5,
+"img": "item/cocoa_beans",
+"etages": 1
+},
+"cod": {
+"n": "Morue crue",
+"c": 4,
+"img": "item/cod",
+"etages": 1
+},
+"cod_bucket": {
+"n": "Morue dans un seau",
+"c": 3,
+"img": "item/cod_bucket",
+"etages": 1
+},
+"cod_spawn_egg": {
+"n": "Oeuf d'apparition de morue",
+"c": 5,
+"img": "item/cod_spawn_egg",
+"etages": 1
+},
+"command_block": {
+"n": "Bloc de commande",
+"c": 6,
+"img": "block/command_block_front",
+"etages": 4
+},
+"command_block_minecart": {
+"n": "Wagonnet à bloc de commande",
+"c": 3,
+"img": "item/command_block_minecart",
+"etages": 1
+},
+"comparator": {
+"n": "Comparateur de redstone",
+"c": 6,
+"img": "item/comparator",
+"etages": 1
+},
+"compass": {
+"n": "Boussole",
+"c": 3,
+"img": "item/compass_16",
+"etages": 1
+},
+"composter": {
+"n": "Composteur",
+"c": 6,
+"img": "block/composter_side",
+"etages": 1
+},
+"conduit": {
+"n": "Conduit",
+"c": 6,
+"img": "block/conduit",
+"etages": 1
+},
+"cooked_beef": {
+"n": "Steak",
+"c": 4,
+"img": "item/cooked_beef",
+"etages": 1
+},
+"cooked_chicken": {
+"n": "Poulet rôti",
+"c": 4,
+"img": "item/cooked_chicken",
+"etages": 1
+},
+"cooked_cod": {
+"n": "Morue cuite",
+"c": 4,
+"img": "item/cooked_cod",
+"etages": 1
+},
+"cooked_mutton": {
+"n": "Mouton cuit",
+"c": 4,
+"img": "item/cooked_mutton",
+"etages": 1
+},
+"cooked_porkchop": {
+"n": "Côtelette de porc cuite",
+"c": 4,
+"img": "item/cooked_porkchop",
+"etages": 1
+},
+"cooked_rabbit": {
+"n": "Lapin cuit",
+"c": 4,
+"img": "item/cooked_rabbit",
+"etages": 1
+},
+"cooked_salmon": {
+"n": "Saumon cuit",
+"c": 4,
+"img": "item/cooked_salmon",
+"etages": 1
+},
+"cookie": {
+"n": "Cookie",
+"c": 4,
+"img": "item/cookie",
+"etages": 1
+},
+"copper_axe": {
+"n": "Hache en cuivre",
+"c": 1,
+"img": "item/copper_axe",
+"etages": 1
+},
+"copper_bars": {
+"n": "Barreaux de cuivre",
+"c": 6,
+"img": "block/copper_bars",
+"etages": 1
+},
+"copper_block": {
+"n": "Bloc de cuivre",
+"c": 6,
+"img": "block/copper_block",
+"etages": 1
+},
+"copper_boots": {
+"n": "Bottes en cuivre",
+"c": 2,
+"img": "item/copper_boots",
+"etages": 1
+},
+"copper_bulb": {
+"n": "Ampoule en cuivre",
+"c": 6,
+"img": "block/copper_bulb",
+"etages": 1
+},
+"copper_chain": {
+"n": "Chaîne en cuivre",
+"c": 6,
+"img": "item/copper_chain",
+"etages": 1
+},
+"copper_chest": {
+"n": "Coffre en cuivre",
+"c": 6,
+"img": "block/copper_block",
+"etages": 1
+},
+"copper_chestplate": {
+"n": "Plastron en cuivre",
+"c": 2,
+"img": "item/copper_chestplate",
+"etages": 1
+},
+"copper_door": {
+"n": "Porte en cuivre",
+"c": 6,
+"img": "item/copper_door",
+"etages": 1
+},
+"copper_golem_spawn_egg": {
+"n": "Oeuf d'apparition de golem de cuivre",
+"c": 5,
+"img": "item/copper_golem_spawn_egg",
+"etages": 1
+},
+"copper_golem_statue": {
+"n": "Statue de golem de cuivre",
+"c": 6,
+"img": "block/copper_block",
+"etages": 1
+},
+"copper_grate": {
+"n": "Grille en cuivre",
+"c": 6,
+"img": "block/copper_grate",
+"etages": 1
+},
+"copper_helmet": {
+"n": "Casque en cuivre",
+"c": 2,
+"img": "item/copper_helmet",
+"etages": 1
+},
+"copper_hoe": {
+"n": "Houe en cuivre",
+"c": 3,
+"img": "item/copper_hoe",
+"etages": 1
+},
+"copper_horse_armor": {
+"n": "Armure en cuivre pour cheval",
+"c": 2,
+"img": "item/copper_horse_armor",
+"etages": 1
+},
+"copper_ingot": {
+"n": "Lingot de cuivre",
+"c": 5,
+"img": "item/copper_ingot",
+"etages": 1
+},
+"copper_lantern": {
+"n": "Lanterne en cuivre",
+"c": 6,
+"img": "item/copper_lantern",
+"etages": 1
+},
+"copper_leggings": {
+"n": "Jambières en cuivre",
+"c": 2,
+"img": "item/copper_leggings",
+"etages": 1
+},
+"copper_nautilus_armor": {
+"n": "Armure en cuivre pour nautile",
+"c": 2,
+"img": "item/copper_nautilus_armor",
+"etages": 1
+},
+"copper_nugget": {
+"n": "Pépite de cuivre",
+"c": 5,
+"img": "item/copper_nugget",
+"etages": 1
+},
+"copper_ore": {
+"n": "Minerai de cuivre",
+"c": 5,
+"img": "block/copper_ore",
+"etages": 1
+},
+"copper_pickaxe": {
+"n": "Pioche en cuivre",
+"c": 3,
+"img": "item/copper_pickaxe",
+"etages": 1
+},
+"copper_shovel": {
+"n": "Pelle en cuivre",
+"c": 3,
+"img": "item/copper_shovel",
+"etages": 1
+},
+"copper_spear": {
+"n": "Lance en cuivre",
+"c": 1,
+"img": "item/copper_spear",
+"etages": 1
+},
+"copper_sword": {
+"n": "Épée en cuivre",
+"c": 1,
+"img": "item/copper_sword",
+"etages": 1
+},
+"copper_torch": {
+"n": "Torche de cuivre",
+"c": 6,
+"img": "block/copper_torch",
+"etages": 1
+},
+"copper_trapdoor": {
+"n": "Trappe en cuivre",
+"c": 6,
+"img": "block/copper_trapdoor",
+"etages": 1
+},
+"cornflower": {
+"n": "Bleuet",
+"c": 6,
+"img": "block/cornflower",
+"etages": 1
+},
+"cow_spawn_egg": {
+"n": "Oeuf d'apparition de vache",
+"c": 5,
+"img": "item/cow_spawn_egg",
+"etages": 1
+},
+"cracked_deepslate_bricks": {
+"n": "Ardoise des abîmes taillée craquelée",
+"c": 6,
+"img": "block/cracked_deepslate_bricks",
+"etages": 1
+},
+"cracked_deepslate_tiles": {
+"n": "Ardoise des abîmes carrelée craquelée",
+"c": 6,
+"img": "block/cracked_deepslate_tiles",
+"etages": 1
+},
+"cracked_nether_bricks": {
+"n": "Briques du Nether craquelées",
+"c": 6,
+"img": "block/cracked_nether_bricks",
+"etages": 1
+},
+"cracked_polished_blackstone_bricks": {
+"n": "Pierre noire taillée craquelée",
+"c": 6,
+"img": "block/cracked_polished_blackstone_bricks",
+"etages": 1
+},
+"cracked_stone_bricks": {
+"n": "Pierre taillée craquelée",
+"c": 6,
+"img": "block/cracked_stone_bricks",
+"etages": 1
+},
+"crafter": {
+"n": "Fabricateur",
+"c": 6,
+"img": "block/crafter_north",
+"etages": 1
+},
+"crafting_table": {
+"n": "Établi",
+"c": 6,
+"img": "block/crafting_table_front",
+"etages": 1
+},
+"creaking_heart": {
+"n": "Coeur de grinceur",
+"c": 6,
+"img": "block/creaking_heart",
+"etages": 1
+},
+"creaking_spawn_egg": {
+"n": "Oeuf d'apparition de grinceur",
+"c": 5,
+"img": "item/creaking_spawn_egg",
+"etages": 1
+},
+"creeper_banner_pattern": {
+"n": "Motif de bannière",
+"c": 5,
+"img": "item/creeper_banner_pattern",
+"etages": 1
+},
+"creeper_head": {
+"n": "Tête de Creeper",
+"c": 6,
+"img": "block/soul_sand",
+"etages": 1
+},
+"creeper_spawn_egg": {
+"n": "Oeuf d'apparition de Creeper",
+"c": 5,
+"img": "item/creeper_spawn_egg",
+"etages": 1
+},
+"crimson_button": {
+"n": "Bouton carmin",
+"c": 6,
+"img": "block/crimson_planks",
+"etages": 1
+},
+"crimson_door": {
+"n": "Porte carmin",
+"c": 6,
+"img": "item/crimson_door",
+"etages": 1
+},
+"crimson_fence": {
+"n": "Barrière carmin",
+"c": 6,
+"img": "block/crimson_planks",
+"etages": 1
+},
+"crimson_fence_gate": {
+"n": "Portillon carmin",
+"c": 6,
+"img": "block/crimson_planks",
+"etages": 1
+},
+"crimson_fungus": {
+"n": "Champignon carmin",
+"c": 6,
+"img": "block/crimson_fungus",
+"etages": 1
+},
+"crimson_hanging_sign": {
+"n": "Pancarte suspendue carmin",
+"c": 6,
+"img": "item/crimson_hanging_sign",
+"etages": 1
+},
+"crimson_hyphae": {
+"n": "Hyphes carmin",
+"c": 6,
+"img": "block/crimson_stem",
+"etages": 5
+},
+"crimson_nylium": {
+"n": "Nylium carmin",
+"c": 6,
+"img": "block/crimson_nylium_side",
+"etages": 1
+},
+"crimson_planks": {
+"n": "Planches carmin",
+"c": 6,
+"img": "block/crimson_planks",
+"etages": 1
+},
+"crimson_pressure_plate": {
+"n": "Plaque de pression carmin",
+"c": 6,
+"img": "block/crimson_planks",
+"etages": 1
+},
+"crimson_roots": {
+"n": "Racines carmin",
+"c": 6,
+"img": "block/crimson_roots",
+"etages": 1
+},
+"crimson_shelf": {
+"n": "Étagère carmin",
+"c": 6,
+"img": "block/stripped_crimson_stem",
+"etages": 1
+},
+"crimson_sign": {
+"n": "Pancarte carmin",
+"c": 6,
+"img": "item/crimson_sign",
+"etages": 1
+},
+"crimson_slab": {
+"n": "Dalle carmin",
+"c": 6,
+"img": "block/crimson_planks",
+"etages": 1
+},
+"crimson_stairs": {
+"n": "Escalier carmin",
+"c": 6,
+"img": "block/crimson_planks",
+"etages": 1
+},
+"crimson_stem": {
+"n": "Tige carmin",
+"c": 6,
+"img": "block/crimson_stem",
+"etages": 5
+},
+"crimson_trapdoor": {
+"n": "Trappe carmin",
+"c": 6,
+"img": "block/crimson_trapdoor",
+"etages": 1
+},
+"crossbow": {
+"n": "Arbalète",
+"c": 1,
+"img": "item/crossbow_standby",
+"etages": 1
+},
+"crying_obsidian": {
+"n": "Obsidienne pleureuse",
+"c": 6,
+"img": "block/crying_obsidian",
+"etages": 1
+},
+"cut_copper": {
+"n": "Cuivre taillé",
+"c": 6,
+"img": "block/cut_copper",
+"etages": 1
+},
+"cut_copper_slab": {
+"n": "Dalle de cuivre taillé",
+"c": 6,
+"img": "block/cut_copper",
+"etages": 1
+},
+"cut_copper_stairs": {
+"n": "Escalier en cuivre taillé",
+"c": 6,
+"img": "block/cut_copper",
+"etages": 1
+},
+"cut_red_sandstone": {
+"n": "Grès rouge taillé",
+"c": 6,
+"img": "block/cut_red_sandstone",
+"etages": 1
+},
+"cut_red_sandstone_slab": {
+"n": "Dalle de grès rouge taillé",
+"c": 6,
+"img": "block/cut_red_sandstone",
+"etages": 1
+},
+"cut_sandstone": {
+"n": "Grès taillé",
+"c": 6,
+"img": "block/cut_sandstone",
+"etages": 1
+},
+"cut_sandstone_slab": {
+"n": "Dalle de grès taillé",
+"c": 6,
+"img": "block/cut_sandstone",
+"etages": 1
+},
+"cyan_banner": {
+"n": "Bannière cyan",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"cyan_bed": {
+"n": "Lit cyan",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"cyan_bundle": {
+"n": "Sac cyan",
+"c": 3,
+"img": "item/cyan_bundle",
+"etages": 1
+},
+"cyan_candle": {
+"n": "Bougie cyan",
+"c": 6,
+"img": "item/cyan_candle",
+"etages": 1
+},
+"cyan_carpet": {
+"n": "Tapis cyan",
+"c": 6,
+"img": "block/cyan_wool",
+"etages": 1
+},
+"cyan_concrete": {
+"n": "Béton cyan",
+"c": 6,
+"img": "block/cyan_concrete",
+"etages": 1
+},
+"cyan_concrete_powder": {
+"n": "Béton cyan en poudre",
+"c": 6,
+"img": "block/cyan_concrete_powder",
+"etages": 1
+},
+"cyan_concrete_slab": {
+"n": "Dalle de béton cyan",
+"c": 6,
+"img": "block/cyan_concrete",
+"etages": 1
+},
+"cyan_concrete_stairs": {
+"n": "Escalier en béton cyan",
+"c": 6,
+"img": "block/cyan_concrete",
+"etages": 1
+},
+"cyan_cushion": {
+"n": "Coussin cyan",
+"c": 5,
+"img": "item/cyan_cushion",
+"etages": 1
+},
+"cyan_dye": {
+"n": "Teinture cyan",
+"c": 5,
+"img": "item/cyan_dye",
+"etages": 1
+},
+"cyan_glazed_terracotta": {
+"n": "Terre cuite émaillée cyan",
+"c": 6,
+"img": "block/cyan_glazed_terracotta",
+"etages": 1
+},
+"cyan_harness": {
+"n": "Harnais cyan",
+"c": 2,
+"img": "item/cyan_harness",
+"etages": 1
+},
+"cyan_shulker_box": {
+"n": "Boîte de Shulker cyan",
+"c": 6,
+"img": "block/cyan_shulker_box",
+"etages": 1
+},
+"cyan_stained_glass": {
+"n": "Verre cyan",
+"c": 6,
+"img": "block/cyan_stained_glass",
+"etages": 1
+},
+"cyan_stained_glass_pane": {
+"n": "Vitre cyan",
+"c": 6,
+"img": "block/cyan_stained_glass",
+"etages": 1
+},
+"cyan_terracotta": {
+"n": "Terre cuite cyan",
+"c": 6,
+"img": "block/cyan_terracotta",
+"etages": 1
+},
+"cyan_wool": {
+"n": "Laine cyan",
+"c": 6,
+"img": "block/cyan_wool",
+"etages": 1
+},
+"cyan_wool_slab": {
+"n": "Dalle de laine cyan",
+"c": 6,
+"img": "block/cyan_wool",
+"etages": 1
+},
+"cyan_wool_stairs": {
+"n": "Escalier en laine cyan",
+"c": 6,
+"img": "block/cyan_wool",
+"etages": 1
+},
+"damaged_anvil": {
+"n": "Enclume endommagée",
+"c": 6,
+"img": "block/damaged_anvil_top",
+"etages": 1
+},
+"dandelion": {
+"n": "Pissenlit",
+"c": 6,
+"img": "block/dandelion",
+"etages": 1
+},
+"danger_pottery_sherd": {
+"n": "Tesson de poterie de danger",
+"c": 5,
+"img": "item/danger_pottery_sherd",
+"etages": 1
+},
+"dark_oak_boat": {
+"n": "Bateau en chêne noir",
+"c": 3,
+"img": "item/dark_oak_boat",
+"etages": 1
+},
+"dark_oak_button": {
+"n": "Bouton en chêne noir",
+"c": 6,
+"img": "block/dark_oak_planks",
+"etages": 1
+},
+"dark_oak_chest_boat": {
+"n": "Bateau de stockage en chêne noir",
+"c": 3,
+"img": "item/dark_oak_chest_boat",
+"etages": 1
+},
+"dark_oak_door": {
+"n": "Porte en chêne noir",
+"c": 6,
+"img": "item/dark_oak_door",
+"etages": 1
+},
+"dark_oak_fence": {
+"n": "Barrière en chêne noir",
+"c": 6,
+"img": "block/dark_oak_planks",
+"etages": 1
+},
+"dark_oak_fence_gate": {
+"n": "Portillon en chêne noir",
+"c": 6,
+"img": "block/dark_oak_planks",
+"etages": 1
+},
+"dark_oak_hanging_sign": {
+"n": "Pancarte suspendue en chêne noir",
+"c": 6,
+"img": "item/dark_oak_hanging_sign",
+"etages": 1
+},
+"dark_oak_leaves": {
+"n": "Feuilles de chêne noir",
+"c": 6,
+"img": "block/dark_oak_leaves",
+"etages": 1
+},
+"dark_oak_log": {
+"n": "Bûche de chêne noir",
+"c": 6,
+"img": "block/dark_oak_log",
+"etages": 1
+},
+"dark_oak_planks": {
+"n": "Planches de chêne noir",
+"c": 6,
+"img": "block/dark_oak_planks",
+"etages": 1
+},
+"dark_oak_pressure_plate": {
+"n": "Plaque de pression en chêne noir",
+"c": 6,
+"img": "block/dark_oak_planks",
+"etages": 1
+},
+"dark_oak_sapling": {
+"n": "Pousse de chêne noir",
+"c": 6,
+"img": "block/dark_oak_sapling",
+"etages": 1
+},
+"dark_oak_shelf": {
+"n": "Étagère en chêne noir",
+"c": 6,
+"img": "block/stripped_dark_oak_log",
+"etages": 1
+},
+"dark_oak_sign": {
+"n": "Pancarte en chêne noir",
+"c": 6,
+"img": "item/dark_oak_sign",
+"etages": 1
+},
+"dark_oak_slab": {
+"n": "Dalle en chêne noir",
+"c": 6,
+"img": "block/dark_oak_planks",
+"etages": 1
+},
+"dark_oak_stairs": {
+"n": "Escalier en chêne noir",
+"c": 6,
+"img": "block/dark_oak_planks",
+"etages": 1
+},
+"dark_oak_trapdoor": {
+"n": "Trappe en chêne noir",
+"c": 6,
+"img": "block/dark_oak_trapdoor",
+"etages": 1
+},
+"dark_oak_wood": {
+"n": "Bois de chêne noir",
+"c": 6,
+"img": "block/dark_oak_log",
+"etages": 1
+},
+"dark_prismarine": {
+"n": "Prismarine sombre",
+"c": 6,
+"img": "block/dark_prismarine",
+"etages": 1
+},
+"dark_prismarine_slab": {
+"n": "Dalle de prismarine sombre",
+"c": 6,
+"img": "block/dark_prismarine",
+"etages": 1
+},
+"dark_prismarine_stairs": {
+"n": "Escalier en prismarine sombre",
+"c": 6,
+"img": "block/dark_prismarine",
+"etages": 1
+},
+"daylight_detector": {
+"n": "Capteur de lumière",
+"c": 6,
+"img": "block/daylight_detector_side",
+"etages": 1
+},
+"dead_brain_coral": {
+"n": "Corail cerveau mort",
+"c": 6,
+"img": "block/dead_brain_coral",
+"etages": 1
+},
+"dead_brain_coral_block": {
+"n": "Bloc de corail cerveau mort",
+"c": 6,
+"img": "block/dead_brain_coral_block",
+"etages": 1
+},
+"dead_brain_coral_fan": {
+"n": "Gorgone de corail cerveau morte",
+"c": 6,
+"img": "block/dead_brain_coral_fan",
+"etages": 1
+},
+"dead_bubble_coral": {
+"n": "Corail bulles mort",
+"c": 6,
+"img": "block/dead_bubble_coral",
+"etages": 1
+},
+"dead_bubble_coral_block": {
+"n": "Bloc de corail bulles mort",
+"c": 6,
+"img": "block/dead_bubble_coral_block",
+"etages": 1
+},
+"dead_bubble_coral_fan": {
+"n": "Gorgone de corail bulles morte",
+"c": 6,
+"img": "block/dead_bubble_coral_fan",
+"etages": 1
+},
+"dead_bush": {
+"n": "Buisson mort",
+"c": 6,
+"img": "block/dead_bush",
+"etages": 1
+},
+"dead_fire_coral": {
+"n": "Corail de feu mort",
+"c": 6,
+"img": "block/dead_fire_coral",
+"etages": 1
+},
+"dead_fire_coral_block": {
+"n": "Bloc de corail de feu mort",
+"c": 6,
+"img": "block/dead_fire_coral_block",
+"etages": 1
+},
+"dead_fire_coral_fan": {
+"n": "Gorgone de corail de feu morte",
+"c": 6,
+"img": "block/dead_fire_coral_fan",
+"etages": 1
+},
+"dead_horn_coral": {
+"n": "Corail corné mort",
+"c": 6,
+"img": "block/dead_horn_coral",
+"etages": 1
+},
+"dead_horn_coral_block": {
+"n": "Bloc de corail corné mort",
+"c": 6,
+"img": "block/dead_horn_coral_block",
+"etages": 1
+},
+"dead_horn_coral_fan": {
+"n": "Gorgone de corail corné morte",
+"c": 6,
+"img": "block/dead_horn_coral_fan",
+"etages": 1
+},
+"dead_tube_coral": {
+"n": "Corail tubulaire mort",
+"c": 6,
+"img": "block/dead_tube_coral",
+"etages": 1
+},
+"dead_tube_coral_block": {
+"n": "Bloc de corail tubulaire mort",
+"c": 6,
+"img": "block/dead_tube_coral_block",
+"etages": 1
+},
+"dead_tube_coral_fan": {
+"n": "Gorgone de corail tubulaire morte",
+"c": 6,
+"img": "block/dead_tube_coral_fan",
+"etages": 1
+},
+"debug_stick": {
+"n": "Bâton de débogage",
+"c": 5,
+"img": "item/stick",
+"etages": 1
+},
+"decorated_pot": {
+"n": "Vase décoré",
+"c": 6,
+"img": "block/terracotta",
+"etages": 1
+},
+"deepslate": {
+"n": "Ardoise des abîmes",
+"c": 6,
+"img": "block/deepslate",
+"etages": 1
+},
+"deepslate_brick_slab": {
+"n": "Dalle d'ardoise des abîmes taillée",
+"c": 6,
+"img": "block/deepslate_bricks",
+"etages": 1
+},
+"deepslate_brick_stairs": {
+"n": "Escalier en ardoise des abîmes taillée",
+"c": 6,
+"img": "block/deepslate_bricks",
+"etages": 1
+},
+"deepslate_brick_wall": {
+"n": "Muret d'ardoise des abîmes taillée",
+"c": 6,
+"img": "block/deepslate_bricks",
+"etages": 1
+},
+"deepslate_bricks": {
+"n": "Ardoise des abîmes taillée",
+"c": 6,
+"img": "block/deepslate_bricks",
+"etages": 1
+},
+"deepslate_coal_ore": {
+"n": "Minerai de charbon des abîmes",
+"c": 5,
+"img": "block/deepslate_coal_ore",
+"etages": 1
+},
+"deepslate_copper_ore": {
+"n": "Minerai de cuivre des abîmes",
+"c": 5,
+"img": "block/deepslate_copper_ore",
+"etages": 1
+},
+"deepslate_diamond_ore": {
+"n": "Minerai de diamant des abîmes",
+"c": 5,
+"img": "block/deepslate_diamond_ore",
+"etages": 1
+},
+"deepslate_emerald_ore": {
+"n": "Minerai d'émeraude des abîmes",
+"c": 5,
+"img": "block/deepslate_emerald_ore",
+"etages": 1
+},
+"deepslate_gold_ore": {
+"n": "Minerai d'or des abîmes",
+"c": 5,
+"img": "block/deepslate_gold_ore",
+"etages": 1
+},
+"deepslate_iron_ore": {
+"n": "Minerai de fer des abîmes",
+"c": 5,
+"img": "block/deepslate_iron_ore",
+"etages": 1
+},
+"deepslate_lapis_ore": {
+"n": "Minerai de lapis-lazuli des abîmes",
+"c": 5,
+"img": "block/deepslate_lapis_ore",
+"etages": 1
+},
+"deepslate_redstone_ore": {
+"n": "Minerai de redstone des abîmes",
+"c": 5,
+"img": "block/deepslate_redstone_ore",
+"etages": 1
+},
+"deepslate_tile_slab": {
+"n": "Dalle d'ardoise des abîmes carrelée",
+"c": 6,
+"img": "block/deepslate_tiles",
+"etages": 1
+},
+"deepslate_tile_stairs": {
+"n": "Escalier en ardoise des abîmes carrelée",
+"c": 6,
+"img": "block/deepslate_tiles",
+"etages": 1
+},
+"deepslate_tile_wall": {
+"n": "Muret d'ardoise des abîmes carrelée",
+"c": 6,
+"img": "block/deepslate_tiles",
+"etages": 1
+},
+"deepslate_tiles": {
+"n": "Ardoise des abîmes carrelée",
+"c": 6,
+"img": "block/deepslate_tiles",
+"etages": 1
+},
+"desert_pyramid_map": {
+"n": "Carte de pyramide du désert",
+"c": 3,
+"img": "item/desert_pyramid_map",
+"etages": 1
+},
+"desert_village_map": {
+"n": "Carte de village du désert",
+"c": 3,
+"img": "item/desert_village_map",
+"etages": 1
+},
+"detector_rail": {
+"n": "Rails détecteurs",
+"c": 6,
+"img": "block/detector_rail",
+"etages": 1
+},
+"diamond": {
+"n": "Diamant",
+"c": 5,
+"img": "item/diamond",
+"etages": 1
+},
+"diamond_axe": {
+"n": "Hache en diamant",
+"c": 1,
+"img": "item/diamond_axe",
+"etages": 1
+},
+"diamond_block": {
+"n": "Bloc de diamant",
+"c": 6,
+"img": "block/diamond_block",
+"etages": 1
+},
+"diamond_boots": {
+"n": "Bottes en diamant",
+"c": 2,
+"img": "item/diamond_boots",
+"etages": 1
+},
+"diamond_chestplate": {
+"n": "Plastron en diamant",
+"c": 2,
+"img": "item/diamond_chestplate",
+"etages": 1
+},
+"diamond_helmet": {
+"n": "Casque en diamant",
+"c": 2,
+"img": "item/diamond_helmet",
+"etages": 1
+},
+"diamond_hoe": {
+"n": "Houe en diamant",
+"c": 3,
+"img": "item/diamond_hoe",
+"etages": 1
+},
+"diamond_horse_armor": {
+"n": "Armure en diamant pour cheval",
+"c": 2,
+"img": "item/diamond_horse_armor",
+"etages": 1
+},
+"diamond_leggings": {
+"n": "Jambières en diamant",
+"c": 2,
+"img": "item/diamond_leggings",
+"etages": 1
+},
+"diamond_nautilus_armor": {
+"n": "Armure en diamant pour nautile",
+"c": 2,
+"img": "item/diamond_nautilus_armor",
+"etages": 1
+},
+"diamond_ore": {
+"n": "Minerai de diamant",
+"c": 5,
+"img": "block/diamond_ore",
+"etages": 1
+},
+"diamond_pickaxe": {
+"n": "Pioche en diamant",
+"c": 3,
+"img": "item/diamond_pickaxe",
+"etages": 1
+},
+"diamond_shovel": {
+"n": "Pelle en diamant",
+"c": 3,
+"img": "item/diamond_shovel",
+"etages": 1
+},
+"diamond_spear": {
+"n": "Lance en diamant",
+"c": 1,
+"img": "item/diamond_spear",
+"etages": 1
+},
+"diamond_sword": {
+"n": "Épée en diamant",
+"c": 1,
+"img": "item/diamond_sword",
+"etages": 1
+},
+"diorite": {
+"n": "Diorite",
+"c": 6,
+"img": "block/diorite",
+"etages": 1
+},
+"diorite_slab": {
+"n": "Dalle de diorite",
+"c": 6,
+"img": "block/diorite",
+"etages": 1
+},
+"diorite_stairs": {
+"n": "Escalier en diorite",
+"c": 6,
+"img": "block/diorite",
+"etages": 1
+},
+"diorite_wall": {
+"n": "Muret de diorite",
+"c": 6,
+"img": "block/diorite",
+"etages": 1
+},
+"dirt": {
+"n": "Terre",
+"c": 6,
+"img": "block/dirt",
+"etages": 1
+},
+"dirt_path": {
+"n": "Chemin de terre",
+"c": 6,
+"img": "block/dirt_path_side",
+"etages": 1
+},
+"disc_fragment_5": {
+"n": "Fragment de disque",
+"c": 5,
+"img": "item/disc_fragment_5",
+"etages": 1
+},
+"dispenser": {
+"n": "Distributeur",
+"c": 6,
+"img": "block/dispenser_front",
+"etages": 1
+},
+"dolphin_spawn_egg": {
+"n": "Oeuf d'apparition de dauphin",
+"c": 5,
+"img": "item/dolphin_spawn_egg",
+"etages": 1
+},
+"donkey_spawn_egg": {
+"n": "Oeuf d'apparition d'âne",
+"c": 5,
+"img": "item/donkey_spawn_egg",
+"etages": 1
+},
+"dragon_breath": {
+"n": "Souffle de dragon",
+"c": 4,
+"img": "item/dragon_breath",
+"etages": 1
+},
+"dragon_egg": {
+"n": "Oeuf de dragon",
+"c": 6,
+"img": "block/dragon_egg",
+"etages": 1
+},
+"dragon_head": {
+"n": "Tête de dragon",
+"c": 6,
+"img": "block/soul_sand",
+"etages": 1
+},
+"dried_ghast": {
+"n": "Ghast desséché",
+"c": 6,
+"img": "block/dried_ghast_hydration_0_north",
+"etages": 1
+},
+"dried_kelp": {
+"n": "Algue séchée",
+"c": 4,
+"img": "item/dried_kelp",
+"etages": 1
+},
+"dried_kelp_block": {
+"n": "Bloc d'algues séchées",
+"c": 6,
+"img": "block/dried_kelp_side",
+"etages": 1
+},
+"dripstone_block": {
+"n": "Bloc de spéléothème",
+"c": 6,
+"img": "block/dripstone_block",
+"etages": 1
+},
+"dropper": {
+"n": "Dropper",
+"c": 6,
+"img": "block/dropper_front",
+"etages": 1
+},
+"drowned_spawn_egg": {
+"n": "Oeuf d'apparition de noyé",
+"c": 5,
+"img": "item/drowned_spawn_egg",
+"etages": 1
+},
+"dune_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/dune_armor_trim_smithing_template",
+"etages": 1
+},
+"echo_shard": {
+"n": "Éclat d'écho",
+"c": 5,
+"img": "item/echo_shard",
+"etages": 1
+},
+"egg": {
+"n": "Oeuf",
+"c": 5,
+"img": "item/egg",
+"etages": 1
+},
+"elder_guardian_spawn_egg": {
+"n": "Oeuf d'apparition de grand gardien",
+"c": 5,
+"img": "item/elder_guardian_spawn_egg",
+"etages": 1
+},
+"elytra": {
+"n": "Élytres",
+"c": 2,
+"img": "item/elytra",
+"etages": 1
+},
+"emerald": {
+"n": "Émeraude",
+"c": 5,
+"img": "item/emerald",
+"etages": 1
+},
+"emerald_block": {
+"n": "Bloc d'émeraude",
+"c": 6,
+"img": "block/emerald_block",
+"etages": 1
+},
+"emerald_ore": {
+"n": "Minerai d'émeraude",
+"c": 5,
+"img": "block/emerald_ore",
+"etages": 1
+},
+"enchanted_book": {
+"n": "Livre enchanté",
+"c": 4,
+"img": "item/enchanted_book",
+"etages": 1
+},
+"enchanted_golden_apple": {
+"n": "Pomme dorée enchantée",
+"c": 4,
+"img": "item/golden_apple",
+"etages": 1
+},
+"enchanting_table": {
+"n": "Table d'enchantement",
+"c": 6,
+"img": "block/enchanting_table_side",
+"etages": 1
+},
+"end_crystal": {
+"n": "Cristal de l'End",
+"c": 5,
+"img": "item/end_crystal",
+"etages": 1
+},
+"end_portal_frame": {
+"n": "Cadre de portail de l'End",
+"c": 6,
+"img": "block/end_portal_frame_side",
+"etages": 1
+},
+"end_rod": {
+"n": "Barre de l'End",
+"c": 6,
+"img": "block/end_rod",
+"etages": 1
+},
+"end_stone": {
+"n": "Pierre de l'End",
+"c": 6,
+"img": "block/end_stone",
+"etages": 1
+},
+"end_stone_brick_slab": {
+"n": "Dalle de pierre taillée de l'End",
+"c": 6,
+"img": "block/end_stone_bricks",
+"etages": 1
+},
+"end_stone_brick_stairs": {
+"n": "Escalier en pierre taillée de l'End",
+"c": 6,
+"img": "block/end_stone_bricks",
+"etages": 1
+},
+"end_stone_brick_wall": {
+"n": "Muret de pierre taillée de l'End",
+"c": 6,
+"img": "block/end_stone_bricks",
+"etages": 1
+},
+"end_stone_bricks": {
+"n": "Pierre taillée de l'End",
+"c": 6,
+"img": "block/end_stone_bricks",
+"etages": 1
+},
+"ender_chest": {
+"n": "Coffre de l'Ender",
+"c": 6,
+"img": "block/obsidian",
+"etages": 1
+},
+"ender_dragon_spawn_egg": {
+"n": "Oeuf d'apparition d'Ender Dragon",
+"c": 5,
+"img": "item/ender_dragon_spawn_egg",
+"etages": 1
+},
+"ender_eye": {
+"n": "Oeil de l'Ender",
+"c": 4,
+"img": "item/ender_eye",
+"etages": 1
+},
+"ender_pearl": {
+"n": "Perle de l'Ender",
+"c": 4,
+"img": "item/ender_pearl",
+"etages": 1
+},
+"enderman_spawn_egg": {
+"n": "Oeuf d'apparition d'Enderman",
+"c": 5,
+"img": "item/enderman_spawn_egg",
+"etages": 1
+},
+"endermite_spawn_egg": {
+"n": "Oeuf d'apparition d'Endermite",
+"c": 5,
+"img": "item/endermite_spawn_egg",
+"etages": 1
+},
+"evoker_spawn_egg": {
+"n": "Oeuf d'apparition d'évocateur",
+"c": 5,
+"img": "item/evoker_spawn_egg",
+"etages": 1
+},
+"experience_bottle": {
+"n": "Fiole d'expérience",
+"c": 4,
+"img": "item/experience_bottle",
+"etages": 1
+},
+"explorer_pottery_sherd": {
+"n": "Tesson de poterie d'explorateur",
+"c": 5,
+"img": "item/explorer_pottery_sherd",
+"etages": 1
+},
+"exposed_chiseled_copper": {
+"n": "Cuivre sculpté exposé",
+"c": 6,
+"img": "block/exposed_chiseled_copper",
+"etages": 1
+},
+"exposed_copper": {
+"n": "Cuivre exposé",
+"c": 6,
+"img": "block/exposed_copper",
+"etages": 1
+},
+"exposed_copper_bars": {
+"n": "Barreaux de cuivre exposé",
+"c": 6,
+"img": "block/exposed_copper_bars",
+"etages": 1
+},
+"exposed_copper_bulb": {
+"n": "Ampoule en cuivre exposé",
+"c": 6,
+"img": "block/exposed_copper_bulb",
+"etages": 1
+},
+"exposed_copper_chain": {
+"n": "Chaîne en cuivre exposé",
+"c": 6,
+"img": "item/exposed_copper_chain",
+"etages": 1
+},
+"exposed_copper_chest": {
+"n": "Coffre en cuivre exposé",
+"c": 6,
+"img": "block/exposed_copper",
+"etages": 1
+},
+"exposed_copper_door": {
+"n": "Porte en cuivre exposé",
+"c": 6,
+"img": "item/exposed_copper_door",
+"etages": 1
+},
+"exposed_copper_golem_statue": {
+"n": "Statue de golem de cuivre exposé",
+"c": 6,
+"img": "block/copper_block",
+"etages": 1
+},
+"exposed_copper_grate": {
+"n": "Grille en cuivre exposé",
+"c": 6,
+"img": "block/exposed_copper_grate",
+"etages": 1
+},
+"exposed_copper_lantern": {
+"n": "Lanterne en cuivre exposé",
+"c": 6,
+"img": "item/exposed_copper_lantern",
+"etages": 1
+},
+"exposed_copper_trapdoor": {
+"n": "Trappe en cuivre exposé",
+"c": 6,
+"img": "block/exposed_copper_trapdoor",
+"etages": 1
+},
+"exposed_cut_copper": {
+"n": "Cuivre taillé exposé",
+"c": 6,
+"img": "block/exposed_cut_copper",
+"etages": 1
+},
+"exposed_cut_copper_slab": {
+"n": "Dalle de cuivre taillé exposé",
+"c": 6,
+"img": "block/exposed_cut_copper",
+"etages": 1
+},
+"exposed_cut_copper_stairs": {
+"n": "Escalier en cuivre taillé exposé",
+"c": 6,
+"img": "block/exposed_cut_copper",
+"etages": 1
+},
+"exposed_lightning_rod": {
+"n": "Paratonnerre exposé",
+"c": 6,
+"img": "block/exposed_lightning_rod",
+"etages": 1
+},
+"eye_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/eye_armor_trim_smithing_template",
+"etages": 1
+},
+"farmland": {
+"n": "Terre labourée",
+"c": 6,
+"img": "block/dirt",
+"etages": 1
+},
+"feather": {
+"n": "Plume",
+"c": 5,
+"img": "item/feather",
+"etages": 1
+},
+"fermented_spider_eye": {
+"n": "Oeil d'araignée fermenté",
+"c": 5,
+"img": "item/fermented_spider_eye",
+"etages": 1
+},
+"fern": {
+"n": "Fougère",
+"c": 6,
+"img": "block/fern",
+"etages": 1
+},
+"field_masoned_banner_pattern": {
+"n": "Motif de champ maçonné pour bannière",
+"c": 5,
+"img": "item/field_masoned_banner_pattern",
+"etages": 1
+},
+"filled_map": {
+"n": "Carte",
+"c": 3,
+"img": "item/filled_map",
+"etages": 1
+},
+"fire_charge": {
+"n": "Charge de feu",
+"c": 1,
+"img": "item/fire_charge",
+"etages": 1
+},
+"fire_coral": {
+"n": "Corail de feu",
+"c": 6,
+"img": "block/fire_coral",
+"etages": 1
+},
+"fire_coral_block": {
+"n": "Bloc de corail de feu",
+"c": 6,
+"img": "block/fire_coral_block",
+"etages": 1
+},
+"fire_coral_fan": {
+"n": "Gorgone de corail de feu",
+"c": 6,
+"img": "block/fire_coral_fan",
+"etages": 1
+},
+"firefly_bush": {
+"n": "Buisson à lucioles",
+"c": 6,
+"img": "item/firefly_bush",
+"etages": 1
+},
+"firework_rocket": {
+"n": "Fusée de feu d'artifice",
+"c": 1,
+"img": "item/firework_rocket",
+"etages": 1
+},
+"firework_star": {
+"n": "Étoile de feu d'artifice",
+"c": 5,
+"img": "item/firework_star",
+"etages": 1
+},
+"fishing_rod": {
+"n": "Canne à pêche",
+"c": 3,
+"img": "item/fishing_rod",
+"etages": 1
+},
+"fletching_table": {
+"n": "Table d'archerie",
+"c": 6,
+"img": "block/fletching_table_front",
+"etages": 1
+},
+"flint": {
+"n": "Silex",
+"c": 5,
+"img": "item/flint",
+"etages": 1
+},
+"flint_and_steel": {
+"n": "Briquet",
+"c": 3,
+"img": "item/flint_and_steel",
+"etages": 1
+},
+"flow_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/flow_armor_trim_smithing_template",
+"etages": 1
+},
+"flow_banner_pattern": {
+"n": "Motif de bannière",
+"c": 5,
+"img": "item/flow_banner_pattern",
+"etages": 1
+},
+"flow_pottery_sherd": {
+"n": "Tesson de poterie de tourbillon",
+"c": 5,
+"img": "item/flow_pottery_sherd",
+"etages": 1
+},
+"flower_banner_pattern": {
+"n": "Motif de bannière",
+"c": 5,
+"img": "item/flower_banner_pattern",
+"etages": 1
+},
+"flower_pot": {
+"n": "Pot de fleurs",
+"c": 6,
+"img": "item/flower_pot",
+"etages": 1
+},
+"flowering_azalea": {
+"n": "Azalée fleurie",
+"c": 6,
+"img": "block/azalea_plant",
+"etages": 1
+},
+"flowering_azalea_leaves": {
+"n": "Feuilles d'azalée fleurie",
+"c": 6,
+"img": "block/flowering_azalea_leaves",
+"etages": 1
+},
+"fox_spawn_egg": {
+"n": "Oeuf d'apparition de renard",
+"c": 5,
+"img": "item/fox_spawn_egg",
+"etages": 1
+},
+"friend_pottery_sherd": {
+"n": "Tesson de poterie d'ami",
+"c": 5,
+"img": "item/friend_pottery_sherd",
+"etages": 1
+},
+"frog_spawn_egg": {
+"n": "Oeuf d'apparition de grenouille",
+"c": 5,
+"img": "item/frog_spawn_egg",
+"etages": 1
+},
+"frogspawn": {
+"n": "Oeufs de grenouille",
+"c": 6,
+"img": "block/frogspawn",
+"etages": 1
+},
+"frostbite_spawn_egg": {
+"n": "Oeuf d'apparition de givré",
+"c": 5,
+"img": "item/frostbite_spawn_egg",
+"etages": 1
+},
+"furnace": {
+"n": "Fourneau",
+"c": 6,
+"img": "block/furnace_front",
+"etages": 1
+},
+"furnace_minecart": {
+"n": "Wagonnet motorisé",
+"c": 3,
+"img": "item/furnace_minecart",
+"etages": 1
+},
+"ghast_spawn_egg": {
+"n": "Oeuf d'apparition de Ghast",
+"c": 5,
+"img": "item/ghast_spawn_egg",
+"etages": 1
+},
+"ghast_tear": {
+"n": "Larme de Ghast",
+"c": 5,
+"img": "item/ghast_tear",
+"etages": 1
+},
+"gilded_blackstone": {
+"n": "Roche noire dorée",
+"c": 6,
+"img": "block/gilded_blackstone",
+"etages": 1
+},
+"glass": {
+"n": "Verre",
+"c": 6,
+"img": "block/glass",
+"etages": 1
+},
+"glass_bottle": {
+"n": "Fiole",
+"c": 4,
+"img": "item/glass_bottle",
+"etages": 1
+},
+"glass_pane": {
+"n": "Vitre",
+"c": 6,
+"img": "block/glass",
+"etages": 1
+},
+"glistering_melon_slice": {
+"n": "Tranche de pastèque scintillante",
+"c": 5,
+"img": "item/glistering_melon_slice",
+"etages": 1
+},
+"globe_banner_pattern": {
+"n": "Motif de bannière",
+"c": 5,
+"img": "item/globe_banner_pattern",
+"etages": 1
+},
+"glow_berries": {
+"n": "Baies lumineuses",
+"c": 4,
+"img": "item/glow_berries",
+"etages": 1
+},
+"glow_ink_sac": {
+"n": "Poche d'encre luisante",
+"c": 5,
+"img": "item/glow_ink_sac",
+"etages": 1
+},
+"glow_item_frame": {
+"n": "Cadre luisant",
+"c": 5,
+"img": "item/glow_item_frame",
+"etages": 1
+},
+"glow_lichen": {
+"n": "Lichen lumineux",
+"c": 6,
+"img": "block/glow_lichen",
+"etages": 1
+},
+"glow_squid_spawn_egg": {
+"n": "Oeuf d'apparition de poulpe luisant",
+"c": 5,
+"img": "item/glow_squid_spawn_egg",
+"etages": 1
+},
+"glowstone": {
+"n": "Pierre lumineuse",
+"c": 6,
+"img": "block/glowstone",
+"etages": 1
+},
+"glowstone_dust": {
+"n": "Poudre lumineuse",
+"c": 5,
+"img": "item/glowstone_dust",
+"etages": 1
+},
+"goat_horn": {
+"n": "Corne de chèvre",
+"c": 3,
+"img": "item/goat_horn",
+"etages": 1
+},
+"goat_spawn_egg": {
+"n": "Oeuf d'apparition de chèvre",
+"c": 5,
+"img": "item/goat_spawn_egg",
+"etages": 1
+},
+"gold_block": {
+"n": "Bloc d'or",
+"c": 6,
+"img": "block/gold_block",
+"etages": 1
+},
+"gold_ingot": {
+"n": "Lingot d'or",
+"c": 5,
+"img": "item/gold_ingot",
+"etages": 1
+},
+"gold_nugget": {
+"n": "Pépite d'or",
+"c": 5,
+"img": "item/gold_nugget",
+"etages": 1
+},
+"gold_ore": {
+"n": "Minerai d'or",
+"c": 5,
+"img": "block/gold_ore",
+"etages": 1
+},
+"golden_apple": {
+"n": "Pomme dorée",
+"c": 4,
+"img": "item/golden_apple",
+"etages": 1
+},
+"golden_axe": {
+"n": "Hache en or",
+"c": 1,
+"img": "item/golden_axe",
+"etages": 1
+},
+"golden_boots": {
+"n": "Bottes en or",
+"c": 2,
+"img": "item/golden_boots",
+"etages": 1
+},
+"golden_carrot": {
+"n": "Carotte dorée",
+"c": 4,
+"img": "item/golden_carrot",
+"etages": 1
+},
+"golden_chestplate": {
+"n": "Plastron en or",
+"c": 2,
+"img": "item/golden_chestplate",
+"etages": 1
+},
+"golden_dandelion": {
+"n": "Pissenlit doré",
+"c": 6,
+"img": "block/golden_dandelion",
+"etages": 1
+},
+"golden_helmet": {
+"n": "Casque en or",
+"c": 2,
+"img": "item/golden_helmet",
+"etages": 1
+},
+"golden_hoe": {
+"n": "Houe en or",
+"c": 3,
+"img": "item/golden_hoe",
+"etages": 1
+},
+"golden_horse_armor": {
+"n": "Armure en or pour cheval",
+"c": 2,
+"img": "item/golden_horse_armor",
+"etages": 1
+},
+"golden_leggings": {
+"n": "Jambières en or",
+"c": 2,
+"img": "item/golden_leggings",
+"etages": 1
+},
+"golden_nautilus_armor": {
+"n": "Armure en or pour nautile",
+"c": 2,
+"img": "item/golden_nautilus_armor",
+"etages": 1
+},
+"golden_pickaxe": {
+"n": "Pioche en or",
+"c": 3,
+"img": "item/golden_pickaxe",
+"etages": 1
+},
+"golden_shovel": {
+"n": "Pelle en or",
+"c": 3,
+"img": "item/golden_shovel",
+"etages": 1
+},
+"golden_spear": {
+"n": "Lance en or",
+"c": 1,
+"img": "item/golden_spear",
+"etages": 1
+},
+"golden_sword": {
+"n": "Épée en or",
+"c": 1,
+"img": "item/golden_sword",
+"etages": 1
+},
+"granite": {
+"n": "Granite",
+"c": 6,
+"img": "block/granite",
+"etages": 1
+},
+"granite_slab": {
+"n": "Dalle de granite",
+"c": 6,
+"img": "block/granite",
+"etages": 1
+},
+"granite_stairs": {
+"n": "Escalier en granite",
+"c": 6,
+"img": "block/granite",
+"etages": 1
+},
+"granite_wall": {
+"n": "Muret de granite",
+"c": 6,
+"img": "block/granite",
+"etages": 1
+},
+"grass_block": {
+"n": "Bloc d'herbe",
+"c": 6,
+"img": "block/grass_block_side",
+"etages": 1
+},
+"gravel": {
+"n": "Gravier",
+"c": 6,
+"img": "block/gravel",
+"etages": 1
+},
+"gray_banner": {
+"n": "Bannière grise",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"gray_bed": {
+"n": "Lit gris",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"gray_bundle": {
+"n": "Sac gris",
+"c": 3,
+"img": "item/gray_bundle",
+"etages": 1
+},
+"gray_candle": {
+"n": "Bougie grise",
+"c": 6,
+"img": "item/gray_candle",
+"etages": 1
+},
+"gray_carpet": {
+"n": "Tapis gris",
+"c": 6,
+"img": "block/gray_wool",
+"etages": 1
+},
+"gray_concrete": {
+"n": "Béton gris",
+"c": 6,
+"img": "block/gray_concrete",
+"etages": 1
+},
+"gray_concrete_powder": {
+"n": "Béton gris en poudre",
+"c": 6,
+"img": "block/gray_concrete_powder",
+"etages": 1
+},
+"gray_concrete_slab": {
+"n": "Dalle de béton gris",
+"c": 6,
+"img": "block/gray_concrete",
+"etages": 1
+},
+"gray_concrete_stairs": {
+"n": "Escalier en béton gris",
+"c": 6,
+"img": "block/gray_concrete",
+"etages": 1
+},
+"gray_cushion": {
+"n": "Coussin gris",
+"c": 5,
+"img": "item/gray_cushion",
+"etages": 1
+},
+"gray_dye": {
+"n": "Teinture grise",
+"c": 5,
+"img": "item/gray_dye",
+"etages": 1
+},
+"gray_glazed_terracotta": {
+"n": "Terre cuite émaillée grise",
+"c": 6,
+"img": "block/gray_glazed_terracotta",
+"etages": 1
+},
+"gray_harness": {
+"n": "Harnais gris",
+"c": 2,
+"img": "item/gray_harness",
+"etages": 1
+},
+"gray_shulker_box": {
+"n": "Boîte de Shulker grise",
+"c": 6,
+"img": "block/gray_shulker_box",
+"etages": 1
+},
+"gray_stained_glass": {
+"n": "Verre gris",
+"c": 6,
+"img": "block/gray_stained_glass",
+"etages": 1
+},
+"gray_stained_glass_pane": {
+"n": "Vitre grise",
+"c": 6,
+"img": "block/gray_stained_glass",
+"etages": 1
+},
+"gray_terracotta": {
+"n": "Terre cuite grise",
+"c": 6,
+"img": "block/gray_terracotta",
+"etages": 1
+},
+"gray_wool": {
+"n": "Laine grise",
+"c": 6,
+"img": "block/gray_wool",
+"etages": 1
+},
+"gray_wool_slab": {
+"n": "Dalle de laine grise",
+"c": 6,
+"img": "block/gray_wool",
+"etages": 1
+},
+"gray_wool_stairs": {
+"n": "Escalier en laine grise",
+"c": 6,
+"img": "block/gray_wool",
+"etages": 1
+},
+"green_banner": {
+"n": "Bannière verte",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"green_bed": {
+"n": "Lit vert",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"green_bundle": {
+"n": "Sac vert",
+"c": 3,
+"img": "item/green_bundle",
+"etages": 1
+},
+"green_candle": {
+"n": "Bougie verte",
+"c": 6,
+"img": "item/green_candle",
+"etages": 1
+},
+"green_carpet": {
+"n": "Tapis vert",
+"c": 6,
+"img": "block/green_wool",
+"etages": 1
+},
+"green_concrete": {
+"n": "Béton vert",
+"c": 6,
+"img": "block/green_concrete",
+"etages": 1
+},
+"green_concrete_powder": {
+"n": "Béton vert en poudre",
+"c": 6,
+"img": "block/green_concrete_powder",
+"etages": 1
+},
+"green_concrete_slab": {
+"n": "Dalle de béton vert",
+"c": 6,
+"img": "block/green_concrete",
+"etages": 1
+},
+"green_concrete_stairs": {
+"n": "Escalier en béton vert",
+"c": 6,
+"img": "block/green_concrete",
+"etages": 1
+},
+"green_cushion": {
+"n": "Coussin vert",
+"c": 5,
+"img": "item/green_cushion",
+"etages": 1
+},
+"green_dye": {
+"n": "Teinture verte",
+"c": 5,
+"img": "item/green_dye",
+"etages": 1
+},
+"green_glazed_terracotta": {
+"n": "Terre cuite émaillée verte",
+"c": 6,
+"img": "block/green_glazed_terracotta",
+"etages": 1
+},
+"green_harness": {
+"n": "Harnais vert",
+"c": 2,
+"img": "item/green_harness",
+"etages": 1
+},
+"green_shulker_box": {
+"n": "Boîte de Shulker verte",
+"c": 6,
+"img": "block/green_shulker_box",
+"etages": 1
+},
+"green_stained_glass": {
+"n": "Verre vert",
+"c": 6,
+"img": "block/green_stained_glass",
+"etages": 1
+},
+"green_stained_glass_pane": {
+"n": "Vitre verte",
+"c": 6,
+"img": "block/green_stained_glass",
+"etages": 1
+},
+"green_terracotta": {
+"n": "Terre cuite verte",
+"c": 6,
+"img": "block/green_terracotta",
+"etages": 1
+},
+"green_wool": {
+"n": "Laine verte",
+"c": 6,
+"img": "block/green_wool",
+"etages": 1
+},
+"green_wool_slab": {
+"n": "Dalle de laine verte",
+"c": 6,
+"img": "block/green_wool",
+"etages": 1
+},
+"green_wool_stairs": {
+"n": "Escalier en laine verte",
+"c": 6,
+"img": "block/green_wool",
+"etages": 1
+},
+"grindstone": {
+"n": "Meule",
+"c": 6,
+"img": "block/grindstone_side",
+"etages": 1
+},
+"guardian_spawn_egg": {
+"n": "Oeuf d'apparition de gardien",
+"c": 5,
+"img": "item/guardian_spawn_egg",
+"etages": 1
+},
+"gunpowder": {
+"n": "Poudre à canon",
+"c": 5,
+"img": "item/gunpowder",
+"etages": 1
+},
+"guster_banner_pattern": {
+"n": "Motif de bannière",
+"c": 5,
+"img": "item/guster_banner_pattern",
+"etages": 1
+},
+"guster_pottery_sherd": {
+"n": "Tesson de poterie de rafaleur",
+"c": 5,
+"img": "item/guster_pottery_sherd",
+"etages": 1
+},
+"hanging_roots": {
+"n": "Racines suspendues",
+"c": 6,
+"img": "block/hanging_roots",
+"etages": 1
+},
+"happy_ghast_spawn_egg": {
+"n": "Oeuf d'apparition de Ghast joyeux",
+"c": 5,
+"img": "item/happy_ghast_spawn_egg",
+"etages": 1
+},
+"hay_block": {
+"n": "Botte de paille",
+"c": 6,
+"img": "block/hay_block_side",
+"etages": 1
+},
+"heart_of_the_sea": {
+"n": "Coeur de la mer",
+"c": 5,
+"img": "item/heart_of_the_sea",
+"etages": 1
+},
+"heart_pottery_sherd": {
+"n": "Tesson de poterie de coeur",
+"c": 5,
+"img": "item/heart_pottery_sherd",
+"etages": 1
+},
+"heartbreak_pottery_sherd": {
+"n": "Tesson de poterie de coeur brisé",
+"c": 5,
+"img": "item/heartbreak_pottery_sherd",
+"etages": 1
+},
+"heavy_core": {
+"n": "Noyau lourd",
+"c": 6,
+"img": "block/heavy_core",
+"etages": 1
+},
+"heavy_weighted_pressure_plate": {
+"n": "Plaque de pression pondérée lourde",
+"c": 6,
+"img": "block/iron_block",
+"etages": 1
+},
+"hoglin_spawn_egg": {
+"n": "Oeuf d'apparition de Hoglin",
+"c": 5,
+"img": "item/hoglin_spawn_egg",
+"etages": 1
+},
+"honey_block": {
+"n": "Bloc de miel",
+"c": 6,
+"img": "block/honey_block_side",
+"etages": 1
+},
+"honey_bottle": {
+"n": "Fiole de miel",
+"c": 4,
+"img": "item/honey_bottle",
+"etages": 1
+},
+"honeycomb": {
+"n": "Rayon de miel",
+"c": 5,
+"img": "item/honeycomb",
+"etages": 1
+},
+"honeycomb_block": {
+"n": "Bloc de rayon de miel",
+"c": 6,
+"img": "block/honeycomb_block",
+"etages": 1
+},
+"hopper": {
+"n": "Entonnoir",
+"c": 6,
+"img": "item/hopper",
+"etages": 1
+},
+"hopper_minecart": {
+"n": "Wagonnet à entonnoir",
+"c": 3,
+"img": "item/hopper_minecart",
+"etages": 1
+},
+"horn_coral": {
+"n": "Corail corné",
+"c": 6,
+"img": "block/horn_coral",
+"etages": 1
+},
+"horn_coral_block": {
+"n": "Bloc de corail corné",
+"c": 6,
+"img": "block/horn_coral_block",
+"etages": 1
+},
+"horn_coral_fan": {
+"n": "Gorgone de corail corné",
+"c": 6,
+"img": "block/horn_coral_fan",
+"etages": 1
+},
+"horse_spawn_egg": {
+"n": "Oeuf d'apparition de cheval",
+"c": 5,
+"img": "item/horse_spawn_egg",
+"etages": 1
+},
+"host_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/host_armor_trim_smithing_template",
+"etages": 1
+},
+"howl_pottery_sherd": {
+"n": "Tesson de poterie de loup",
+"c": 5,
+"img": "item/howl_pottery_sherd",
+"etages": 1
+},
+"husk_spawn_egg": {
+"n": "Oeuf d'apparition de momifié",
+"c": 5,
+"img": "item/husk_spawn_egg",
+"etages": 1
+},
+"ice": {
+"n": "Glace",
+"c": 6,
+"img": "block/ice",
+"etages": 1
+},
+"ice_ball": {
+"n": "Boule de glace",
+"c": 5,
+"img": "item/ice_ball",
+"etages": 1
+},
+"ice_crystal": {
+"n": "Cristal de glace",
+"c": 6,
+"img": "item/ice_crystal",
+"etages": 1
+},
+"icicle": {
+"n": "Pointe de glace",
+"c": 6,
+"img": "item/icicle",
+"etages": 1
+},
+"infested_chiseled_stone_bricks": {
+"n": "Pierre sculptée infestée",
+"c": 6,
+"img": "block/chiseled_stone_bricks",
+"etages": 1
+},
+"infested_cobblestone": {
+"n": "Pierres infestées",
+"c": 6,
+"img": "block/cobblestone",
+"etages": 1
+},
+"infested_cracked_stone_bricks": {
+"n": "Pierre taillée craquelée infestée",
+"c": 6,
+"img": "block/cracked_stone_bricks",
+"etages": 1
+},
+"infested_deepslate": {
+"n": "Ardoise des abîmes infestée",
+"c": 6,
+"img": "block/deepslate",
+"etages": 1
+},
+"infested_mossy_stone_bricks": {
+"n": "Pierre taillée moussue infestée",
+"c": 6,
+"img": "block/mossy_stone_bricks",
+"etages": 1
+},
+"infested_stone": {
+"n": "Roche infestée",
+"c": 6,
+"img": "block/stone",
+"etages": 1
+},
+"infested_stone_bricks": {
+"n": "Pierre taillée infestée",
+"c": 6,
+"img": "block/stone_bricks",
+"etages": 1
+},
+"ink_sac": {
+"n": "Poche d'encre",
+"c": 5,
+"img": "item/ink_sac",
+"etages": 1
+},
+"iron_axe": {
+"n": "Hache en fer",
+"c": 1,
+"img": "item/iron_axe",
+"etages": 1
+},
+"iron_bars": {
+"n": "Barreaux de fer",
+"c": 6,
+"img": "block/iron_bars",
+"etages": 1
+},
+"iron_block": {
+"n": "Bloc de fer",
+"c": 6,
+"img": "block/iron_block",
+"etages": 1
+},
+"iron_boots": {
+"n": "Bottes en fer",
+"c": 2,
+"img": "item/iron_boots",
+"etages": 1
+},
+"iron_chain": {
+"n": "Chaîne en fer",
+"c": 6,
+"img": "item/iron_chain",
+"etages": 1
+},
+"iron_chestplate": {
+"n": "Plastron en fer",
+"c": 2,
+"img": "item/iron_chestplate",
+"etages": 1
+},
+"iron_door": {
+"n": "Porte en fer",
+"c": 6,
+"img": "item/iron_door",
+"etages": 1
+},
+"iron_golem_spawn_egg": {
+"n": "Oeuf d'apparition de golem de fer",
+"c": 5,
+"img": "item/iron_golem_spawn_egg",
+"etages": 1
+},
+"iron_helmet": {
+"n": "Casque en fer",
+"c": 2,
+"img": "item/iron_helmet",
+"etages": 1
+},
+"iron_hoe": {
+"n": "Houe en fer",
+"c": 3,
+"img": "item/iron_hoe",
+"etages": 1
+},
+"iron_horse_armor": {
+"n": "Armure en fer pour cheval",
+"c": 2,
+"img": "item/iron_horse_armor",
+"etages": 1
+},
+"iron_ingot": {
+"n": "Lingot de fer",
+"c": 5,
+"img": "item/iron_ingot",
+"etages": 1
+},
+"iron_leggings": {
+"n": "Jambières en fer",
+"c": 2,
+"img": "item/iron_leggings",
+"etages": 1
+},
+"iron_nautilus_armor": {
+"n": "Armure en fer pour nautile",
+"c": 2,
+"img": "item/iron_nautilus_armor",
+"etages": 1
+},
+"iron_nugget": {
+"n": "Pépite de fer",
+"c": 5,
+"img": "item/iron_nugget",
+"etages": 1
+},
+"iron_ore": {
+"n": "Minerai de fer",
+"c": 5,
+"img": "block/iron_ore",
+"etages": 1
+},
+"iron_pickaxe": {
+"n": "Pioche en fer",
+"c": 3,
+"img": "item/iron_pickaxe",
+"etages": 1
+},
+"iron_shovel": {
+"n": "Pelle en fer",
+"c": 3,
+"img": "item/iron_shovel",
+"etages": 1
+},
+"iron_spear": {
+"n": "Lance en fer",
+"c": 1,
+"img": "item/iron_spear",
+"etages": 1
+},
+"iron_sword": {
+"n": "Épée en fer",
+"c": 1,
+"img": "item/iron_sword",
+"etages": 1
+},
+"iron_trapdoor": {
+"n": "Trappe en fer",
+"c": 6,
+"img": "block/iron_trapdoor",
+"etages": 1
+},
+"item_frame": {
+"n": "Cadre",
+"c": 5,
+"img": "item/item_frame",
+"etages": 1
+},
+"jack_o_lantern": {
+"n": "Citrouille-lanterne",
+"c": 6,
+"img": "block/jack_o_lantern",
+"etages": 1
+},
+"jigsaw": {
+"n": "Bloc de puzzle",
+"c": 6,
+"img": "block/jigsaw_top",
+"etages": 1
+},
+"jukebox": {
+"n": "Jukebox",
+"c": 6,
+"img": "block/jukebox_side",
+"etages": 1
+},
+"jungle_boat": {
+"n": "Bateau en acajou",
+"c": 3,
+"img": "item/jungle_boat",
+"etages": 1
+},
+"jungle_button": {
+"n": "Bouton en acajou",
+"c": 6,
+"img": "block/jungle_planks",
+"etages": 1
+},
+"jungle_chest_boat": {
+"n": "Bateau de stockage en acajou",
+"c": 3,
+"img": "item/jungle_chest_boat",
+"etages": 1
+},
+"jungle_door": {
+"n": "Porte en acajou",
+"c": 6,
+"img": "item/jungle_door",
+"etages": 1
+},
+"jungle_fence": {
+"n": "Barrière en acajou",
+"c": 6,
+"img": "block/jungle_planks",
+"etages": 1
+},
+"jungle_fence_gate": {
+"n": "Portillon en acajou",
+"c": 6,
+"img": "block/jungle_planks",
+"etages": 1
+},
+"jungle_hanging_sign": {
+"n": "Pancarte suspendue en acajou",
+"c": 6,
+"img": "item/jungle_hanging_sign",
+"etages": 1
+},
+"jungle_leaves": {
+"n": "Feuilles d'acajou",
+"c": 6,
+"img": "block/jungle_leaves",
+"etages": 1
+},
+"jungle_log": {
+"n": "Bûche d'acajou",
+"c": 6,
+"img": "block/jungle_log",
+"etages": 1
+},
+"jungle_planks": {
+"n": "Planches d'acajou",
+"c": 6,
+"img": "block/jungle_planks",
+"etages": 1
+},
+"jungle_pressure_plate": {
+"n": "Plaque de pression en acajou",
+"c": 6,
+"img": "block/jungle_planks",
+"etages": 1
+},
+"jungle_pyramid_map": {
+"n": "Carte de pyramide de la jungle",
+"c": 3,
+"img": "item/jungle_pyramid_map",
+"etages": 1
+},
+"jungle_sapling": {
+"n": "Pousse d'acajou",
+"c": 6,
+"img": "block/jungle_sapling",
+"etages": 1
+},
+"jungle_shelf": {
+"n": "Étagère en acajou",
+"c": 6,
+"img": "block/stripped_jungle_log",
+"etages": 1
+},
+"jungle_sign": {
+"n": "Pancarte en acajou",
+"c": 6,
+"img": "item/jungle_sign",
+"etages": 1
+},
+"jungle_slab": {
+"n": "Dalle en acajou",
+"c": 6,
+"img": "block/jungle_planks",
+"etages": 1
+},
+"jungle_stairs": {
+"n": "Escalier en acajou",
+"c": 6,
+"img": "block/jungle_planks",
+"etages": 1
+},
+"jungle_trapdoor": {
+"n": "Trappe en acajou",
+"c": 6,
+"img": "block/jungle_trapdoor",
+"etages": 1
+},
+"jungle_wood": {
+"n": "Bois d'acajou",
+"c": 6,
+"img": "block/jungle_log",
+"etages": 1
+},
+"kelp": {
+"n": "Algue",
+"c": 6,
+"img": "item/kelp",
+"etages": 1
+},
+"knowledge_book": {
+"n": "Livre des connaissances",
+"c": 5,
+"img": "item/knowledge_book",
+"etages": 1
+},
+"ladder": {
+"n": "Échelle",
+"c": 6,
+"img": "block/ladder",
+"etages": 1
+},
+"lantern": {
+"n": "Lanterne",
+"c": 6,
+"img": "item/lantern",
+"etages": 1
+},
+"lapis_block": {
+"n": "Bloc de lapis-lazuli",
+"c": 6,
+"img": "block/lapis_block",
+"etages": 1
+},
+"lapis_lazuli": {
+"n": "Lapis-lazuli",
+"c": 5,
+"img": "item/lapis_lazuli",
+"etages": 1
+},
+"lapis_ore": {
+"n": "Minerai de lapis-lazuli",
+"c": 5,
+"img": "block/lapis_ore",
+"etages": 1
+},
+"large_amethyst_bud": {
+"n": "Grand cristal d'améthyste",
+"c": 6,
+"img": "block/large_amethyst_bud",
+"etages": 1
+},
+"large_fern": {
+"n": "Grande fougère",
+"c": 6,
+"img": "block/large_fern_top",
+"etages": 1
+},
+"lava_bucket": {
+"n": "Seau de lave",
+"c": 3,
+"img": "item/lava_bucket",
+"etages": 1
+},
+"lead": {
+"n": "Laisse",
+"c": 3,
+"img": "item/lead",
+"etages": 1
+},
+"leaf_litter": {
+"n": "Tas de feuilles",
+"c": 6,
+"img": "item/leaf_litter",
+"etages": 1
+},
+"leather": {
+"n": "Cuir",
+"c": 5,
+"img": "item/leather",
+"etages": 1
+},
+"leather_boots": {
+"n": "Bottes en cuir",
+"c": 2,
+"img": "item/leather_boots",
+"etages": 1
+},
+"leather_chestplate": {
+"n": "Tunique en cuir",
+"c": 2,
+"img": "item/leather_chestplate",
+"etages": 1
+},
+"leather_helmet": {
+"n": "Chapeau en cuir",
+"c": 2,
+"img": "item/leather_helmet",
+"etages": 1
+},
+"leather_horse_armor": {
+"n": "Armure en cuir pour cheval",
+"c": 2,
+"img": "item/leather_horse_armor",
+"etages": 1
+},
+"leather_leggings": {
+"n": "Pantalon en cuir",
+"c": 2,
+"img": "item/leather_leggings",
+"etages": 1
+},
+"lectern": {
+"n": "Pupitre",
+"c": 6,
+"img": "block/lectern_front",
+"etages": 1
+},
+"lever": {
+"n": "Levier",
+"c": 6,
+"img": "block/lever",
+"etages": 1
+},
+"light": {
+"n": "Lumière",
+"c": 6,
+"img": "item/light_15",
+"etages": 1
+},
+"light_blue_banner": {
+"n": "Bannière bleu clair",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"light_blue_bed": {
+"n": "Lit bleu clair",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"light_blue_bundle": {
+"n": "Sac bleu clair",
+"c": 3,
+"img": "item/light_blue_bundle",
+"etages": 1
+},
+"light_blue_candle": {
+"n": "Bougie bleu clair",
+"c": 6,
+"img": "item/light_blue_candle",
+"etages": 1
+},
+"light_blue_carpet": {
+"n": "Tapis bleu clair",
+"c": 6,
+"img": "block/light_blue_wool",
+"etages": 1
+},
+"light_blue_concrete": {
+"n": "Béton bleu clair",
+"c": 6,
+"img": "block/light_blue_concrete",
+"etages": 1
+},
+"light_blue_concrete_powder": {
+"n": "Béton bleu clair en poudre",
+"c": 6,
+"img": "block/light_blue_concrete_powder",
+"etages": 1
+},
+"light_blue_concrete_slab": {
+"n": "Dalle de béton bleu clair",
+"c": 6,
+"img": "block/light_blue_concrete",
+"etages": 1
+},
+"light_blue_concrete_stairs": {
+"n": "Escalier en béton bleu clair",
+"c": 6,
+"img": "block/light_blue_concrete",
+"etages": 1
+},
+"light_blue_cushion": {
+"n": "Coussin bleu clair",
+"c": 5,
+"img": "item/light_blue_cushion",
+"etages": 1
+},
+"light_blue_dye": {
+"n": "Teinture bleu clair",
+"c": 5,
+"img": "item/light_blue_dye",
+"etages": 1
+},
+"light_blue_glazed_terracotta": {
+"n": "Terre cuite émaillée bleu clair",
+"c": 6,
+"img": "block/light_blue_glazed_terracotta",
+"etages": 1
+},
+"light_blue_harness": {
+"n": "Harnais bleu clair",
+"c": 2,
+"img": "item/light_blue_harness",
+"etages": 1
+},
+"light_blue_shulker_box": {
+"n": "Boîte de Shulker bleu clair",
+"c": 6,
+"img": "block/light_blue_shulker_box",
+"etages": 1
+},
+"light_blue_stained_glass": {
+"n": "Verre bleu clair",
+"c": 6,
+"img": "block/light_blue_stained_glass",
+"etages": 1
+},
+"light_blue_stained_glass_pane": {
+"n": "Vitre bleu clair",
+"c": 6,
+"img": "block/light_blue_stained_glass",
+"etages": 1
+},
+"light_blue_terracotta": {
+"n": "Terre cuite bleu clair",
+"c": 6,
+"img": "block/light_blue_terracotta",
+"etages": 1
+},
+"light_blue_wool": {
+"n": "Laine bleu clair",
+"c": 6,
+"img": "block/light_blue_wool",
+"etages": 1
+},
+"light_blue_wool_slab": {
+"n": "Dalle de laine bleu clair",
+"c": 6,
+"img": "block/light_blue_wool",
+"etages": 1
+},
+"light_blue_wool_stairs": {
+"n": "Escalier en laine bleu clair",
+"c": 6,
+"img": "block/light_blue_wool",
+"etages": 1
+},
+"light_gray_banner": {
+"n": "Bannière gris clair",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"light_gray_bed": {
+"n": "Lit gris clair",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"light_gray_bundle": {
+"n": "Sac gris clair",
+"c": 3,
+"img": "item/light_gray_bundle",
+"etages": 1
+},
+"light_gray_candle": {
+"n": "Bougie gris clair",
+"c": 6,
+"img": "item/light_gray_candle",
+"etages": 1
+},
+"light_gray_carpet": {
+"n": "Tapis gris clair",
+"c": 6,
+"img": "block/light_gray_wool",
+"etages": 1
+},
+"light_gray_concrete": {
+"n": "Béton gris clair",
+"c": 6,
+"img": "block/light_gray_concrete",
+"etages": 1
+},
+"light_gray_concrete_powder": {
+"n": "Béton gris clair en poudre",
+"c": 6,
+"img": "block/light_gray_concrete_powder",
+"etages": 1
+},
+"light_gray_concrete_slab": {
+"n": "Dalle de béton gris clair",
+"c": 6,
+"img": "block/light_gray_concrete",
+"etages": 1
+},
+"light_gray_concrete_stairs": {
+"n": "Escalier en béton gris clair",
+"c": 6,
+"img": "block/light_gray_concrete",
+"etages": 1
+},
+"light_gray_cushion": {
+"n": "Coussin gris clair",
+"c": 5,
+"img": "item/light_gray_cushion",
+"etages": 1
+},
+"light_gray_dye": {
+"n": "Teinture gris clair",
+"c": 5,
+"img": "item/light_gray_dye",
+"etages": 1
+},
+"light_gray_glazed_terracotta": {
+"n": "Terre cuite émaillée gris clair",
+"c": 6,
+"img": "block/light_gray_glazed_terracotta",
+"etages": 1
+},
+"light_gray_harness": {
+"n": "Harnais gris clair",
+"c": 2,
+"img": "item/light_gray_harness",
+"etages": 1
+},
+"light_gray_shulker_box": {
+"n": "Boîte de Shulker gris clair",
+"c": 6,
+"img": "block/light_gray_shulker_box",
+"etages": 1
+},
+"light_gray_stained_glass": {
+"n": "Verre gris clair",
+"c": 6,
+"img": "block/light_gray_stained_glass",
+"etages": 1
+},
+"light_gray_stained_glass_pane": {
+"n": "Vitre gris clair",
+"c": 6,
+"img": "block/light_gray_stained_glass",
+"etages": 1
+},
+"light_gray_terracotta": {
+"n": "Terre cuite gris clair",
+"c": 6,
+"img": "block/light_gray_terracotta",
+"etages": 1
+},
+"light_gray_wool": {
+"n": "Laine gris clair",
+"c": 6,
+"img": "block/light_gray_wool",
+"etages": 1
+},
+"light_gray_wool_slab": {
+"n": "Dalle de laine gris clair",
+"c": 6,
+"img": "block/light_gray_wool",
+"etages": 1
+},
+"light_gray_wool_stairs": {
+"n": "Escalier en laine gris clair",
+"c": 6,
+"img": "block/light_gray_wool",
+"etages": 1
+},
+"light_weighted_pressure_plate": {
+"n": "Plaque de pression pondérée légère",
+"c": 6,
+"img": "block/gold_block",
+"etages": 1
+},
+"lightning_rod": {
+"n": "Paratonnerre",
+"c": 6,
+"img": "block/lightning_rod",
+"etages": 1
+},
+"lilac": {
+"n": "Lilas",
+"c": 6,
+"img": "block/lilac_top",
+"etages": 1
+},
+"lily_of_the_valley": {
+"n": "Muguet",
+"c": 6,
+"img": "block/lily_of_the_valley",
+"etages": 1
+},
+"lily_pad": {
+"n": "Nénuphar",
+"c": 6,
+"img": "block/lily_pad",
+"etages": 1
+},
+"lime_banner": {
+"n": "Bannière vert clair",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"lime_bed": {
+"n": "Lit vert clair",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"lime_bundle": {
+"n": "Sac vert clair",
+"c": 3,
+"img": "item/lime_bundle",
+"etages": 1
+},
+"lime_candle": {
+"n": "Bougie vert clair",
+"c": 6,
+"img": "item/lime_candle",
+"etages": 1
+},
+"lime_carpet": {
+"n": "Tapis vert clair",
+"c": 6,
+"img": "block/lime_wool",
+"etages": 1
+},
+"lime_concrete": {
+"n": "Béton vert clair",
+"c": 6,
+"img": "block/lime_concrete",
+"etages": 1
+},
+"lime_concrete_powder": {
+"n": "Béton vert clair en poudre",
+"c": 6,
+"img": "block/lime_concrete_powder",
+"etages": 1
+},
+"lime_concrete_slab": {
+"n": "Dalle de béton vert clair",
+"c": 6,
+"img": "block/lime_concrete",
+"etages": 1
+},
+"lime_concrete_stairs": {
+"n": "Escalier en béton vert clair",
+"c": 6,
+"img": "block/lime_concrete",
+"etages": 1
+},
+"lime_cushion": {
+"n": "Coussin vert clair",
+"c": 5,
+"img": "item/lime_cushion",
+"etages": 1
+},
+"lime_dye": {
+"n": "Teinture vert clair",
+"c": 5,
+"img": "item/lime_dye",
+"etages": 1
+},
+"lime_glazed_terracotta": {
+"n": "Terre cuite émaillée vert clair",
+"c": 6,
+"img": "block/lime_glazed_terracotta",
+"etages": 1
+},
+"lime_harness": {
+"n": "Harnais vert clair",
+"c": 2,
+"img": "item/lime_harness",
+"etages": 1
+},
+"lime_shulker_box": {
+"n": "Boîte de Shulker vert clair",
+"c": 6,
+"img": "block/lime_shulker_box",
+"etages": 1
+},
+"lime_stained_glass": {
+"n": "Verre vert clair",
+"c": 6,
+"img": "block/lime_stained_glass",
+"etages": 1
+},
+"lime_stained_glass_pane": {
+"n": "Vitre vert clair",
+"c": 6,
+"img": "block/lime_stained_glass",
+"etages": 1
+},
+"lime_terracotta": {
+"n": "Terre cuite vert clair",
+"c": 6,
+"img": "block/lime_terracotta",
+"etages": 1
+},
+"lime_wool": {
+"n": "Laine vert clair",
+"c": 6,
+"img": "block/lime_wool",
+"etages": 1
+},
+"lime_wool_slab": {
+"n": "Dalle de laine vert clair",
+"c": 6,
+"img": "block/lime_wool",
+"etages": 1
+},
+"lime_wool_stairs": {
+"n": "Escalier en laine vert clair",
+"c": 6,
+"img": "block/lime_wool",
+"etages": 1
+},
+"lingering_potion": {
+"n": "Potion persistante",
+"c": 4,
+"img": "item/potion_overlay",
+"etages": 1
+},
+"llama_spawn_egg": {
+"n": "Oeuf d'apparition de lama",
+"c": 5,
+"img": "item/llama_spawn_egg",
+"etages": 1
+},
+"lodestone": {
+"n": "Magnétite",
+"c": 6,
+"img": "block/lodestone_side",
+"etages": 1
+},
+"loom": {
+"n": "Métier à tisser",
+"c": 6,
+"img": "block/loom_front",
+"etages": 1
+},
+"mace": {
+"n": "Masse",
+"c": 1,
+"img": "item/mace",
+"etages": 1
+},
+"magenta_banner": {
+"n": "Bannière magenta",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"magenta_bed": {
+"n": "Lit magenta",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"magenta_bundle": {
+"n": "Sac magenta",
+"c": 3,
+"img": "item/magenta_bundle",
+"etages": 1
+},
+"magenta_candle": {
+"n": "Bougie magenta",
+"c": 6,
+"img": "item/magenta_candle",
+"etages": 1
+},
+"magenta_carpet": {
+"n": "Tapis magenta",
+"c": 6,
+"img": "block/magenta_wool",
+"etages": 1
+},
+"magenta_concrete": {
+"n": "Béton magenta",
+"c": 6,
+"img": "block/magenta_concrete",
+"etages": 1
+},
+"magenta_concrete_powder": {
+"n": "Béton magenta en poudre",
+"c": 6,
+"img": "block/magenta_concrete_powder",
+"etages": 1
+},
+"magenta_concrete_slab": {
+"n": "Dalle de béton magenta",
+"c": 6,
+"img": "block/magenta_concrete",
+"etages": 1
+},
+"magenta_concrete_stairs": {
+"n": "Escalier en béton magenta",
+"c": 6,
+"img": "block/magenta_concrete",
+"etages": 1
+},
+"magenta_cushion": {
+"n": "Coussin magenta",
+"c": 5,
+"img": "item/magenta_cushion",
+"etages": 1
+},
+"magenta_dye": {
+"n": "Teinture magenta",
+"c": 5,
+"img": "item/magenta_dye",
+"etages": 1
+},
+"magenta_glazed_terracotta": {
+"n": "Terre cuite émaillée magenta",
+"c": 6,
+"img": "block/magenta_glazed_terracotta",
+"etages": 1
+},
+"magenta_harness": {
+"n": "Harnais magenta",
+"c": 2,
+"img": "item/magenta_harness",
+"etages": 1
+},
+"magenta_shulker_box": {
+"n": "Boîte de Shulker magenta",
+"c": 6,
+"img": "block/magenta_shulker_box",
+"etages": 1
+},
+"magenta_stained_glass": {
+"n": "Verre magenta",
+"c": 6,
+"img": "block/magenta_stained_glass",
+"etages": 1
+},
+"magenta_stained_glass_pane": {
+"n": "Vitre magenta",
+"c": 6,
+"img": "block/magenta_stained_glass",
+"etages": 1
+},
+"magenta_terracotta": {
+"n": "Terre cuite magenta",
+"c": 6,
+"img": "block/magenta_terracotta",
+"etages": 1
+},
+"magenta_wool": {
+"n": "Laine magenta",
+"c": 6,
+"img": "block/magenta_wool",
+"etages": 1
+},
+"magenta_wool_slab": {
+"n": "Dalle de laine magenta",
+"c": 6,
+"img": "block/magenta_wool",
+"etages": 1
+},
+"magenta_wool_stairs": {
+"n": "Escalier en laine magenta",
+"c": 6,
+"img": "block/magenta_wool",
+"etages": 1
+},
+"magma_block": {
+"n": "Bloc de magma",
+"c": 6,
+"img": "block/magma",
+"etages": 3
+},
+"magma_cream": {
+"n": "Crème de magma",
+"c": 5,
+"img": "item/magma_cream",
+"etages": 1
+},
+"magma_cube_spawn_egg": {
+"n": "Oeuf d'apparition de cube de magma",
+"c": 5,
+"img": "item/magma_cube_spawn_egg",
+"etages": 1
+},
+"mangrove_boat": {
+"n": "Bateau en palétuvier",
+"c": 3,
+"img": "item/mangrove_boat",
+"etages": 1
+},
+"mangrove_button": {
+"n": "Bouton en palétuvier",
+"c": 6,
+"img": "block/mangrove_planks",
+"etages": 1
+},
+"mangrove_chest_boat": {
+"n": "Bateau de stockage en palétuvier",
+"c": 3,
+"img": "item/mangrove_chest_boat",
+"etages": 1
+},
+"mangrove_door": {
+"n": "Porte en palétuvier",
+"c": 6,
+"img": "item/mangrove_door",
+"etages": 1
+},
+"mangrove_fence": {
+"n": "Barrière en palétuvier",
+"c": 6,
+"img": "block/mangrove_planks",
+"etages": 1
+},
+"mangrove_fence_gate": {
+"n": "Portillon en palétuvier",
+"c": 6,
+"img": "block/mangrove_planks",
+"etages": 1
+},
+"mangrove_hanging_sign": {
+"n": "Pancarte suspendue en palétuvier",
+"c": 6,
+"img": "item/mangrove_hanging_sign",
+"etages": 1
+},
+"mangrove_leaves": {
+"n": "Feuilles de palétuvier",
+"c": 6,
+"img": "block/mangrove_leaves",
+"etages": 1
+},
+"mangrove_log": {
+"n": "Bûche de palétuvier",
+"c": 6,
+"img": "block/mangrove_log",
+"etages": 1
+},
+"mangrove_planks": {
+"n": "Planches de palétuvier",
+"c": 6,
+"img": "block/mangrove_planks",
+"etages": 1
+},
+"mangrove_pressure_plate": {
+"n": "Plaque de pression en palétuvier",
+"c": 6,
+"img": "block/mangrove_planks",
+"etages": 1
+},
+"mangrove_propagule": {
+"n": "Propagule de palétuvier",
+"c": 6,
+"img": "item/mangrove_propagule",
+"etages": 1
+},
+"mangrove_roots": {
+"n": "Racines de palétuvier",
+"c": 6,
+"img": "block/mangrove_roots_side",
+"etages": 1
+},
+"mangrove_shelf": {
+"n": "Étagère en palétuvier",
+"c": 6,
+"img": "block/stripped_mangrove_log",
+"etages": 1
+},
+"mangrove_sign": {
+"n": "Pancarte en palétuvier",
+"c": 6,
+"img": "item/mangrove_sign",
+"etages": 1
+},
+"mangrove_slab": {
+"n": "Dalle en palétuvier",
+"c": 6,
+"img": "block/mangrove_planks",
+"etages": 1
+},
+"mangrove_stairs": {
+"n": "Escalier en palétuvier",
+"c": 6,
+"img": "block/mangrove_planks",
+"etages": 1
+},
+"mangrove_trapdoor": {
+"n": "Trappe en palétuvier",
+"c": 6,
+"img": "block/mangrove_trapdoor",
+"etages": 1
+},
+"mangrove_wood": {
+"n": "Bois de palétuvier",
+"c": 6,
+"img": "block/mangrove_log",
+"etages": 1
+},
+"map": {
+"n": "Carte vierge",
+"c": 3,
+"img": "item/map",
+"etages": 1
+},
+"medium_amethyst_bud": {
+"n": "Cristal moyen d'améthyste",
+"c": 6,
+"img": "block/medium_amethyst_bud",
+"etages": 1
+},
+"melon": {
+"n": "Pastèque",
+"c": 6,
+"img": "block/melon_side",
+"etages": 1
+},
+"melon_seeds": {
+"n": "Graines de pastèque",
+"c": 5,
+"img": "item/melon_seeds",
+"etages": 1
+},
+"melon_slice": {
+"n": "Tranche de pastèque",
+"c": 4,
+"img": "item/melon_slice",
+"etages": 1
+},
+"milk_bucket": {
+"n": "Seau de lait",
+"c": 4,
+"img": "item/milk_bucket",
+"etages": 1
+},
+"minecart": {
+"n": "Wagonnet",
+"c": 3,
+"img": "item/minecart",
+"etages": 1
+},
+"miner_pottery_sherd": {
+"n": "Tesson de poterie de mineur",
+"c": 5,
+"img": "item/miner_pottery_sherd",
+"etages": 1
+},
+"mojang_banner_pattern": {
+"n": "Motif de bannière",
+"c": 5,
+"img": "item/mojang_banner_pattern",
+"etages": 1
+},
+"mooshroom_spawn_egg": {
+"n": "Oeuf d'apparition de Mooshroom",
+"c": 5,
+"img": "item/mooshroom_spawn_egg",
+"etages": 1
+},
+"moss_block": {
+"n": "Bloc de mousse",
+"c": 6,
+"img": "block/moss_block",
+"etages": 1
+},
+"moss_carpet": {
+"n": "Tapis de mousse",
+"c": 6,
+"img": "block/moss_block",
+"etages": 1
+},
+"mossy_cobblestone": {
+"n": "Pierres moussues",
+"c": 6,
+"img": "block/mossy_cobblestone",
+"etages": 1
+},
+"mossy_cobblestone_slab": {
+"n": "Dalle de pierres moussues",
+"c": 6,
+"img": "block/mossy_cobblestone",
+"etages": 1
+},
+"mossy_cobblestone_stairs": {
+"n": "Escalier en pierres moussues",
+"c": 6,
+"img": "block/mossy_cobblestone",
+"etages": 1
+},
+"mossy_cobblestone_wall": {
+"n": "Muret de pierres moussues",
+"c": 6,
+"img": "block/mossy_cobblestone",
+"etages": 1
+},
+"mossy_stone_brick_slab": {
+"n": "Dalle de pierre taillée moussue",
+"c": 6,
+"img": "block/mossy_stone_bricks",
+"etages": 1
+},
+"mossy_stone_brick_stairs": {
+"n": "Escalier en pierre taillée moussue",
+"c": 6,
+"img": "block/mossy_stone_bricks",
+"etages": 1
+},
+"mossy_stone_brick_wall": {
+"n": "Muret de pierre taillée moussue",
+"c": 6,
+"img": "block/mossy_stone_bricks",
+"etages": 1
+},
+"mossy_stone_bricks": {
+"n": "Pierre taillée moussue",
+"c": 6,
+"img": "block/mossy_stone_bricks",
+"etages": 1
+},
+"mourner_pottery_sherd": {
+"n": "Tesson de poterie de pleureur",
+"c": 5,
+"img": "item/mourner_pottery_sherd",
+"etages": 1
+},
+"mud": {
+"n": "Boue",
+"c": 6,
+"img": "block/mud",
+"etages": 1
+},
+"mud_brick_slab": {
+"n": "Dalle de briques de terre crue",
+"c": 6,
+"img": "block/mud_bricks",
+"etages": 1
+},
+"mud_brick_stairs": {
+"n": "Escalier en briques de terre crue",
+"c": 6,
+"img": "block/mud_bricks",
+"etages": 1
+},
+"mud_brick_wall": {
+"n": "Muret de briques de terre crue",
+"c": 6,
+"img": "block/mud_bricks",
+"etages": 1
+},
+"mud_bricks": {
+"n": "Briques de terre crue",
+"c": 6,
+"img": "block/mud_bricks",
+"etages": 1
+},
+"muddy_mangrove_roots": {
+"n": "Racines de palétuvier boueuses",
+"c": 6,
+"img": "block/muddy_mangrove_roots_side",
+"etages": 1
+},
+"mule_spawn_egg": {
+"n": "Oeuf d'apparition de mule",
+"c": 5,
+"img": "item/mule_spawn_egg",
+"etages": 1
+},
+"mushroom_stem": {
+"n": "Tige de champignon",
+"c": 6,
+"img": "block/mushroom_stem",
+"etages": 1
+},
+"mushroom_stew": {
+"n": "Soupe de champignons",
+"c": 4,
+"img": "item/mushroom_stew",
+"etages": 1
+},
+"music_disc_11": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_11",
+"etages": 1
+},
+"music_disc_13": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_13",
+"etages": 1
+},
+"music_disc_5": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_5",
+"etages": 1
+},
+"music_disc_blocks": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_blocks",
+"etages": 1
+},
+"music_disc_bounce": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_bounce",
+"etages": 1
+},
+"music_disc_cat": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_cat",
+"etages": 1
+},
+"music_disc_chirp": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_chirp",
+"etages": 1
+},
+"music_disc_creator": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_creator",
+"etages": 1
+},
+"music_disc_creator_music_box": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_creator_music_box",
+"etages": 1
+},
+"music_disc_far": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_far",
+"etages": 1
+},
+"music_disc_flurry": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_flurry",
+"etages": 1
+},
+"music_disc_lava_chicken": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_lava_chicken",
+"etages": 1
+},
+"music_disc_mall": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_mall",
+"etages": 1
+},
+"music_disc_mellohi": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_mellohi",
+"etages": 1
+},
+"music_disc_otherside": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_otherside",
+"etages": 1
+},
+"music_disc_pigstep": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_pigstep",
+"etages": 1
+},
+"music_disc_precipice": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_precipice",
+"etages": 1
+},
+"music_disc_relic": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_relic",
+"etages": 1
+},
+"music_disc_stal": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_stal",
+"etages": 1
+},
+"music_disc_strad": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_strad",
+"etages": 1
+},
+"music_disc_tears": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_tears",
+"etages": 1
+},
+"music_disc_wait": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_wait",
+"etages": 1
+},
+"music_disc_ward": {
+"n": "Disque de musique",
+"c": 5,
+"img": "item/music_disc_ward",
+"etages": 1
+},
+"mutton": {
+"n": "Mouton cru",
+"c": 4,
+"img": "item/mutton",
+"etages": 1
+},
+"mycelium": {
+"n": "Mycélium",
+"c": 6,
+"img": "block/mycelium_side",
+"etages": 1
+},
+"name_tag": {
+"n": "Étiquette",
+"c": 3,
+"img": "item/name_tag",
+"etages": 1
+},
+"nautilus_shell": {
+"n": "Coquille de nautile",
+"c": 5,
+"img": "item/nautilus_shell",
+"etages": 1
+},
+"nautilus_spawn_egg": {
+"n": "Oeuf d'apparition de nautile",
+"c": 5,
+"img": "item/nautilus_spawn_egg",
+"etages": 1
+},
+"nether_brick": {
+"n": "Brique du Nether",
+"c": 5,
+"img": "item/nether_brick",
+"etages": 1
+},
+"nether_brick_fence": {
+"n": "Barrière en briques du Nether",
+"c": 6,
+"img": "block/nether_bricks",
+"etages": 1
+},
+"nether_brick_slab": {
+"n": "Dalle de briques du Nether",
+"c": 6,
+"img": "block/nether_bricks",
+"etages": 1
+},
+"nether_brick_stairs": {
+"n": "Escalier en briques du Nether",
+"c": 6,
+"img": "block/nether_bricks",
+"etages": 1
+},
+"nether_brick_wall": {
+"n": "Muret de briques du Nether",
+"c": 6,
+"img": "block/nether_bricks",
+"etages": 1
+},
+"nether_bricks": {
+"n": "Briques du Nether",
+"c": 6,
+"img": "block/nether_bricks",
+"etages": 1
+},
+"nether_gold_ore": {
+"n": "Minerai d'or du Nether",
+"c": 5,
+"img": "block/nether_gold_ore",
+"etages": 1
+},
+"nether_quartz_ore": {
+"n": "Minerai de quartz du Nether",
+"c": 5,
+"img": "block/nether_quartz_ore",
+"etages": 1
+},
+"nether_sprouts": {
+"n": "Germes du Nether",
+"c": 6,
+"img": "item/nether_sprouts",
+"etages": 1
+},
+"nether_star": {
+"n": "Étoile du Nether",
+"c": 5,
+"img": "item/nether_star",
+"etages": 1
+},
+"nether_wart": {
+"n": "Verrues du Nether",
+"c": 5,
+"img": "item/nether_wart",
+"etages": 1
+},
+"nether_wart_block": {
+"n": "Bloc de verrues du Nether",
+"c": 6,
+"img": "block/nether_wart_block",
+"etages": 1
+},
+"netherite_axe": {
+"n": "Hache en netherite",
+"c": 1,
+"img": "item/netherite_axe",
+"etages": 1
+},
+"netherite_block": {
+"n": "Bloc de netherite",
+"c": 6,
+"img": "block/netherite_block",
+"etages": 1
+},
+"netherite_boots": {
+"n": "Bottes en netherite",
+"c": 2,
+"img": "item/netherite_boots",
+"etages": 1
+},
+"netherite_chestplate": {
+"n": "Plastron en netherite",
+"c": 2,
+"img": "item/netherite_chestplate",
+"etages": 1
+},
+"netherite_helmet": {
+"n": "Casque en netherite",
+"c": 2,
+"img": "item/netherite_helmet",
+"etages": 1
+},
+"netherite_hoe": {
+"n": "Houe en netherite",
+"c": 3,
+"img": "item/netherite_hoe",
+"etages": 1
+},
+"netherite_horse_armor": {
+"n": "Armure en netherite pour cheval",
+"c": 2,
+"img": "item/netherite_horse_armor",
+"etages": 1
+},
+"netherite_ingot": {
+"n": "Lingot de netherite",
+"c": 5,
+"img": "item/netherite_ingot",
+"etages": 1
+},
+"netherite_leggings": {
+"n": "Jambières en netherite",
+"c": 2,
+"img": "item/netherite_leggings",
+"etages": 1
+},
+"netherite_nautilus_armor": {
+"n": "Armure en netherite pour nautile",
+"c": 2,
+"img": "item/netherite_nautilus_armor",
+"etages": 1
+},
+"netherite_pickaxe": {
+"n": "Pioche en netherite",
+"c": 3,
+"img": "item/netherite_pickaxe",
+"etages": 1
+},
+"netherite_scrap": {
+"n": "Fragments de netherite",
+"c": 5,
+"img": "item/netherite_scrap",
+"etages": 1
+},
+"netherite_shovel": {
+"n": "Pelle en netherite",
+"c": 3,
+"img": "item/netherite_shovel",
+"etages": 1
+},
+"netherite_spear": {
+"n": "Lance en netherite",
+"c": 1,
+"img": "item/netherite_spear",
+"etages": 1
+},
+"netherite_sword": {
+"n": "Épée en netherite",
+"c": 1,
+"img": "item/netherite_sword",
+"etages": 1
+},
+"netherite_upgrade_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/netherite_upgrade_smithing_template",
+"etages": 1
+},
+"netherrack": {
+"n": "Netherrack",
+"c": 6,
+"img": "block/netherrack",
+"etages": 1
+},
+"note_block": {
+"n": "Bloc musical",
+"c": 6,
+"img": "block/note_block",
+"etages": 1
+},
+"oak_boat": {
+"n": "Bateau en chêne",
+"c": 3,
+"img": "item/oak_boat",
+"etages": 1
+},
+"oak_button": {
+"n": "Bouton en chêne",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"oak_chest_boat": {
+"n": "Bateau de stockage en chêne",
+"c": 3,
+"img": "item/oak_chest_boat",
+"etages": 1
+},
+"oak_door": {
+"n": "Porte en chêne",
+"c": 6,
+"img": "item/oak_door",
+"etages": 1
+},
+"oak_fence": {
+"n": "Barrière en chêne",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"oak_fence_gate": {
+"n": "Portillon en chêne",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"oak_hanging_sign": {
+"n": "Pancarte suspendue en chêne",
+"c": 6,
+"img": "item/oak_hanging_sign",
+"etages": 1
+},
+"oak_leaves": {
+"n": "Feuilles de chêne",
+"c": 6,
+"img": "block/oak_leaves",
+"etages": 1
+},
+"oak_log": {
+"n": "Bûche de chêne",
+"c": 6,
+"img": "block/oak_log",
+"etages": 1
+},
+"oak_planks": {
+"n": "Planches de chêne",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"oak_pressure_plate": {
+"n": "Plaque de pression en chêne",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"oak_sapling": {
+"n": "Pousse de chêne",
+"c": 6,
+"img": "block/oak_sapling",
+"etages": 1
+},
+"oak_shelf": {
+"n": "Étagère en chêne",
+"c": 6,
+"img": "block/stripped_oak_log",
+"etages": 1
+},
+"oak_sign": {
+"n": "Pancarte en chêne",
+"c": 6,
+"img": "item/oak_sign",
+"etages": 1
+},
+"oak_slab": {
+"n": "Dalle en chêne",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"oak_stairs": {
+"n": "Escalier en chêne",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"oak_trapdoor": {
+"n": "Trappe en chêne",
+"c": 6,
+"img": "block/oak_trapdoor",
+"etages": 1
+},
+"oak_wood": {
+"n": "Bois de chêne",
+"c": 6,
+"img": "block/oak_log",
+"etages": 1
+},
+"observer": {
+"n": "Observateur",
+"c": 6,
+"img": "block/observer_front",
+"etages": 1
+},
+"obsidian": {
+"n": "Obsidienne",
+"c": 6,
+"img": "block/obsidian",
+"etages": 1
+},
+"ocean_monument_map": {
+"n": "Carte de monument océanique",
+"c": 3,
+"img": "item/ocean_monument_map",
+"etages": 1
+},
+"ocelot_spawn_egg": {
+"n": "Oeuf d'apparition d'ocelot",
+"c": 5,
+"img": "item/ocelot_spawn_egg",
+"etages": 1
+},
+"ochre_froglight": {
+"n": "Grelampe ocrée",
+"c": 6,
+"img": "block/ochre_froglight_side",
+"etages": 1
+},
+"ominous_bottle": {
+"n": "Fiole funeste",
+"c": 4,
+"img": "item/ominous_bottle",
+"etages": 1
+},
+"ominous_trial_key": {
+"n": "Clé des épreuves funeste",
+"c": 5,
+"img": "item/ominous_trial_key",
+"etages": 1
+},
+"open_eyeblossom": {
+"n": "Oeilchidée ouverte",
+"c": 6,
+"img": "block/open_eyeblossom",
+"etages": 1
+},
+"orange_banner": {
+"n": "Bannière orange",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"orange_bed": {
+"n": "Lit orange",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"orange_bundle": {
+"n": "Sac orange",
+"c": 3,
+"img": "item/orange_bundle",
+"etages": 1
+},
+"orange_candle": {
+"n": "Bougie orange",
+"c": 6,
+"img": "item/orange_candle",
+"etages": 1
+},
+"orange_carpet": {
+"n": "Tapis orange",
+"c": 6,
+"img": "block/orange_wool",
+"etages": 1
+},
+"orange_concrete": {
+"n": "Béton orange",
+"c": 6,
+"img": "block/orange_concrete",
+"etages": 1
+},
+"orange_concrete_powder": {
+"n": "Béton orange en poudre",
+"c": 6,
+"img": "block/orange_concrete_powder",
+"etages": 1
+},
+"orange_concrete_slab": {
+"n": "Dalle de béton orange",
+"c": 6,
+"img": "block/orange_concrete",
+"etages": 1
+},
+"orange_concrete_stairs": {
+"n": "Escalier en béton orange",
+"c": 6,
+"img": "block/orange_concrete",
+"etages": 1
+},
+"orange_cushion": {
+"n": "Coussin orange",
+"c": 5,
+"img": "item/orange_cushion",
+"etages": 1
+},
+"orange_dye": {
+"n": "Teinture orange",
+"c": 5,
+"img": "item/orange_dye",
+"etages": 1
+},
+"orange_glazed_terracotta": {
+"n": "Terre cuite émaillée orange",
+"c": 6,
+"img": "block/orange_glazed_terracotta",
+"etages": 1
+},
+"orange_harness": {
+"n": "Harnais orange",
+"c": 2,
+"img": "item/orange_harness",
+"etages": 1
+},
+"orange_poplar_leaves": {
+"n": "Feuilles de peuplier orange",
+"c": 6,
+"img": "block/orange_poplar_leaves",
+"etages": 1
+},
+"orange_shulker_box": {
+"n": "Boîte de Shulker orange",
+"c": 6,
+"img": "block/orange_shulker_box",
+"etages": 1
+},
+"orange_stained_glass": {
+"n": "Verre orange",
+"c": 6,
+"img": "block/orange_stained_glass",
+"etages": 1
+},
+"orange_stained_glass_pane": {
+"n": "Vitre orange",
+"c": 6,
+"img": "block/orange_stained_glass",
+"etages": 1
+},
+"orange_terracotta": {
+"n": "Terre cuite orange",
+"c": 6,
+"img": "block/orange_terracotta",
+"etages": 1
+},
+"orange_tulip": {
+"n": "Tulipe orange",
+"c": 6,
+"img": "block/orange_tulip",
+"etages": 1
+},
+"orange_wool": {
+"n": "Laine orange",
+"c": 6,
+"img": "block/orange_wool",
+"etages": 1
+},
+"orange_wool_slab": {
+"n": "Dalle de laine orange",
+"c": 6,
+"img": "block/orange_wool",
+"etages": 1
+},
+"orange_wool_stairs": {
+"n": "Escalier en laine orange",
+"c": 6,
+"img": "block/orange_wool",
+"etages": 1
+},
+"oxeye_daisy": {
+"n": "Marguerite",
+"c": 6,
+"img": "block/oxeye_daisy",
+"etages": 1
+},
+"oxidized_chiseled_copper": {
+"n": "Cuivre sculpté oxydé",
+"c": 6,
+"img": "block/oxidized_chiseled_copper",
+"etages": 1
+},
+"oxidized_copper": {
+"n": "Cuivre oxydé",
+"c": 6,
+"img": "block/oxidized_copper",
+"etages": 1
+},
+"oxidized_copper_bars": {
+"n": "Barreaux de cuivre oxydé",
+"c": 6,
+"img": "block/oxidized_copper_bars",
+"etages": 1
+},
+"oxidized_copper_bulb": {
+"n": "Ampoule en cuivre oxydé",
+"c": 6,
+"img": "block/oxidized_copper_bulb",
+"etages": 1
+},
+"oxidized_copper_chain": {
+"n": "Chaîne en cuivre oxydé",
+"c": 6,
+"img": "item/oxidized_copper_chain",
+"etages": 1
+},
+"oxidized_copper_chest": {
+"n": "Coffre en cuivre oxydé",
+"c": 6,
+"img": "block/oxidized_copper",
+"etages": 1
+},
+"oxidized_copper_door": {
+"n": "Porte en cuivre oxydé",
+"c": 6,
+"img": "item/oxidized_copper_door",
+"etages": 1
+},
+"oxidized_copper_golem_statue": {
+"n": "Statue de golem de cuivre oxydé",
+"c": 6,
+"img": "block/copper_block",
+"etages": 1
+},
+"oxidized_copper_grate": {
+"n": "Grille en cuivre oxydé",
+"c": 6,
+"img": "block/oxidized_copper_grate",
+"etages": 1
+},
+"oxidized_copper_lantern": {
+"n": "Lanterne en cuivre oxydé",
+"c": 6,
+"img": "item/oxidized_copper_lantern",
+"etages": 1
+},
+"oxidized_copper_trapdoor": {
+"n": "Trappe en cuivre oxydé",
+"c": 6,
+"img": "block/oxidized_copper_trapdoor",
+"etages": 1
+},
+"oxidized_cut_copper": {
+"n": "Cuivre taillé oxydé",
+"c": 6,
+"img": "block/oxidized_cut_copper",
+"etages": 1
+},
+"oxidized_cut_copper_slab": {
+"n": "Dalle de cuivre taillé oxydé",
+"c": 6,
+"img": "block/oxidized_cut_copper",
+"etages": 1
+},
+"oxidized_cut_copper_stairs": {
+"n": "Escalier en cuivre taillé oxydé",
+"c": 6,
+"img": "block/oxidized_cut_copper",
+"etages": 1
+},
+"oxidized_lightning_rod": {
+"n": "Paratonnerre oxydé",
+"c": 6,
+"img": "block/oxidized_lightning_rod",
+"etages": 1
+},
+"packed_ice": {
+"n": "Glace compactée",
+"c": 6,
+"img": "block/packed_ice",
+"etages": 1
+},
+"packed_ice_brick_slab": {
+"n": "Dalle de glace compactée taillée",
+"c": 6,
+"img": "block/packed_ice_bricks",
+"etages": 1
+},
+"packed_ice_brick_stairs": {
+"n": "Escalier en glace compactée taillée",
+"c": 6,
+"img": "block/packed_ice_bricks",
+"etages": 1
+},
+"packed_ice_brick_wall": {
+"n": "Muret de glace compactée taillée",
+"c": 6,
+"img": "block/packed_ice_bricks",
+"etages": 1
+},
+"packed_ice_bricks": {
+"n": "Glace compactée taillée",
+"c": 6,
+"img": "block/packed_ice_bricks",
+"etages": 1
+},
+"packed_mud": {
+"n": "Terre crue",
+"c": 6,
+"img": "block/packed_mud",
+"etages": 1
+},
+"painting": {
+"n": "Tableau",
+"c": 5,
+"img": "item/painting",
+"etages": 1
+},
+"pale_hanging_moss": {
+"n": "Mousse pâle suspendue",
+"c": 6,
+"img": "block/pale_hanging_moss",
+"etages": 1
+},
+"pale_moss_block": {
+"n": "Bloc de mousse pâle",
+"c": 6,
+"img": "block/pale_moss_block",
+"etages": 1
+},
+"pale_moss_carpet": {
+"n": "Tapis de mousse pâle",
+"c": 6,
+"img": "block/pale_moss_carpet",
+"etages": 1
+},
+"pale_oak_boat": {
+"n": "Bateau en chêne pâle",
+"c": 3,
+"img": "item/pale_oak_boat",
+"etages": 1
+},
+"pale_oak_button": {
+"n": "Bouton en chêne pâle",
+"c": 6,
+"img": "block/pale_oak_planks",
+"etages": 1
+},
+"pale_oak_chest_boat": {
+"n": "Bateau de stockage en chêne pâle",
+"c": 3,
+"img": "item/pale_oak_chest_boat",
+"etages": 1
+},
+"pale_oak_door": {
+"n": "Porte en chêne pâle",
+"c": 6,
+"img": "item/pale_oak_door",
+"etages": 1
+},
+"pale_oak_fence": {
+"n": "Barrière en chêne pâle",
+"c": 6,
+"img": "block/pale_oak_planks",
+"etages": 1
+},
+"pale_oak_fence_gate": {
+"n": "Portillon en chêne pâle",
+"c": 6,
+"img": "block/pale_oak_planks",
+"etages": 1
+},
+"pale_oak_hanging_sign": {
+"n": "Pancarte suspendue en chêne pâle",
+"c": 6,
+"img": "item/pale_oak_hanging_sign",
+"etages": 1
+},
+"pale_oak_leaves": {
+"n": "Feuilles de chêne pâle",
+"c": 6,
+"img": "block/pale_oak_leaves",
+"etages": 1
+},
+"pale_oak_log": {
+"n": "Bûche de chêne pâle",
+"c": 6,
+"img": "block/pale_oak_log",
+"etages": 1
+},
+"pale_oak_planks": {
+"n": "Planches de chêne pâle",
+"c": 6,
+"img": "block/pale_oak_planks",
+"etages": 1
+},
+"pale_oak_pressure_plate": {
+"n": "Plaque de pression en chêne pâle",
+"c": 6,
+"img": "block/pale_oak_planks",
+"etages": 1
+},
+"pale_oak_sapling": {
+"n": "Pousse de chêne pâle",
+"c": 6,
+"img": "block/pale_oak_sapling",
+"etages": 1
+},
+"pale_oak_shelf": {
+"n": "Étagère en chêne pâle",
+"c": 6,
+"img": "block/stripped_pale_oak_log",
+"etages": 1
+},
+"pale_oak_sign": {
+"n": "Pancarte en chêne pâle",
+"c": 6,
+"img": "item/pale_oak_sign",
+"etages": 1
+},
+"pale_oak_slab": {
+"n": "Dalle en chêne pâle",
+"c": 6,
+"img": "block/pale_oak_planks",
+"etages": 1
+},
+"pale_oak_stairs": {
+"n": "Escalier en chêne pâle",
+"c": 6,
+"img": "block/pale_oak_planks",
+"etages": 1
+},
+"pale_oak_trapdoor": {
+"n": "Trappe en chêne pâle",
+"c": 6,
+"img": "block/pale_oak_trapdoor",
+"etages": 1
+},
+"pale_oak_wood": {
+"n": "Bois de chêne pâle",
+"c": 6,
+"img": "block/pale_oak_log",
+"etages": 1
+},
+"panda_spawn_egg": {
+"n": "Oeuf d'apparition de panda",
+"c": 5,
+"img": "item/panda_spawn_egg",
+"etages": 1
+},
+"paper": {
+"n": "Papier",
+"c": 5,
+"img": "item/paper",
+"etages": 1
+},
+"parched_spawn_egg": {
+"n": "Oeuf d'apparition de desséché",
+"c": 5,
+"img": "item/parched_spawn_egg",
+"etages": 1
+},
+"parrot_spawn_egg": {
+"n": "Oeuf d'apparition de perroquet",
+"c": 5,
+"img": "item/parrot_spawn_egg",
+"etages": 1
+},
+"pearlescent_froglight": {
+"n": "Grelampe nacrée",
+"c": 6,
+"img": "block/pearlescent_froglight_side",
+"etages": 1
+},
+"peony": {
+"n": "Pivoine",
+"c": 6,
+"img": "block/peony_top",
+"etages": 1
+},
+"petrified_oak_slab": {
+"n": "Dalle en chêne pétrifiée",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"phantom_membrane": {
+"n": "Membrane de Phantom",
+"c": 5,
+"img": "item/phantom_membrane",
+"etages": 1
+},
+"phantom_spawn_egg": {
+"n": "Oeuf d'apparition de Phantom",
+"c": 5,
+"img": "item/phantom_spawn_egg",
+"etages": 1
+},
+"pig_spawn_egg": {
+"n": "Oeuf d'apparition de cochon",
+"c": 5,
+"img": "item/pig_spawn_egg",
+"etages": 1
+},
+"piglin_banner_pattern": {
+"n": "Motif de bannière",
+"c": 5,
+"img": "item/piglin_banner_pattern",
+"etages": 1
+},
+"piglin_brute_spawn_egg": {
+"n": "Oeuf d'apparition de Piglin barbare",
+"c": 5,
+"img": "item/piglin_brute_spawn_egg",
+"etages": 1
+},
+"piglin_head": {
+"n": "Tête de Piglin",
+"c": 6,
+"img": "block/soul_sand",
+"etages": 1
+},
+"piglin_spawn_egg": {
+"n": "Oeuf d'apparition de Piglin",
+"c": 5,
+"img": "item/piglin_spawn_egg",
+"etages": 1
+},
+"pillager_spawn_egg": {
+"n": "Oeuf d'apparition de pillard",
+"c": 5,
+"img": "item/pillager_spawn_egg",
+"etages": 1
+},
+"pink_banner": {
+"n": "Bannière rose",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"pink_bed": {
+"n": "Lit rose",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"pink_bundle": {
+"n": "Sac rose",
+"c": 3,
+"img": "item/pink_bundle",
+"etages": 1
+},
+"pink_candle": {
+"n": "Bougie rose",
+"c": 6,
+"img": "item/pink_candle",
+"etages": 1
+},
+"pink_carpet": {
+"n": "Tapis rose",
+"c": 6,
+"img": "block/pink_wool",
+"etages": 1
+},
+"pink_concrete": {
+"n": "Béton rose",
+"c": 6,
+"img": "block/pink_concrete",
+"etages": 1
+},
+"pink_concrete_powder": {
+"n": "Béton rose en poudre",
+"c": 6,
+"img": "block/pink_concrete_powder",
+"etages": 1
+},
+"pink_concrete_slab": {
+"n": "Dalle de béton rose",
+"c": 6,
+"img": "block/pink_concrete",
+"etages": 1
+},
+"pink_concrete_stairs": {
+"n": "Escalier en béton rose",
+"c": 6,
+"img": "block/pink_concrete",
+"etages": 1
+},
+"pink_cushion": {
+"n": "Coussin rose",
+"c": 5,
+"img": "item/pink_cushion",
+"etages": 1
+},
+"pink_dye": {
+"n": "Teinture rose",
+"c": 5,
+"img": "item/pink_dye",
+"etages": 1
+},
+"pink_glazed_terracotta": {
+"n": "Terre cuite émaillée rose",
+"c": 6,
+"img": "block/pink_glazed_terracotta",
+"etages": 1
+},
+"pink_harness": {
+"n": "Harnais rose",
+"c": 2,
+"img": "item/pink_harness",
+"etages": 1
+},
+"pink_petals": {
+"n": "Pétales roses",
+"c": 6,
+"img": "item/pink_petals",
+"etages": 1
+},
+"pink_shulker_box": {
+"n": "Boîte de Shulker rose",
+"c": 6,
+"img": "block/pink_shulker_box",
+"etages": 1
+},
+"pink_stained_glass": {
+"n": "Verre rose",
+"c": 6,
+"img": "block/pink_stained_glass",
+"etages": 1
+},
+"pink_stained_glass_pane": {
+"n": "Vitre rose",
+"c": 6,
+"img": "block/pink_stained_glass",
+"etages": 1
+},
+"pink_terracotta": {
+"n": "Terre cuite rose",
+"c": 6,
+"img": "block/pink_terracotta",
+"etages": 1
+},
+"pink_tulip": {
+"n": "Tulipe rose",
+"c": 6,
+"img": "block/pink_tulip",
+"etages": 1
+},
+"pink_wool": {
+"n": "Laine rose",
+"c": 6,
+"img": "block/pink_wool",
+"etages": 1
+},
+"pink_wool_slab": {
+"n": "Dalle de laine rose",
+"c": 6,
+"img": "block/pink_wool",
+"etages": 1
+},
+"pink_wool_stairs": {
+"n": "Escalier en laine rose",
+"c": 6,
+"img": "block/pink_wool",
+"etages": 1
+},
+"piston": {
+"n": "Piston",
+"c": 6,
+"img": "block/piston_side",
+"etages": 1
+},
+"pitcher_plant": {
+"n": "Planturne",
+"c": 6,
+"img": "item/pitcher_plant",
+"etages": 1
+},
+"pitcher_pod": {
+"n": "Gousse de planturne",
+"c": 5,
+"img": "item/pitcher_pod",
+"etages": 1
+},
+"plains_village_map": {
+"n": "Carte de village des plaines",
+"c": 3,
+"img": "item/plains_village_map",
+"etages": 1
+},
+"player_head": {
+"n": "Tête de joueur",
+"c": 6,
+"img": "block/soul_sand",
+"etages": 1
+},
+"plenty_pottery_sherd": {
+"n": "Tesson de poterie de richesse",
+"c": 5,
+"img": "item/plenty_pottery_sherd",
+"etages": 1
+},
+"podzol": {
+"n": "Podzol",
+"c": 6,
+"img": "block/podzol_side",
+"etages": 1
+},
+"pointed_dripstone": {
+"n": "Spéléothème pointu",
+"c": 6,
+"img": "item/pointed_dripstone",
+"etages": 1
+},
+"poisonous_potato": {
+"n": "Pomme de terre empoisonnée",
+"c": 4,
+"img": "item/poisonous_potato",
+"etages": 1
+},
+"polar_bear_spawn_egg": {
+"n": "Oeuf d'apparition d'ours blanc",
+"c": 5,
+"img": "item/polar_bear_spawn_egg",
+"etages": 1
+},
+"polished_andesite": {
+"n": "Andésite polie",
+"c": 6,
+"img": "block/polished_andesite",
+"etages": 1
+},
+"polished_andesite_slab": {
+"n": "Dalle d'andésite polie",
+"c": 6,
+"img": "block/polished_andesite",
+"etages": 1
+},
+"polished_andesite_stairs": {
+"n": "Escalier en andésite polie",
+"c": 6,
+"img": "block/polished_andesite",
+"etages": 1
+},
+"polished_basalt": {
+"n": "Basalte poli",
+"c": 6,
+"img": "block/polished_basalt_side",
+"etages": 1
+},
+"polished_blackstone": {
+"n": "Pierre noire",
+"c": 6,
+"img": "block/polished_blackstone",
+"etages": 1
+},
+"polished_blackstone_brick_slab": {
+"n": "Dalle de pierre noire taillée",
+"c": 6,
+"img": "block/polished_blackstone_bricks",
+"etages": 1
+},
+"polished_blackstone_brick_stairs": {
+"n": "Escalier en pierre noire taillée",
+"c": 6,
+"img": "block/polished_blackstone_bricks",
+"etages": 1
+},
+"polished_blackstone_brick_wall": {
+"n": "Muret de pierre noire taillée",
+"c": 6,
+"img": "block/polished_blackstone_bricks",
+"etages": 1
+},
+"polished_blackstone_bricks": {
+"n": "Pierre noire taillée",
+"c": 6,
+"img": "block/polished_blackstone_bricks",
+"etages": 1
+},
+"polished_blackstone_button": {
+"n": "Bouton en pierre noire",
+"c": 6,
+"img": "block/polished_blackstone",
+"etages": 1
+},
+"polished_blackstone_pressure_plate": {
+"n": "Plaque de pression en pierre noire",
+"c": 6,
+"img": "block/polished_blackstone",
+"etages": 1
+},
+"polished_blackstone_slab": {
+"n": "Dalle de pierre noire",
+"c": 6,
+"img": "block/polished_blackstone",
+"etages": 1
+},
+"polished_blackstone_stairs": {
+"n": "Escalier en pierre noire",
+"c": 6,
+"img": "block/polished_blackstone",
+"etages": 1
+},
+"polished_blackstone_wall": {
+"n": "Muret de pierre noire",
+"c": 6,
+"img": "block/polished_blackstone",
+"etages": 1
+},
+"polished_calcite": {
+"n": "Calcite polie",
+"c": 6,
+"img": "block/polished_calcite",
+"etages": 1
+},
+"polished_calcite_brick_slab": {
+"n": "Dalle de calcite polie taillée",
+"c": 6,
+"img": "block/polished_calcite_bricks",
+"etages": 1
+},
+"polished_calcite_brick_stairs": {
+"n": "Escalier en calcite polie taillée",
+"c": 6,
+"img": "block/polished_calcite_bricks",
+"etages": 1
+},
+"polished_calcite_brick_wall": {
+"n": "Muret de calcite polie taillée",
+"c": 6,
+"img": "block/polished_calcite_bricks",
+"etages": 1
+},
+"polished_calcite_bricks": {
+"n": "Calcite polie taillée",
+"c": 6,
+"img": "block/polished_calcite_bricks",
+"etages": 1
+},
+"polished_calcite_slab": {
+"n": "Dalle de calcite polie",
+"c": 6,
+"img": "block/polished_calcite_slab_side",
+"etages": 1
+},
+"polished_calcite_stairs": {
+"n": "Escalier en calcite polie",
+"c": 6,
+"img": "block/polished_calcite",
+"etages": 1
+},
+"polished_calcite_wall": {
+"n": "Muret de calcite polie",
+"c": 6,
+"img": "block/polished_calcite",
+"etages": 1
+},
+"polished_cinnabar": {
+"n": "Cinabre poli",
+"c": 6,
+"img": "block/polished_cinnabar",
+"etages": 1
+},
+"polished_cinnabar_slab": {
+"n": "Dalle de cinabre poli",
+"c": 6,
+"img": "block/polished_cinnabar",
+"etages": 1
+},
+"polished_cinnabar_stairs": {
+"n": "Escalier en cinabre poli",
+"c": 6,
+"img": "block/polished_cinnabar",
+"etages": 1
+},
+"polished_cinnabar_wall": {
+"n": "Muret de cinabre poli",
+"c": 6,
+"img": "block/polished_cinnabar",
+"etages": 1
+},
+"polished_deepslate": {
+"n": "Ardoise des abîmes polie",
+"c": 6,
+"img": "block/polished_deepslate",
+"etages": 1
+},
+"polished_deepslate_slab": {
+"n": "Dalle d'ardoise des abîmes polie",
+"c": 6,
+"img": "block/polished_deepslate",
+"etages": 1
+},
+"polished_deepslate_stairs": {
+"n": "Escalier en ardoise des abîmes polie",
+"c": 6,
+"img": "block/polished_deepslate",
+"etages": 1
+},
+"polished_deepslate_wall": {
+"n": "Muret d'ardoise des abîmes polie",
+"c": 6,
+"img": "block/polished_deepslate",
+"etages": 1
+},
+"polished_diorite": {
+"n": "Diorite polie",
+"c": 6,
+"img": "block/polished_diorite",
+"etages": 1
+},
+"polished_diorite_slab": {
+"n": "Dalle de diorite polie",
+"c": 6,
+"img": "block/polished_diorite",
+"etages": 1
+},
+"polished_diorite_stairs": {
+"n": "Escalier en diorite polie",
+"c": 6,
+"img": "block/polished_diorite",
+"etages": 1
+},
+"polished_granite": {
+"n": "Granite poli",
+"c": 6,
+"img": "block/polished_granite",
+"etages": 1
+},
+"polished_granite_slab": {
+"n": "Dalle de granite poli",
+"c": 6,
+"img": "block/polished_granite",
+"etages": 1
+},
+"polished_granite_stairs": {
+"n": "Escalier en granite poli",
+"c": 6,
+"img": "block/polished_granite",
+"etages": 1
+},
+"polished_sulfur": {
+"n": "Soufre poli",
+"c": 6,
+"img": "block/polished_sulfur",
+"etages": 1
+},
+"polished_sulfur_slab": {
+"n": "Dalle de soufre poli",
+"c": 6,
+"img": "block/polished_sulfur",
+"etages": 1
+},
+"polished_sulfur_stairs": {
+"n": "Escalier en soufre poli",
+"c": 6,
+"img": "block/polished_sulfur",
+"etages": 1
+},
+"polished_sulfur_wall": {
+"n": "Muret de soufre poli",
+"c": 6,
+"img": "block/polished_sulfur",
+"etages": 1
+},
+"polished_tuff": {
+"n": "Tuf poli",
+"c": 6,
+"img": "block/polished_tuff",
+"etages": 1
+},
+"polished_tuff_slab": {
+"n": "Dalle de tuf poli",
+"c": 6,
+"img": "block/polished_tuff",
+"etages": 1
+},
+"polished_tuff_stairs": {
+"n": "Escalier en tuf poli",
+"c": 6,
+"img": "block/polished_tuff",
+"etages": 1
+},
+"polished_tuff_wall": {
+"n": "Muret de tuf poli",
+"c": 6,
+"img": "block/polished_tuff",
+"etages": 1
+},
+"poplar_boat": {
+"n": "Bateau en peuplier",
+"c": 3,
+"img": "item/poplar_boat",
+"etages": 1
+},
+"poplar_button": {
+"n": "Bouton en peuplier",
+"c": 6,
+"img": "block/poplar_planks",
+"etages": 1
+},
+"poplar_chest_boat": {
+"n": "Bateau de stockage en peuplier",
+"c": 3,
+"img": "item/poplar_chest_boat",
+"etages": 1
+},
+"poplar_door": {
+"n": "Porte en peuplier",
+"c": 6,
+"img": "item/poplar_door",
+"etages": 1
+},
+"poplar_fence": {
+"n": "Barrière en peuplier",
+"c": 6,
+"img": "block/poplar_planks",
+"etages": 1
+},
+"poplar_fence_gate": {
+"n": "Portillon en peuplier",
+"c": 6,
+"img": "block/poplar_planks",
+"etages": 1
+},
+"poplar_hanging_sign": {
+"n": "Pancarte suspendue en peuplier",
+"c": 6,
+"img": "item/poplar_hanging_sign",
+"etages": 1
+},
+"poplar_log": {
+"n": "Bûche de peuplier",
+"c": 6,
+"img": "block/poplar_log",
+"etages": 1
+},
+"poplar_planks": {
+"n": "Planches de peuplier",
+"c": 6,
+"img": "block/poplar_planks",
+"etages": 1
+},
+"poplar_pressure_plate": {
+"n": "Plaque de pression en peuplier",
+"c": 6,
+"img": "block/poplar_planks",
+"etages": 1
+},
+"poplar_sapling": {
+"n": "Pousse de peuplier",
+"c": 6,
+"img": "block/poplar_sapling",
+"etages": 1
+},
+"poplar_shelf": {
+"n": "Étagère en peuplier",
+"c": 6,
+"img": "block/stripped_poplar_log",
+"etages": 1
+},
+"poplar_sign": {
+"n": "Pancarte en peuplier",
+"c": 6,
+"img": "item/poplar_sign",
+"etages": 1
+},
+"poplar_slab": {
+"n": "Dalle en peuplier",
+"c": 6,
+"img": "block/poplar_planks",
+"etages": 1
+},
+"poplar_stairs": {
+"n": "Escalier en peuplier",
+"c": 6,
+"img": "block/poplar_planks",
+"etages": 1
+},
+"poplar_trapdoor": {
+"n": "Trappe en peuplier",
+"c": 6,
+"img": "block/poplar_trapdoor",
+"etages": 1
+},
+"poplar_wood": {
+"n": "Bois de peuplier",
+"c": 6,
+"img": "block/poplar_log",
+"etages": 1
+},
+"popped_chorus_fruit": {
+"n": "Chorus éclaté",
+"c": 5,
+"img": "item/popped_chorus_fruit",
+"etages": 1
+},
+"poppy": {
+"n": "Coquelicot",
+"c": 6,
+"img": "block/poppy",
+"etages": 1
+},
+"porkchop": {
+"n": "Côtelette de porc crue",
+"c": 4,
+"img": "item/porkchop",
+"etages": 1
+},
+"potato": {
+"n": "Pomme de terre",
+"c": 4,
+"img": "item/potato",
+"etages": 1
+},
+"potent_sulfur": {
+"n": "Soufre concentré",
+"c": 6,
+"img": "block/potent_sulfur",
+"etages": 1
+},
+"potion": {
+"n": "Potion",
+"c": 4,
+"img": "item/potion_overlay",
+"etages": 1
+},
+"powder_snow_bucket": {
+"n": "Seau de neige poudreuse",
+"c": 3,
+"img": "item/powder_snow_bucket",
+"etages": 1
+},
+"powered_rail": {
+"n": "Rails de propulsion",
+"c": 6,
+"img": "block/powered_rail",
+"etages": 1
+},
+"prismarine": {
+"n": "Prismarine",
+"c": 6,
+"img": "block/prismarine",
+"etages": 4
+},
+"prismarine_brick_slab": {
+"n": "Dalle de briques de prismarine",
+"c": 6,
+"img": "block/prismarine_bricks",
+"etages": 1
+},
+"prismarine_brick_stairs": {
+"n": "Escalier en briques de prismarine",
+"c": 6,
+"img": "block/prismarine_bricks",
+"etages": 1
+},
+"prismarine_bricks": {
+"n": "Briques de prismarine",
+"c": 6,
+"img": "block/prismarine_bricks",
+"etages": 1
+},
+"prismarine_crystals": {
+"n": "Cristaux de prismarine",
+"c": 5,
+"img": "item/prismarine_crystals",
+"etages": 1
+},
+"prismarine_shard": {
+"n": "Éclat de prismarine",
+"c": 5,
+"img": "item/prismarine_shard",
+"etages": 1
+},
+"prismarine_slab": {
+"n": "Dalle de prismarine",
+"c": 6,
+"img": "block/prismarine",
+"etages": 4
+},
+"prismarine_stairs": {
+"n": "Escalier en prismarine",
+"c": 6,
+"img": "block/prismarine",
+"etages": 4
+},
+"prismarine_wall": {
+"n": "Muret de prismarine",
+"c": 6,
+"img": "block/prismarine",
+"etages": 4
+},
+"prize_pottery_sherd": {
+"n": "Tesson de poterie de joyau",
+"c": 5,
+"img": "item/prize_pottery_sherd",
+"etages": 1
+},
+"pufferfish": {
+"n": "Poisson-globe",
+"c": 4,
+"img": "item/pufferfish",
+"etages": 1
+},
+"pufferfish_bucket": {
+"n": "Poisson-globe dans un seau",
+"c": 3,
+"img": "item/pufferfish_bucket",
+"etages": 1
+},
+"pufferfish_spawn_egg": {
+"n": "Oeuf d'apparition de poisson-globe",
+"c": 5,
+"img": "item/pufferfish_spawn_egg",
+"etages": 1
+},
+"pumpkin": {
+"n": "Citrouille",
+"c": 6,
+"img": "block/pumpkin_side",
+"etages": 1
+},
+"pumpkin_pie": {
+"n": "Tarte à la citrouille",
+"c": 4,
+"img": "item/pumpkin_pie",
+"etages": 1
+},
+"pumpkin_seeds": {
+"n": "Graines de citrouille",
+"c": 5,
+"img": "item/pumpkin_seeds",
+"etages": 1
+},
+"purple_banner": {
+"n": "Bannière violette",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"purple_bed": {
+"n": "Lit violet",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"purple_bundle": {
+"n": "Sac violet",
+"c": 3,
+"img": "item/purple_bundle",
+"etages": 1
+},
+"purple_candle": {
+"n": "Bougie violette",
+"c": 6,
+"img": "item/purple_candle",
+"etages": 1
+},
+"purple_carpet": {
+"n": "Tapis violet",
+"c": 6,
+"img": "block/purple_wool",
+"etages": 1
+},
+"purple_concrete": {
+"n": "Béton violet",
+"c": 6,
+"img": "block/purple_concrete",
+"etages": 1
+},
+"purple_concrete_powder": {
+"n": "Béton violet en poudre",
+"c": 6,
+"img": "block/purple_concrete_powder",
+"etages": 1
+},
+"purple_concrete_slab": {
+"n": "Dalle de béton violet",
+"c": 6,
+"img": "block/purple_concrete",
+"etages": 1
+},
+"purple_concrete_stairs": {
+"n": "Escalier en béton violet",
+"c": 6,
+"img": "block/purple_concrete",
+"etages": 1
+},
+"purple_cushion": {
+"n": "Coussin violet",
+"c": 5,
+"img": "item/purple_cushion",
+"etages": 1
+},
+"purple_dye": {
+"n": "Teinture violette",
+"c": 5,
+"img": "item/purple_dye",
+"etages": 1
+},
+"purple_glazed_terracotta": {
+"n": "Terre cuite émaillée violette",
+"c": 6,
+"img": "block/purple_glazed_terracotta",
+"etages": 1
+},
+"purple_harness": {
+"n": "Harnais violet",
+"c": 2,
+"img": "item/purple_harness",
+"etages": 1
+},
+"purple_shulker_box": {
+"n": "Boîte de Shulker violette",
+"c": 6,
+"img": "block/purple_shulker_box",
+"etages": 1
+},
+"purple_stained_glass": {
+"n": "Verre violet",
+"c": 6,
+"img": "block/purple_stained_glass",
+"etages": 1
+},
+"purple_stained_glass_pane": {
+"n": "Vitre violette",
+"c": 6,
+"img": "block/purple_stained_glass",
+"etages": 1
+},
+"purple_terracotta": {
+"n": "Terre cuite violette",
+"c": 6,
+"img": "block/purple_terracotta",
+"etages": 1
+},
+"purple_wool": {
+"n": "Laine violette",
+"c": 6,
+"img": "block/purple_wool",
+"etages": 1
+},
+"purple_wool_slab": {
+"n": "Dalle de laine violette",
+"c": 6,
+"img": "block/purple_wool",
+"etages": 1
+},
+"purple_wool_stairs": {
+"n": "Escalier en laine violette",
+"c": 6,
+"img": "block/purple_wool",
+"etages": 1
+},
+"purpur_block": {
+"n": "Bloc de purpur",
+"c": 6,
+"img": "block/purpur_block",
+"etages": 1
+},
+"purpur_pillar": {
+"n": "Pilier de purpur",
+"c": 6,
+"img": "block/purpur_pillar_side",
+"etages": 1
+},
+"purpur_slab": {
+"n": "Dalle de purpur",
+"c": 6,
+"img": "block/purpur_block",
+"etages": 1
+},
+"purpur_stairs": {
+"n": "Escalier en purpur",
+"c": 6,
+"img": "block/purpur_block",
+"etages": 1
+},
+"quartz": {
+"n": "Quartz du Nether",
+"c": 5,
+"img": "item/quartz",
+"etages": 1
+},
+"quartz_block": {
+"n": "Bloc de quartz",
+"c": 6,
+"img": "block/quartz_block_side",
+"etages": 1
+},
+"quartz_bricks": {
+"n": "Briques de quartz",
+"c": 6,
+"img": "block/quartz_bricks",
+"etages": 1
+},
+"quartz_pillar": {
+"n": "Pilier de quartz",
+"c": 6,
+"img": "block/quartz_pillar_side",
+"etages": 1
+},
+"quartz_slab": {
+"n": "Dalle de quartz",
+"c": 6,
+"img": "block/quartz_block_side",
+"etages": 1
+},
+"quartz_stairs": {
+"n": "Escalier en quartz",
+"c": 6,
+"img": "block/quartz_block_side",
+"etages": 1
+},
+"rabbit": {
+"n": "Lapin cru",
+"c": 4,
+"img": "item/rabbit",
+"etages": 1
+},
+"rabbit_foot": {
+"n": "Patte de lapin",
+"c": 5,
+"img": "item/rabbit_foot",
+"etages": 1
+},
+"rabbit_hide": {
+"n": "Peau de lapin",
+"c": 5,
+"img": "item/rabbit_hide",
+"etages": 1
+},
+"rabbit_spawn_egg": {
+"n": "Oeuf d'apparition de lapin",
+"c": 5,
+"img": "item/rabbit_spawn_egg",
+"etages": 1
+},
+"rabbit_stew": {
+"n": "Ragoût de lapin",
+"c": 4,
+"img": "item/rabbit_stew",
+"etages": 1
+},
+"rail": {
+"n": "Rails",
+"c": 6,
+"img": "block/rail",
+"etages": 1
+},
+"raiser_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/raiser_armor_trim_smithing_template",
+"etages": 1
+},
+"ravager_spawn_egg": {
+"n": "Oeuf d'apparition de ravageur",
+"c": 5,
+"img": "item/ravager_spawn_egg",
+"etages": 1
+},
+"raw_copper": {
+"n": "Cuivre brut",
+"c": 5,
+"img": "item/raw_copper",
+"etages": 1
+},
+"raw_copper_block": {
+"n": "Bloc de cuivre brut",
+"c": 6,
+"img": "block/raw_copper_block",
+"etages": 1
+},
+"raw_gold": {
+"n": "Or brut",
+"c": 5,
+"img": "item/raw_gold",
+"etages": 1
+},
+"raw_gold_block": {
+"n": "Bloc d'or brut",
+"c": 6,
+"img": "block/raw_gold_block",
+"etages": 1
+},
+"raw_iron": {
+"n": "Fer brut",
+"c": 5,
+"img": "item/raw_iron",
+"etages": 1
+},
+"raw_iron_block": {
+"n": "Bloc de fer brut",
+"c": 6,
+"img": "block/raw_iron_block",
+"etages": 1
+},
+"recovery_compass": {
+"n": "Boussole de récupération",
+"c": 3,
+"img": "item/recovery_compass_16",
+"etages": 1
+},
+"red_banner": {
+"n": "Bannière rouge",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"red_bed": {
+"n": "Lit rouge",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"red_bundle": {
+"n": "Sac rouge",
+"c": 3,
+"img": "item/red_bundle",
+"etages": 1
+},
+"red_candle": {
+"n": "Bougie rouge",
+"c": 6,
+"img": "item/red_candle",
+"etages": 1
+},
+"red_carpet": {
+"n": "Tapis rouge",
+"c": 6,
+"img": "block/red_wool",
+"etages": 1
+},
+"red_concrete": {
+"n": "Béton rouge",
+"c": 6,
+"img": "block/red_concrete",
+"etages": 1
+},
+"red_concrete_powder": {
+"n": "Béton rouge en poudre",
+"c": 6,
+"img": "block/red_concrete_powder",
+"etages": 1
+},
+"red_concrete_slab": {
+"n": "Dalle de béton rouge",
+"c": 6,
+"img": "block/red_concrete",
+"etages": 1
+},
+"red_concrete_stairs": {
+"n": "Escalier en béton rouge",
+"c": 6,
+"img": "block/red_concrete",
+"etages": 1
+},
+"red_cushion": {
+"n": "Coussin rouge",
+"c": 5,
+"img": "item/red_cushion",
+"etages": 1
+},
+"red_dye": {
+"n": "Teinture rouge",
+"c": 5,
+"img": "item/red_dye",
+"etages": 1
+},
+"red_glazed_terracotta": {
+"n": "Terre cuite émaillée rouge",
+"c": 6,
+"img": "block/red_glazed_terracotta",
+"etages": 1
+},
+"red_harness": {
+"n": "Harnais rouge",
+"c": 2,
+"img": "item/red_harness",
+"etages": 1
+},
+"red_mushroom": {
+"n": "Champignon rouge",
+"c": 6,
+"img": "block/red_mushroom",
+"etages": 1
+},
+"red_mushroom_block": {
+"n": "Bloc de champignon rouge",
+"c": 6,
+"img": "block/red_mushroom_block",
+"etages": 1
+},
+"red_nether_brick_slab": {
+"n": "Dalle de briques rouges du Nether",
+"c": 6,
+"img": "block/red_nether_bricks",
+"etages": 1
+},
+"red_nether_brick_stairs": {
+"n": "Escalier en briques rouges du Nether",
+"c": 6,
+"img": "block/red_nether_bricks",
+"etages": 1
+},
+"red_nether_brick_wall": {
+"n": "Muret de briques rouges du Nether",
+"c": 6,
+"img": "block/red_nether_bricks",
+"etages": 1
+},
+"red_nether_bricks": {
+"n": "Briques rouges du Nether",
+"c": 6,
+"img": "block/red_nether_bricks",
+"etages": 1
+},
+"red_poplar_leaves": {
+"n": "Feuilles de peuplier rouges",
+"c": 6,
+"img": "block/red_poplar_leaves",
+"etages": 1
+},
+"red_sand": {
+"n": "Sable rouge",
+"c": 6,
+"img": "block/red_sand",
+"etages": 1
+},
+"red_sandstone": {
+"n": "Grès rouge",
+"c": 6,
+"img": "block/red_sandstone",
+"etages": 1
+},
+"red_sandstone_slab": {
+"n": "Dalle de grès rouge",
+"c": 6,
+"img": "block/red_sandstone",
+"etages": 1
+},
+"red_sandstone_stairs": {
+"n": "Escalier en grès rouge",
+"c": 6,
+"img": "block/red_sandstone",
+"etages": 1
+},
+"red_sandstone_wall": {
+"n": "Muret de grès rouge",
+"c": 6,
+"img": "block/red_sandstone",
+"etages": 1
+},
+"red_shrub": {
+"n": "Buisson rouge",
+"c": 6,
+"img": "block/red_shrub",
+"etages": 1
+},
+"red_shulker_box": {
+"n": "Boîte de Shulker rouge",
+"c": 6,
+"img": "block/red_shulker_box",
+"etages": 1
+},
+"red_stained_glass": {
+"n": "Verre rouge",
+"c": 6,
+"img": "block/red_stained_glass",
+"etages": 1
+},
+"red_stained_glass_pane": {
+"n": "Vitre rouge",
+"c": 6,
+"img": "block/red_stained_glass",
+"etages": 1
+},
+"red_terracotta": {
+"n": "Terre cuite rouge",
+"c": 6,
+"img": "block/red_terracotta",
+"etages": 1
+},
+"red_tulip": {
+"n": "Tulipe rouge",
+"c": 6,
+"img": "block/red_tulip",
+"etages": 1
+},
+"red_wool": {
+"n": "Laine rouge",
+"c": 6,
+"img": "block/red_wool",
+"etages": 1
+},
+"red_wool_slab": {
+"n": "Dalle de laine rouge",
+"c": 6,
+"img": "block/red_wool",
+"etages": 1
+},
+"red_wool_stairs": {
+"n": "Escalier en laine rouge",
+"c": 6,
+"img": "block/red_wool",
+"etages": 1
+},
+"redstone": {
+"n": "Poudre de redstone",
+"c": 5,
+"img": "item/redstone",
+"etages": 1
+},
+"redstone_block": {
+"n": "Bloc de redstone",
+"c": 6,
+"img": "block/redstone_block",
+"etages": 1
+},
+"redstone_lamp": {
+"n": "Lampe à redstone",
+"c": 6,
+"img": "block/redstone_lamp",
+"etages": 1
+},
+"redstone_ore": {
+"n": "Minerai de redstone",
+"c": 5,
+"img": "block/redstone_ore",
+"etages": 1
+},
+"redstone_torch": {
+"n": "Torche de redstone",
+"c": 6,
+"img": "block/redstone_torch",
+"etages": 1
+},
+"reinforced_deepslate": {
+"n": "Ardoise des abîmes renforcée",
+"c": 6,
+"img": "block/reinforced_deepslate_side",
+"etages": 1
+},
+"repeater": {
+"n": "Répéteur de redstone",
+"c": 6,
+"img": "item/repeater",
+"etages": 1
+},
+"repeating_command_block": {
+"n": "Bloc de commande à répétition",
+"c": 6,
+"img": "block/repeating_command_block_front",
+"etages": 4
+},
+"resin_block": {
+"n": "Bloc de résine",
+"c": 6,
+"img": "block/resin_block",
+"etages": 1
+},
+"resin_brick": {
+"n": "Brique de résine",
+"c": 5,
+"img": "item/resin_brick",
+"etages": 1
+},
+"resin_brick_slab": {
+"n": "Dalle de briques de résine",
+"c": 6,
+"img": "block/resin_bricks",
+"etages": 1
+},
+"resin_brick_stairs": {
+"n": "Escalier en briques de résine",
+"c": 6,
+"img": "block/resin_bricks",
+"etages": 1
+},
+"resin_brick_wall": {
+"n": "Muret de briques de résine",
+"c": 6,
+"img": "block/resin_bricks",
+"etages": 1
+},
+"resin_bricks": {
+"n": "Briques de résine",
+"c": 6,
+"img": "block/resin_bricks",
+"etages": 1
+},
+"resin_clump": {
+"n": "Amas de résine",
+"c": 5,
+"img": "item/resin_clump",
+"etages": 1
+},
+"respawn_anchor": {
+"n": "Ancre de réapparition",
+"c": 6,
+"img": "block/respawn_anchor_side0",
+"etages": 1
+},
+"rib_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/rib_armor_trim_smithing_template",
+"etages": 1
+},
+"rooted_dirt": {
+"n": "Terre racineuse",
+"c": 6,
+"img": "block/rooted_dirt",
+"etages": 1
+},
+"rose_bush": {
+"n": "Rosier",
+"c": 6,
+"img": "block/rose_bush_top",
+"etages": 1
+},
+"rotten_flesh": {
+"n": "Chair putréfiée",
+"c": 4,
+"img": "item/rotten_flesh",
+"etages": 1
+},
+"saddle": {
+"n": "Selle",
+"c": 2,
+"img": "item/saddle",
+"etages": 1
+},
+"salmon": {
+"n": "Saumon cru",
+"c": 4,
+"img": "item/salmon",
+"etages": 1
+},
+"salmon_bucket": {
+"n": "Saumon dans un seau",
+"c": 3,
+"img": "item/salmon_bucket",
+"etages": 1
+},
+"salmon_spawn_egg": {
+"n": "Oeuf d'apparition de saumon",
+"c": 5,
+"img": "item/salmon_spawn_egg",
+"etages": 1
+},
+"sand": {
+"n": "Sable",
+"c": 6,
+"img": "block/sand",
+"etages": 1
+},
+"sandstone": {
+"n": "Grès",
+"c": 6,
+"img": "block/sandstone",
+"etages": 1
+},
+"sandstone_slab": {
+"n": "Dalle de grès",
+"c": 6,
+"img": "block/sandstone",
+"etages": 1
+},
+"sandstone_stairs": {
+"n": "Escalier en grès",
+"c": 6,
+"img": "block/sandstone",
+"etages": 1
+},
+"sandstone_wall": {
+"n": "Muret de grès",
+"c": 6,
+"img": "block/sandstone",
+"etages": 1
+},
+"savanna_village_map": {
+"n": "Carte de village de la savane",
+"c": 3,
+"img": "item/savanna_village_map",
+"etages": 1
+},
+"scaffolding": {
+"n": "Échafaudage",
+"c": 6,
+"img": "block/scaffolding_side",
+"etages": 1
+},
+"scrape_pottery_sherd": {
+"n": "Tesson de poterie de hache",
+"c": 5,
+"img": "item/scrape_pottery_sherd",
+"etages": 1
+},
+"sculk": {
+"n": "Sculk",
+"c": 6,
+"img": "block/sculk",
+"etages": 4
+},
+"sculk_catalyst": {
+"n": "Catalyseur de sculk",
+"c": 6,
+"img": "block/sculk_catalyst_side",
+"etages": 1
+},
+"sculk_sensor": {
+"n": "Capteur sculk",
+"c": 6,
+"img": "block/sculk_sensor_side",
+"etages": 1
+},
+"sculk_shrieker": {
+"n": "Hurleur sculk",
+"c": 6,
+"img": "block/sculk_shrieker_side",
+"etages": 1
+},
+"sculk_vein": {
+"n": "Veine de sculk",
+"c": 6,
+"img": "block/sculk_vein",
+"etages": 4
+},
+"sea_lantern": {
+"n": "Lanterne aquatique",
+"c": 6,
+"img": "block/sea_lantern",
+"etages": 5
+},
+"sea_pickle": {
+"n": "Cornichon de mer",
+"c": 6,
+"img": "item/sea_pickle",
+"etages": 1
+},
+"seagrass": {
+"n": "Herbe aquatique",
+"c": 6,
+"img": "item/seagrass",
+"etages": 1
+},
+"sentry_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/sentry_armor_trim_smithing_template",
+"etages": 1
+},
+"shaper_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/shaper_armor_trim_smithing_template",
+"etages": 1
+},
+"sheaf_pottery_sherd": {
+"n": "Tesson de poterie d'épis",
+"c": 5,
+"img": "item/sheaf_pottery_sherd",
+"etages": 1
+},
+"shears": {
+"n": "Cisailles",
+"c": 3,
+"img": "item/shears",
+"etages": 1
+},
+"sheep_spawn_egg": {
+"n": "Oeuf d'apparition de mouton",
+"c": 5,
+"img": "item/sheep_spawn_egg",
+"etages": 1
+},
+"shelf_mushroom": {
+"n": "Polypore",
+"c": 6,
+"img": "block/shelf_mushroom_particle",
+"etages": 1
+},
+"shelter_pottery_sherd": {
+"n": "Tesson de poterie d'abri",
+"c": 5,
+"img": "item/shelter_pottery_sherd",
+"etages": 1
+},
+"shield": {
+"n": "Bouclier",
+"c": 2,
+"img": "block/dark_oak_planks",
+"etages": 1
+},
+"short_dry_grass": {
+"n": "Herbes courtes sèches",
+"c": 6,
+"img": "block/short_dry_grass",
+"etages": 1
+},
+"short_grass": {
+"n": "Herbes courtes",
+"c": 6,
+"img": "block/short_grass",
+"etages": 1
+},
+"shroomlight": {
+"n": "Champilampe",
+"c": 6,
+"img": "block/shroomlight",
+"etages": 1
+},
+"shulker_box": {
+"n": "Boîte de Shulker",
+"c": 6,
+"img": "block/shulker_box",
+"etages": 1
+},
+"shulker_shell": {
+"n": "Carapace de Shulker",
+"c": 5,
+"img": "item/shulker_shell",
+"etages": 1
+},
+"shulker_spawn_egg": {
+"n": "Oeuf d'apparition de Shulker",
+"c": 5,
+"img": "item/shulker_spawn_egg",
+"etages": 1
+},
+"silence_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/silence_armor_trim_smithing_template",
+"etages": 1
+},
+"silverfish_spawn_egg": {
+"n": "Oeuf d'apparition de poisson d'argent",
+"c": 5,
+"img": "item/silverfish_spawn_egg",
+"etages": 1
+},
+"skeleton_horse_spawn_egg": {
+"n": "Oeuf d'apparition de cheval-squelette",
+"c": 5,
+"img": "item/skeleton_horse_spawn_egg",
+"etages": 1
+},
+"skeleton_skull": {
+"n": "Crâne de squelette",
+"c": 6,
+"img": "block/soul_sand",
+"etages": 1
+},
+"skeleton_spawn_egg": {
+"n": "Oeuf d'apparition de squelette",
+"c": 5,
+"img": "item/skeleton_spawn_egg",
+"etages": 1
+},
+"skull_banner_pattern": {
+"n": "Motif de bannière",
+"c": 5,
+"img": "item/skull_banner_pattern",
+"etages": 1
+},
+"skull_pottery_sherd": {
+"n": "Tesson de poterie de crâne",
+"c": 5,
+"img": "item/skull_pottery_sherd",
+"etages": 1
+},
+"slime_ball": {
+"n": "Boule de slime",
+"c": 5,
+"img": "item/slime_ball",
+"etages": 1
+},
+"slime_block": {
+"n": "Bloc de slime",
+"c": 6,
+"img": "block/slime_block",
+"etages": 1
+},
+"slime_spawn_egg": {
+"n": "Oeuf d'apparition de Slime",
+"c": 5,
+"img": "item/slime_spawn_egg",
+"etages": 1
+},
+"small_amethyst_bud": {
+"n": "Petit cristal d'améthyste",
+"c": 6,
+"img": "block/small_amethyst_bud",
+"etages": 1
+},
+"small_dripleaf": {
+"n": "Petite foliogoutte",
+"c": 6,
+"img": "block/small_dripleaf_side",
+"etages": 1
+},
+"smithing_table": {
+"n": "Table de forge",
+"c": 6,
+"img": "block/smithing_table_front",
+"etages": 1
+},
+"smoker": {
+"n": "Fumoir",
+"c": 6,
+"img": "block/smoker_front",
+"etages": 1
+},
+"smooth_basalt": {
+"n": "Basalte lisse",
+"c": 6,
+"img": "block/smooth_basalt",
+"etages": 1
+},
+"smooth_quartz": {
+"n": "Bloc de quartz lisse",
+"c": 6,
+"img": "block/quartz_block_bottom",
+"etages": 1
+},
+"smooth_quartz_slab": {
+"n": "Dalle de quartz lisse",
+"c": 6,
+"img": "block/quartz_block_bottom",
+"etages": 1
+},
+"smooth_quartz_stairs": {
+"n": "Escalier en quartz lisse",
+"c": 6,
+"img": "block/quartz_block_bottom",
+"etages": 1
+},
+"smooth_red_sandstone": {
+"n": "Grès rouge lisse",
+"c": 6,
+"img": "block/red_sandstone_top",
+"etages": 1
+},
+"smooth_red_sandstone_slab": {
+"n": "Dalle de grès rouge lisse",
+"c": 6,
+"img": "block/red_sandstone_top",
+"etages": 1
+},
+"smooth_red_sandstone_stairs": {
+"n": "Escalier en grès rouge lisse",
+"c": 6,
+"img": "block/red_sandstone_top",
+"etages": 1
+},
+"smooth_sandstone": {
+"n": "Grès lisse",
+"c": 6,
+"img": "block/sandstone_top",
+"etages": 1
+},
+"smooth_sandstone_slab": {
+"n": "Dalle de grès lisse",
+"c": 6,
+"img": "block/sandstone_top",
+"etages": 1
+},
+"smooth_sandstone_stairs": {
+"n": "Escalier en grès lisse",
+"c": 6,
+"img": "block/sandstone_top",
+"etages": 1
+},
+"smooth_stone": {
+"n": "Roche lisse",
+"c": 6,
+"img": "block/smooth_stone",
+"etages": 1
+},
+"smooth_stone_slab": {
+"n": "Dalle de roche lisse",
+"c": 6,
+"img": "block/smooth_stone_slab_side",
+"etages": 1
+},
+"sniffer_egg": {
+"n": "Oeuf de renifleur",
+"c": 6,
+"img": "item/sniffer_egg",
+"etages": 1
+},
+"sniffer_spawn_egg": {
+"n": "Oeuf d'apparition de renifleur",
+"c": 5,
+"img": "item/sniffer_spawn_egg",
+"etages": 1
+},
+"snort_pottery_sherd": {
+"n": "Tesson de poterie de renifleur",
+"c": 5,
+"img": "item/snort_pottery_sherd",
+"etages": 1
+},
+"snout_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/snout_armor_trim_smithing_template",
+"etages": 1
+},
+"snow": {
+"n": "Neige",
+"c": 6,
+"img": "block/snow",
+"etages": 1
+},
+"snow_block": {
+"n": "Bloc de neige",
+"c": 6,
+"img": "block/snow",
+"etages": 1
+},
+"snow_brick_slab": {
+"n": "Dalle de briques de neige",
+"c": 6,
+"img": "block/snow_bricks",
+"etages": 1
+},
+"snow_brick_stairs": {
+"n": "Escalier en briques de neige",
+"c": 6,
+"img": "block/snow_bricks",
+"etages": 1
+},
+"snow_brick_wall": {
+"n": "Muret de briques de neige",
+"c": 6,
+"img": "block/snow_bricks",
+"etages": 1
+},
+"snow_bricks": {
+"n": "Briques de neige",
+"c": 6,
+"img": "block/snow_bricks",
+"etages": 1
+},
+"snow_golem_spawn_egg": {
+"n": "Oeuf d'apparition de golem de neige",
+"c": 5,
+"img": "item/snow_golem_spawn_egg",
+"etages": 1
+},
+"snowball": {
+"n": "Boule de neige",
+"c": 1,
+"img": "item/snowball",
+"etages": 1
+},
+"snowy_village_map": {
+"n": "Carte de village des neiges",
+"c": 3,
+"img": "item/snowy_village_map",
+"etages": 1
+},
+"soul_campfire": {
+"n": "Feu de camp des âmes",
+"c": 6,
+"img": "item/soul_campfire",
+"etages": 1
+},
+"soul_lantern": {
+"n": "Lanterne des âmes",
+"c": 6,
+"img": "item/soul_lantern",
+"etages": 1
+},
+"soul_sand": {
+"n": "Sable des âmes",
+"c": 6,
+"img": "block/soul_sand",
+"etages": 1
+},
+"soul_soil": {
+"n": "Terre des âmes",
+"c": 6,
+"img": "block/soul_soil",
+"etages": 1
+},
+"soul_torch": {
+"n": "Torche des âmes",
+"c": 6,
+"img": "block/soul_torch",
+"etages": 1
+},
+"spawner": {
+"n": "Générateur de créatures",
+"c": 6,
+"img": "block/spawner",
+"etages": 1
+},
+"spectral_arrow": {
+"n": "Flèche spectrale",
+"c": 1,
+"img": "item/spectral_arrow",
+"etages": 1
+},
+"spider_eye": {
+"n": "Oeil d'araignée",
+"c": 4,
+"img": "item/spider_eye",
+"etages": 1
+},
+"spider_spawn_egg": {
+"n": "Oeuf d'apparition d'araignée",
+"c": 5,
+"img": "item/spider_spawn_egg",
+"etages": 1
+},
+"spire_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/spire_armor_trim_smithing_template",
+"etages": 1
+},
+"splash_potion": {
+"n": "Potion jetable",
+"c": 4,
+"img": "item/potion_overlay",
+"etages": 1
+},
+"sponge": {
+"n": "Éponge",
+"c": 6,
+"img": "block/sponge",
+"etages": 1
+},
+"spore_blossom": {
+"n": "Fleur sporifère",
+"c": 6,
+"img": "block/spore_blossom",
+"etages": 1
+},
+"spruce_boat": {
+"n": "Bateau en sapin",
+"c": 3,
+"img": "item/spruce_boat",
+"etages": 1
+},
+"spruce_button": {
+"n": "Bouton en sapin",
+"c": 6,
+"img": "block/spruce_planks",
+"etages": 1
+},
+"spruce_chest_boat": {
+"n": "Bateau de stockage en sapin",
+"c": 3,
+"img": "item/spruce_chest_boat",
+"etages": 1
+},
+"spruce_door": {
+"n": "Porte en sapin",
+"c": 6,
+"img": "item/spruce_door",
+"etages": 1
+},
+"spruce_fence": {
+"n": "Barrière en sapin",
+"c": 6,
+"img": "block/spruce_planks",
+"etages": 1
+},
+"spruce_fence_gate": {
+"n": "Portillon en sapin",
+"c": 6,
+"img": "block/spruce_planks",
+"etages": 1
+},
+"spruce_hanging_sign": {
+"n": "Pancarte suspendue en sapin",
+"c": 6,
+"img": "item/spruce_hanging_sign",
+"etages": 1
+},
+"spruce_leaves": {
+"n": "Feuilles de sapin",
+"c": 6,
+"img": "block/spruce_leaves",
+"etages": 1
+},
+"spruce_log": {
+"n": "Bûche de sapin",
+"c": 6,
+"img": "block/spruce_log",
+"etages": 1
+},
+"spruce_planks": {
+"n": "Planches de sapin",
+"c": 6,
+"img": "block/spruce_planks",
+"etages": 1
+},
+"spruce_pressure_plate": {
+"n": "Plaque de pression en sapin",
+"c": 6,
+"img": "block/spruce_planks",
+"etages": 1
+},
+"spruce_sapling": {
+"n": "Pousse de sapin",
+"c": 6,
+"img": "block/spruce_sapling",
+"etages": 1
+},
+"spruce_shelf": {
+"n": "Étagère en sapin",
+"c": 6,
+"img": "block/stripped_spruce_log",
+"etages": 1
+},
+"spruce_sign": {
+"n": "Pancarte en sapin",
+"c": 6,
+"img": "item/spruce_sign",
+"etages": 1
+},
+"spruce_slab": {
+"n": "Dalle en sapin",
+"c": 6,
+"img": "block/spruce_planks",
+"etages": 1
+},
+"spruce_stairs": {
+"n": "Escalier en sapin",
+"c": 6,
+"img": "block/spruce_planks",
+"etages": 1
+},
+"spruce_trapdoor": {
+"n": "Trappe en sapin",
+"c": 6,
+"img": "block/spruce_trapdoor",
+"etages": 1
+},
+"spruce_wood": {
+"n": "Bois de sapin",
+"c": 6,
+"img": "block/spruce_log",
+"etages": 1
+},
+"spyglass": {
+"n": "Longue-vue",
+"c": 3,
+"img": "item/spyglass_model",
+"etages": 1
+},
+"squid_spawn_egg": {
+"n": "Oeuf d'apparition de poulpe",
+"c": 5,
+"img": "item/squid_spawn_egg",
+"etages": 1
+},
+"stick": {
+"n": "Bâton",
+"c": 5,
+"img": "item/stick",
+"etages": 1
+},
+"sticky_piston": {
+"n": "Piston collant",
+"c": 6,
+"img": "block/piston_side",
+"etages": 1
+},
+"stone": {
+"n": "Roche",
+"c": 6,
+"img": "block/stone",
+"etages": 1
+},
+"stone_axe": {
+"n": "Hache en pierre",
+"c": 1,
+"img": "item/stone_axe",
+"etages": 1
+},
+"stone_brick_slab": {
+"n": "Dalle de pierre taillée",
+"c": 6,
+"img": "block/stone_bricks",
+"etages": 1
+},
+"stone_brick_stairs": {
+"n": "Escalier en pierre taillée",
+"c": 6,
+"img": "block/stone_bricks",
+"etages": 1
+},
+"stone_brick_wall": {
+"n": "Muret de pierre taillée",
+"c": 6,
+"img": "block/stone_bricks",
+"etages": 1
+},
+"stone_bricks": {
+"n": "Pierre taillée",
+"c": 6,
+"img": "block/stone_bricks",
+"etages": 1
+},
+"stone_button": {
+"n": "Bouton en pierre",
+"c": 6,
+"img": "block/stone",
+"etages": 1
+},
+"stone_hoe": {
+"n": "Houe en pierre",
+"c": 3,
+"img": "item/stone_hoe",
+"etages": 1
+},
+"stone_pickaxe": {
+"n": "Pioche en pierre",
+"c": 3,
+"img": "item/stone_pickaxe",
+"etages": 1
+},
+"stone_pressure_plate": {
+"n": "Plaque de pression en pierre",
+"c": 6,
+"img": "block/stone",
+"etages": 1
+},
+"stone_shovel": {
+"n": "Pelle en pierre",
+"c": 3,
+"img": "item/stone_shovel",
+"etages": 1
+},
+"stone_slab": {
+"n": "Dalle de roche",
+"c": 6,
+"img": "block/stone",
+"etages": 1
+},
+"stone_spear": {
+"n": "Lance en pierre",
+"c": 1,
+"img": "item/stone_spear",
+"etages": 1
+},
+"stone_stairs": {
+"n": "Escalier en roche",
+"c": 6,
+"img": "block/stone",
+"etages": 1
+},
+"stone_sword": {
+"n": "Épée en pierre",
+"c": 1,
+"img": "item/stone_sword",
+"etages": 1
+},
+"stonecutter": {
+"n": "Tailleur de pierre",
+"c": 6,
+"img": "block/stonecutter_side",
+"etages": 1
+},
+"straw_bed": {
+"n": "Lit de paille",
+"c": 6,
+"img": "block/straw_bed_particle",
+"etages": 1
+},
+"stray_spawn_egg": {
+"n": "Oeuf d'apparition de vagabond",
+"c": 5,
+"img": "item/stray_spawn_egg",
+"etages": 1
+},
+"strider_spawn_egg": {
+"n": "Oeuf d'apparition d'arpenteur",
+"c": 5,
+"img": "item/strider_spawn_egg",
+"etages": 1
+},
+"string": {
+"n": "Ficelle",
+"c": 5,
+"img": "item/string",
+"etages": 1
+},
+"stripped_acacia_log": {
+"n": "Bûche d'acacia écorcée",
+"c": 6,
+"img": "block/stripped_acacia_log",
+"etages": 1
+},
+"stripped_acacia_wood": {
+"n": "Bois d'acacia écorcé",
+"c": 6,
+"img": "block/stripped_acacia_log",
+"etages": 1
+},
+"stripped_bamboo_block": {
+"n": "Bloc de bambou écorcé",
+"c": 6,
+"img": "block/stripped_bamboo_block",
+"etages": 1
+},
+"stripped_birch_log": {
+"n": "Bûche de bouleau écorcée",
+"c": 6,
+"img": "block/stripped_birch_log",
+"etages": 1
+},
+"stripped_birch_wood": {
+"n": "Bois de bouleau écorcé",
+"c": 6,
+"img": "block/stripped_birch_log",
+"etages": 1
+},
+"stripped_cherry_log": {
+"n": "Bûche de cerisier écorcée",
+"c": 6,
+"img": "block/stripped_cherry_log",
+"etages": 1
+},
+"stripped_cherry_wood": {
+"n": "Bois de cerisier écorcé",
+"c": 6,
+"img": "block/stripped_cherry_log",
+"etages": 1
+},
+"stripped_crimson_hyphae": {
+"n": "Hyphes carmin dénudées",
+"c": 6,
+"img": "block/stripped_crimson_stem",
+"etages": 1
+},
+"stripped_crimson_stem": {
+"n": "Tige carmin dénudée",
+"c": 6,
+"img": "block/stripped_crimson_stem",
+"etages": 1
+},
+"stripped_dark_oak_log": {
+"n": "Bûche de chêne noir écorcée",
+"c": 6,
+"img": "block/stripped_dark_oak_log",
+"etages": 1
+},
+"stripped_dark_oak_wood": {
+"n": "Bois de chêne noir écorcé",
+"c": 6,
+"img": "block/stripped_dark_oak_log",
+"etages": 1
+},
+"stripped_jungle_log": {
+"n": "Bûche d'acajou écorcée",
+"c": 6,
+"img": "block/stripped_jungle_log",
+"etages": 1
+},
+"stripped_jungle_wood": {
+"n": "Bois d'acajou écorcé",
+"c": 6,
+"img": "block/stripped_jungle_log",
+"etages": 1
+},
+"stripped_mangrove_log": {
+"n": "Bûche de palétuvier écorcée",
+"c": 6,
+"img": "block/stripped_mangrove_log",
+"etages": 1
+},
+"stripped_mangrove_wood": {
+"n": "Bois de palétuvier écorcé",
+"c": 6,
+"img": "block/stripped_mangrove_log",
+"etages": 1
+},
+"stripped_oak_log": {
+"n": "Bûche de chêne écorcée",
+"c": 6,
+"img": "block/stripped_oak_log",
+"etages": 1
+},
+"stripped_oak_wood": {
+"n": "Bois de chêne écorcé",
+"c": 6,
+"img": "block/stripped_oak_log",
+"etages": 1
+},
+"stripped_pale_oak_log": {
+"n": "Bûche de chêne pâle écorcée",
+"c": 6,
+"img": "block/stripped_pale_oak_log",
+"etages": 1
+},
+"stripped_pale_oak_wood": {
+"n": "Bois de chêne pâle écorcé",
+"c": 6,
+"img": "block/stripped_pale_oak_log",
+"etages": 1
+},
+"stripped_poplar_log": {
+"n": "Bûche de peuplier écorcée",
+"c": 6,
+"img": "block/stripped_poplar_log",
+"etages": 1
+},
+"stripped_poplar_wood": {
+"n": "Bois de peuplier écorcé",
+"c": 6,
+"img": "block/stripped_poplar_log",
+"etages": 1
+},
+"stripped_spruce_log": {
+"n": "Bûche de sapin écorcée",
+"c": 6,
+"img": "block/stripped_spruce_log",
+"etages": 1
+},
+"stripped_spruce_wood": {
+"n": "Bois de sapin écorcé",
+"c": 6,
+"img": "block/stripped_spruce_log",
+"etages": 1
+},
+"stripped_warped_hyphae": {
+"n": "Hyphes biscornues dénudées",
+"c": 6,
+"img": "block/stripped_warped_stem",
+"etages": 1
+},
+"stripped_warped_stem": {
+"n": "Tige biscornue dénudée",
+"c": 6,
+"img": "block/stripped_warped_stem",
+"etages": 1
+},
+"structure_block": {
+"n": "Bloc de structure",
+"c": 6,
+"img": "block/structure_block",
+"etages": 1
+},
+"structure_void": {
+"n": "Vide de structure",
+"c": 6,
+"img": "item/structure_void",
+"etages": 1
+},
+"sugar": {
+"n": "Sucre",
+"c": 5,
+"img": "item/sugar",
+"etages": 1
+},
+"sugar_cane": {
+"n": "Canne à sucre",
+"c": 6,
+"img": "item/sugar_cane",
+"etages": 1
+},
+"sulfur": {
+"n": "Soufre",
+"c": 6,
+"img": "block/sulfur",
+"etages": 1
+},
+"sulfur_brick_slab": {
+"n": "Dalle de soufre taillé",
+"c": 6,
+"img": "block/sulfur_bricks",
+"etages": 1
+},
+"sulfur_brick_stairs": {
+"n": "Escalier en soufre taillé",
+"c": 6,
+"img": "block/sulfur_bricks",
+"etages": 1
+},
+"sulfur_brick_wall": {
+"n": "Muret de soufre taillé",
+"c": 6,
+"img": "block/sulfur_bricks",
+"etages": 1
+},
+"sulfur_bricks": {
+"n": "Soufre taillé",
+"c": 6,
+"img": "block/sulfur_bricks",
+"etages": 1
+},
+"sulfur_cube_bucket": {
+"n": "Cube de soufre dans un seau",
+"c": 3,
+"img": "item/sulfur_cube_bucket",
+"etages": 1
+},
+"sulfur_cube_spawn_egg": {
+"n": "Oeuf d'apparition de cube de soufre",
+"c": 5,
+"img": "item/sulfur_cube_spawn_egg",
+"etages": 1
+},
+"sulfur_slab": {
+"n": "Dalle de soufre",
+"c": 6,
+"img": "block/sulfur",
+"etages": 1
+},
+"sulfur_spike": {
+"n": "Pointe de soufre",
+"c": 6,
+"img": "item/sulfur_spike",
+"etages": 1
+},
+"sulfur_stairs": {
+"n": "Escalier en soufre",
+"c": 6,
+"img": "block/sulfur",
+"etages": 1
+},
+"sulfur_wall": {
+"n": "Muret de soufre",
+"c": 6,
+"img": "block/sulfur",
+"etages": 1
+},
+"sunflower": {
+"n": "Tournesol",
+"c": 6,
+"img": "block/sunflower_front",
+"etages": 1
+},
+"suspicious_gravel": {
+"n": "Gravier suspect",
+"c": 6,
+"img": "block/suspicious_gravel_0",
+"etages": 1
+},
+"suspicious_sand": {
+"n": "Sable suspect",
+"c": 6,
+"img": "block/suspicious_sand_0",
+"etages": 1
+},
+"suspicious_stew": {
+"n": "Soupe suspecte",
+"c": 4,
+"img": "item/suspicious_stew",
+"etages": 1
+},
+"swamp_hut_map": {
+"n": "Carte de cabane des marais",
+"c": 3,
+"img": "item/swamp_hut_map",
+"etages": 1
+},
+"sweet_berries": {
+"n": "Baies sucrées",
+"c": 4,
+"img": "item/sweet_berries",
+"etages": 1
+},
+"tadpole_bucket": {
+"n": "Têtard dans un seau",
+"c": 3,
+"img": "item/tadpole_bucket",
+"etages": 1
+},
+"tadpole_spawn_egg": {
+"n": "Oeuf d'apparition de têtard",
+"c": 5,
+"img": "item/tadpole_spawn_egg",
+"etages": 1
+},
+"taiga_village_map": {
+"n": "Carte de village de la taïga",
+"c": 3,
+"img": "item/taiga_village_map",
+"etages": 1
+},
+"tall_dry_grass": {
+"n": "Hautes herbes sèches",
+"c": 6,
+"img": "block/tall_dry_grass",
+"etages": 1
+},
+"tall_grass": {
+"n": "Hautes herbes",
+"c": 6,
+"img": "block/tall_grass_top",
+"etages": 1
+},
+"target": {
+"n": "Cible",
+"c": 6,
+"img": "block/target_side",
+"etages": 1
+},
+"terracotta": {
+"n": "Terre cuite",
+"c": 6,
+"img": "block/terracotta",
+"etages": 1
+},
+"test_block": {
+"n": "Bloc de test",
+"c": 6,
+"img": "block/test_block_start",
+"etages": 1
+},
+"test_instance_block": {
+"n": "Bloc d'instance de test",
+"c": 6,
+"img": "block/test_instance_block",
+"etages": 1
+},
+"tide_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/tide_armor_trim_smithing_template",
+"etages": 1
+},
+"tinted_glass": {
+"n": "Verre teinté",
+"c": 6,
+"img": "block/tinted_glass",
+"etages": 1
+},
+"tipped_arrow": {
+"n": "Flèche à effet",
+"c": 1,
+"img": "item/tipped_arrow_head",
+"etages": 1
+},
+"tnt": {
+"n": "TNT",
+"c": 6,
+"img": "block/tnt_side",
+"etages": 1
+},
+"tnt_minecart": {
+"n": "Wagonnet à TNT",
+"c": 3,
+"img": "item/tnt_minecart",
+"etages": 1
+},
+"torch": {
+"n": "Torche",
+"c": 6,
+"img": "block/torch",
+"etages": 1
+},
+"torchflower": {
+"n": "Torche-fleur",
+"c": 6,
+"img": "block/torchflower",
+"etages": 1
+},
+"torchflower_seeds": {
+"n": "Graines de torche-fleur",
+"c": 5,
+"img": "item/torchflower_seeds",
+"etages": 1
+},
+"totem_of_undying": {
+"n": "Totem d'immortalité",
+"c": 4,
+"img": "item/totem_of_undying",
+"etages": 1
+},
+"trader_llama_spawn_egg": {
+"n": "Oeuf d'apparition de lama de marchand",
+"c": 5,
+"img": "item/trader_llama_spawn_egg",
+"etages": 1
+},
+"trapped_chest": {
+"n": "Coffre piégé",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"trial_key": {
+"n": "Clé des épreuves",
+"c": 5,
+"img": "item/trial_key",
+"etages": 1
+},
+"trial_spawner": {
+"n": "Générateur des épreuves",
+"c": 6,
+"img": "block/trial_spawner_side_inactive",
+"etages": 1
+},
+"trident": {
+"n": "Trident",
+"c": 1,
+"img": "item/trident",
+"etages": 1
+},
+"tripwire_hook": {
+"n": "Crochet",
+"c": 6,
+"img": "block/tripwire_hook",
+"etages": 1
+},
+"tropical_fish": {
+"n": "Poisson tropical",
+"c": 4,
+"img": "item/tropical_fish",
+"etages": 1
+},
+"tropical_fish_bucket": {
+"n": "Poisson tropical dans un seau",
+"c": 3,
+"img": "item/tropical_fish_bucket",
+"etages": 1
+},
+"tropical_fish_spawn_egg": {
+"n": "Oeuf d'apparition de poisson tropical",
+"c": 5,
+"img": "item/tropical_fish_spawn_egg",
+"etages": 1
+},
+"tube_coral": {
+"n": "Corail tubulaire",
+"c": 6,
+"img": "block/tube_coral",
+"etages": 1
+},
+"tube_coral_block": {
+"n": "Bloc de corail tubulaire",
+"c": 6,
+"img": "block/tube_coral_block",
+"etages": 1
+},
+"tube_coral_fan": {
+"n": "Gorgone de corail tubulaire",
+"c": 6,
+"img": "block/tube_coral_fan",
+"etages": 1
+},
+"tuff": {
+"n": "Tuf",
+"c": 6,
+"img": "block/tuff",
+"etages": 1
+},
+"tuff_brick_slab": {
+"n": "Dalle de tuf taillé",
+"c": 6,
+"img": "block/tuff_bricks",
+"etages": 1
+},
+"tuff_brick_stairs": {
+"n": "Escalier en tuf taillé",
+"c": 6,
+"img": "block/tuff_bricks",
+"etages": 1
+},
+"tuff_brick_wall": {
+"n": "Muret de tuf taillé",
+"c": 6,
+"img": "block/tuff_bricks",
+"etages": 1
+},
+"tuff_bricks": {
+"n": "Tuf taillé",
+"c": 6,
+"img": "block/tuff_bricks",
+"etages": 1
+},
+"tuff_slab": {
+"n": "Dalle de tuf",
+"c": 6,
+"img": "block/tuff",
+"etages": 1
+},
+"tuff_stairs": {
+"n": "Escalier en tuf",
+"c": 6,
+"img": "block/tuff",
+"etages": 1
+},
+"tuff_wall": {
+"n": "Muret de tuf",
+"c": 6,
+"img": "block/tuff",
+"etages": 1
+},
+"turtle_egg": {
+"n": "Oeuf de tortue",
+"c": 6,
+"img": "item/turtle_egg",
+"etages": 1
+},
+"turtle_helmet": {
+"n": "Carapace de tortue",
+"c": 2,
+"img": "item/turtle_helmet",
+"etages": 1
+},
+"turtle_scute": {
+"n": "Écaille de tortue",
+"c": 5,
+"img": "item/turtle_scute",
+"etages": 1
+},
+"turtle_spawn_egg": {
+"n": "Oeuf d'apparition de tortue",
+"c": 5,
+"img": "item/turtle_spawn_egg",
+"etages": 1
+},
+"twisting_vines": {
+"n": "Lianes tortueuses",
+"c": 6,
+"img": "block/twisting_vines_plant",
+"etages": 1
+},
+"vault": {
+"n": "Coffre-fort",
+"c": 6,
+"img": "block/vault_front_off",
+"etages": 1
+},
+"verdant_froglight": {
+"n": "Grelampe verdoyante",
+"c": 6,
+"img": "block/verdant_froglight_side",
+"etages": 1
+},
+"vex_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/vex_armor_trim_smithing_template",
+"etages": 1
+},
+"vex_spawn_egg": {
+"n": "Oeuf d'apparition de Vex",
+"c": 5,
+"img": "item/vex_spawn_egg",
+"etages": 1
+},
+"villager_spawn_egg": {
+"n": "Oeuf d'apparition de villageois",
+"c": 5,
+"img": "item/villager_spawn_egg",
+"etages": 1
+},
+"vindicator_spawn_egg": {
+"n": "Oeuf d'apparition de vindicateur",
+"c": 5,
+"img": "item/vindicator_spawn_egg",
+"etages": 1
+},
+"vine": {
+"n": "Lianes",
+"c": 6,
+"img": "block/vine",
+"etages": 1
+},
+"wandering_trader_spawn_egg": {
+"n": "Oeuf d'apparition de marchand ambulant",
+"c": 5,
+"img": "item/wandering_trader_spawn_egg",
+"etages": 1
+},
+"ward_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/ward_armor_trim_smithing_template",
+"etages": 1
+},
+"warden_spawn_egg": {
+"n": "Oeuf d'apparition de Warden",
+"c": 5,
+"img": "item/warden_spawn_egg",
+"etages": 1
+},
+"warm_ocean_ruins_map": {
+"n": "Carte de ruines océaniques chaudes",
+"c": 3,
+"img": "item/warm_ocean_ruins_map",
+"etages": 1
+},
+"warped_button": {
+"n": "Bouton biscornu",
+"c": 6,
+"img": "block/warped_planks",
+"etages": 1
+},
+"warped_door": {
+"n": "Porte biscornue",
+"c": 6,
+"img": "item/warped_door",
+"etages": 1
+},
+"warped_fence": {
+"n": "Barrière biscornue",
+"c": 6,
+"img": "block/warped_planks",
+"etages": 1
+},
+"warped_fence_gate": {
+"n": "Portillon biscornu",
+"c": 6,
+"img": "block/warped_planks",
+"etages": 1
+},
+"warped_fungus": {
+"n": "Champignon biscornu",
+"c": 6,
+"img": "block/warped_fungus",
+"etages": 1
+},
+"warped_fungus_on_a_stick": {
+"n": "Champignon biscornu sur un bâton",
+"c": 3,
+"img": "item/warped_fungus_on_a_stick",
+"etages": 1
+},
+"warped_hanging_sign": {
+"n": "Pancarte suspendue biscornue",
+"c": 6,
+"img": "item/warped_hanging_sign",
+"etages": 1
+},
+"warped_hyphae": {
+"n": "Hyphes biscornues",
+"c": 6,
+"img": "block/warped_stem",
+"etages": 5
+},
+"warped_nylium": {
+"n": "Nylium biscornu",
+"c": 6,
+"img": "block/warped_nylium_side",
+"etages": 1
+},
+"warped_planks": {
+"n": "Planches biscornues",
+"c": 6,
+"img": "block/warped_planks",
+"etages": 1
+},
+"warped_pressure_plate": {
+"n": "Plaque de pression biscornue",
+"c": 6,
+"img": "block/warped_planks",
+"etages": 1
+},
+"warped_roots": {
+"n": "Racines biscornues",
+"c": 6,
+"img": "block/warped_roots",
+"etages": 1
+},
+"warped_shelf": {
+"n": "Étagère biscornue",
+"c": 6,
+"img": "block/stripped_warped_stem",
+"etages": 1
+},
+"warped_sign": {
+"n": "Pancarte biscornue",
+"c": 6,
+"img": "item/warped_sign",
+"etages": 1
+},
+"warped_slab": {
+"n": "Dalle biscornue",
+"c": 6,
+"img": "block/warped_planks",
+"etages": 1
+},
+"warped_stairs": {
+"n": "Escalier biscornu",
+"c": 6,
+"img": "block/warped_planks",
+"etages": 1
+},
+"warped_stem": {
+"n": "Tige biscornue",
+"c": 6,
+"img": "block/warped_stem",
+"etages": 5
+},
+"warped_trapdoor": {
+"n": "Trappe biscornue",
+"c": 6,
+"img": "block/warped_trapdoor",
+"etages": 1
+},
+"warped_wart_block": {
+"n": "Bloc de verrues biscornues",
+"c": 6,
+"img": "block/warped_wart_block",
+"etages": 1
+},
+"water_bucket": {
+"n": "Seau d'eau",
+"c": 3,
+"img": "item/water_bucket",
+"etages": 1
+},
+"waxed_chiseled_copper": {
+"n": "Cuivre sculpté ciré",
+"c": 6,
+"img": "block/chiseled_copper",
+"etages": 1
+},
+"waxed_copper_bars": {
+"n": "Barreaux de cuivre ciré",
+"c": 6,
+"img": "block/copper_bars",
+"etages": 1
+},
+"waxed_copper_block": {
+"n": "Bloc de cuivre ciré",
+"c": 6,
+"img": "block/copper_block",
+"etages": 1
+},
+"waxed_copper_bulb": {
+"n": "Ampoule en cuivre ciré",
+"c": 6,
+"img": "block/copper_bulb",
+"etages": 1
+},
+"waxed_copper_chain": {
+"n": "Chaîne en cuivre ciré",
+"c": 6,
+"img": "item/copper_chain",
+"etages": 1
+},
+"waxed_copper_chest": {
+"n": "Coffre en cuivre ciré",
+"c": 6,
+"img": "block/copper_block",
+"etages": 1
+},
+"waxed_copper_door": {
+"n": "Porte en cuivre ciré",
+"c": 6,
+"img": "item/copper_door",
+"etages": 1
+},
+"waxed_copper_golem_statue": {
+"n": "Statue de golem de cuivre ciré",
+"c": 6,
+"img": "block/copper_block",
+"etages": 1
+},
+"waxed_copper_grate": {
+"n": "Grille en cuivre ciré",
+"c": 6,
+"img": "block/copper_grate",
+"etages": 1
+},
+"waxed_copper_lantern": {
+"n": "Lanterne en cuivre ciré",
+"c": 6,
+"img": "item/copper_lantern",
+"etages": 1
+},
+"waxed_copper_trapdoor": {
+"n": "Trappe en cuivre ciré",
+"c": 6,
+"img": "block/copper_trapdoor",
+"etages": 1
+},
+"waxed_cut_copper": {
+"n": "Cuivre taillé ciré",
+"c": 6,
+"img": "block/cut_copper",
+"etages": 1
+},
+"waxed_cut_copper_slab": {
+"n": "Dalle de cuivre taillé ciré",
+"c": 6,
+"img": "block/cut_copper",
+"etages": 1
+},
+"waxed_cut_copper_stairs": {
+"n": "Escalier en cuivre taillé ciré",
+"c": 6,
+"img": "block/cut_copper",
+"etages": 1
+},
+"waxed_exposed_chiseled_copper": {
+"n": "Cuivre sculpté exposé ciré",
+"c": 6,
+"img": "block/exposed_chiseled_copper",
+"etages": 1
+},
+"waxed_exposed_copper": {
+"n": "Cuivre exposé ciré",
+"c": 6,
+"img": "block/exposed_copper",
+"etages": 1
+},
+"waxed_exposed_copper_bars": {
+"n": "Barreaux de cuivre exposé ciré",
+"c": 6,
+"img": "block/exposed_copper_bars",
+"etages": 1
+},
+"waxed_exposed_copper_bulb": {
+"n": "Ampoule en cuivre exposé ciré",
+"c": 6,
+"img": "block/exposed_copper_bulb",
+"etages": 1
+},
+"waxed_exposed_copper_chain": {
+"n": "Chaîne en cuivre exposé ciré",
+"c": 6,
+"img": "item/exposed_copper_chain",
+"etages": 1
+},
+"waxed_exposed_copper_chest": {
+"n": "Coffre en cuivre exposé ciré",
+"c": 6,
+"img": "block/exposed_copper",
+"etages": 1
+},
+"waxed_exposed_copper_door": {
+"n": "Porte en cuivre exposé ciré",
+"c": 6,
+"img": "item/exposed_copper_door",
+"etages": 1
+},
+"waxed_exposed_copper_golem_statue": {
+"n": "Statue de golem de cuivre exposé ciré",
+"c": 6,
+"img": "block/copper_block",
+"etages": 1
+},
+"waxed_exposed_copper_grate": {
+"n": "Grille en cuivre exposé ciré",
+"c": 6,
+"img": "block/exposed_copper_grate",
+"etages": 1
+},
+"waxed_exposed_copper_lantern": {
+"n": "Lanterne en cuivre exposé ciré",
+"c": 6,
+"img": "item/exposed_copper_lantern",
+"etages": 1
+},
+"waxed_exposed_copper_trapdoor": {
+"n": "Trappe en cuivre exposé ciré",
+"c": 6,
+"img": "block/exposed_copper_trapdoor",
+"etages": 1
+},
+"waxed_exposed_cut_copper": {
+"n": "Cuivre taillé exposé ciré",
+"c": 6,
+"img": "block/exposed_cut_copper",
+"etages": 1
+},
+"waxed_exposed_cut_copper_slab": {
+"n": "Dalle de cuivre taillé exposé ciré",
+"c": 6,
+"img": "block/exposed_cut_copper",
+"etages": 1
+},
+"waxed_exposed_cut_copper_stairs": {
+"n": "Escalier en cuivre taillé exposé ciré",
+"c": 6,
+"img": "block/exposed_cut_copper",
+"etages": 1
+},
+"waxed_exposed_lightning_rod": {
+"n": "Paratonnerre exposé ciré",
+"c": 6,
+"img": "block/exposed_lightning_rod",
+"etages": 1
+},
+"waxed_lightning_rod": {
+"n": "Paratonnerre ciré",
+"c": 6,
+"img": "block/lightning_rod",
+"etages": 1
+},
+"waxed_oxidized_chiseled_copper": {
+"n": "Cuivre sculpté oxydé ciré",
+"c": 6,
+"img": "block/oxidized_chiseled_copper",
+"etages": 1
+},
+"waxed_oxidized_copper": {
+"n": "Cuivre oxydé ciré",
+"c": 6,
+"img": "block/oxidized_copper",
+"etages": 1
+},
+"waxed_oxidized_copper_bars": {
+"n": "Barreaux de cuivre oxydé ciré",
+"c": 6,
+"img": "block/oxidized_copper_bars",
+"etages": 1
+},
+"waxed_oxidized_copper_bulb": {
+"n": "Ampoule en cuivre oxydé ciré",
+"c": 6,
+"img": "block/oxidized_copper_bulb",
+"etages": 1
+},
+"waxed_oxidized_copper_chain": {
+"n": "Chaîne en cuivre oxydé ciré",
+"c": 6,
+"img": "item/oxidized_copper_chain",
+"etages": 1
+},
+"waxed_oxidized_copper_chest": {
+"n": "Coffre en cuivre oxydé ciré",
+"c": 6,
+"img": "block/oxidized_copper",
+"etages": 1
+},
+"waxed_oxidized_copper_door": {
+"n": "Porte en cuivre oxydé ciré",
+"c": 6,
+"img": "item/oxidized_copper_door",
+"etages": 1
+},
+"waxed_oxidized_copper_golem_statue": {
+"n": "Statue de golem de cuivre oxydé ciré",
+"c": 6,
+"img": "block/copper_block",
+"etages": 1
+},
+"waxed_oxidized_copper_grate": {
+"n": "Grille en cuivre oxydé ciré",
+"c": 6,
+"img": "block/oxidized_copper_grate",
+"etages": 1
+},
+"waxed_oxidized_copper_lantern": {
+"n": "Lanterne en cuivre oxydé ciré",
+"c": 6,
+"img": "item/oxidized_copper_lantern",
+"etages": 1
+},
+"waxed_oxidized_copper_trapdoor": {
+"n": "Trappe en cuivre oxydé ciré",
+"c": 6,
+"img": "block/oxidized_copper_trapdoor",
+"etages": 1
+},
+"waxed_oxidized_cut_copper": {
+"n": "Cuivre taillé oxydé ciré",
+"c": 6,
+"img": "block/oxidized_cut_copper",
+"etages": 1
+},
+"waxed_oxidized_cut_copper_slab": {
+"n": "Dalle de cuivre taillé oxydé ciré",
+"c": 6,
+"img": "block/oxidized_cut_copper",
+"etages": 1
+},
+"waxed_oxidized_cut_copper_stairs": {
+"n": "Escalier en cuivre taillé oxydé ciré",
+"c": 6,
+"img": "block/oxidized_cut_copper",
+"etages": 1
+},
+"waxed_oxidized_lightning_rod": {
+"n": "Paratonnerre oxydé ciré",
+"c": 6,
+"img": "block/oxidized_lightning_rod",
+"etages": 1
+},
+"waxed_weathered_chiseled_copper": {
+"n": "Cuivre sculpté érodé ciré",
+"c": 6,
+"img": "block/weathered_chiseled_copper",
+"etages": 1
+},
+"waxed_weathered_copper": {
+"n": "Cuivre érodé ciré",
+"c": 6,
+"img": "block/weathered_copper",
+"etages": 1
+},
+"waxed_weathered_copper_bars": {
+"n": "Barreaux de cuivre érodé ciré",
+"c": 6,
+"img": "block/weathered_copper_bars",
+"etages": 1
+},
+"waxed_weathered_copper_bulb": {
+"n": "Ampoule en cuivre érodé ciré",
+"c": 6,
+"img": "block/weathered_copper_bulb",
+"etages": 1
+},
+"waxed_weathered_copper_chain": {
+"n": "Chaîne en cuivre érodé ciré",
+"c": 6,
+"img": "item/weathered_copper_chain",
+"etages": 1
+},
+"waxed_weathered_copper_chest": {
+"n": "Coffre en cuivre érodé ciré",
+"c": 6,
+"img": "block/weathered_copper",
+"etages": 1
+},
+"waxed_weathered_copper_door": {
+"n": "Porte en cuivre érodé ciré",
+"c": 6,
+"img": "item/weathered_copper_door",
+"etages": 1
+},
+"waxed_weathered_copper_golem_statue": {
+"n": "Statue de golem de cuivre érodé ciré",
+"c": 6,
+"img": "block/copper_block",
+"etages": 1
+},
+"waxed_weathered_copper_grate": {
+"n": "Grille en cuivre érodé ciré",
+"c": 6,
+"img": "block/weathered_copper_grate",
+"etages": 1
+},
+"waxed_weathered_copper_lantern": {
+"n": "Lanterne en cuivre érodé ciré",
+"c": 6,
+"img": "item/weathered_copper_lantern",
+"etages": 1
+},
+"waxed_weathered_copper_trapdoor": {
+"n": "Trappe en cuivre érodé ciré",
+"c": 6,
+"img": "block/weathered_copper_trapdoor",
+"etages": 1
+},
+"waxed_weathered_cut_copper": {
+"n": "Cuivre taillé érodé ciré",
+"c": 6,
+"img": "block/weathered_cut_copper",
+"etages": 1
+},
+"waxed_weathered_cut_copper_slab": {
+"n": "Dalle de cuivre taillé érodé ciré",
+"c": 6,
+"img": "block/weathered_cut_copper",
+"etages": 1
+},
+"waxed_weathered_cut_copper_stairs": {
+"n": "Escalier en cuivre taillé érodé ciré",
+"c": 6,
+"img": "block/weathered_cut_copper",
+"etages": 1
+},
+"waxed_weathered_lightning_rod": {
+"n": "Paratonnerre érodé ciré",
+"c": 6,
+"img": "block/weathered_lightning_rod",
+"etages": 1
+},
+"wayfinder_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/wayfinder_armor_trim_smithing_template",
+"etages": 1
+},
+"weathered_chiseled_copper": {
+"n": "Cuivre sculpté érodé",
+"c": 6,
+"img": "block/weathered_chiseled_copper",
+"etages": 1
+},
+"weathered_copper": {
+"n": "Cuivre érodé",
+"c": 6,
+"img": "block/weathered_copper",
+"etages": 1
+},
+"weathered_copper_bars": {
+"n": "Barreaux de cuivre érodé",
+"c": 6,
+"img": "block/weathered_copper_bars",
+"etages": 1
+},
+"weathered_copper_bulb": {
+"n": "Ampoule en cuivre érodé",
+"c": 6,
+"img": "block/weathered_copper_bulb",
+"etages": 1
+},
+"weathered_copper_chain": {
+"n": "Chaîne en cuivre érodé",
+"c": 6,
+"img": "item/weathered_copper_chain",
+"etages": 1
+},
+"weathered_copper_chest": {
+"n": "Coffre en cuivre érodé",
+"c": 6,
+"img": "block/weathered_copper",
+"etages": 1
+},
+"weathered_copper_door": {
+"n": "Porte en cuivre érodé",
+"c": 6,
+"img": "item/weathered_copper_door",
+"etages": 1
+},
+"weathered_copper_golem_statue": {
+"n": "Statue de golem de cuivre érodé",
+"c": 6,
+"img": "block/copper_block",
+"etages": 1
+},
+"weathered_copper_grate": {
+"n": "Grille en cuivre érodé",
+"c": 6,
+"img": "block/weathered_copper_grate",
+"etages": 1
+},
+"weathered_copper_lantern": {
+"n": "Lanterne en cuivre érodé",
+"c": 6,
+"img": "item/weathered_copper_lantern",
+"etages": 1
+},
+"weathered_copper_trapdoor": {
+"n": "Trappe en cuivre érodé",
+"c": 6,
+"img": "block/weathered_copper_trapdoor",
+"etages": 1
+},
+"weathered_cut_copper": {
+"n": "Cuivre taillé érodé",
+"c": 6,
+"img": "block/weathered_cut_copper",
+"etages": 1
+},
+"weathered_cut_copper_slab": {
+"n": "Dalle de cuivre taillé érodé",
+"c": 6,
+"img": "block/weathered_cut_copper",
+"etages": 1
+},
+"weathered_cut_copper_stairs": {
+"n": "Escalier en cuivre taillé érodé",
+"c": 6,
+"img": "block/weathered_cut_copper",
+"etages": 1
+},
+"weathered_lightning_rod": {
+"n": "Paratonnerre érodé",
+"c": 6,
+"img": "block/weathered_lightning_rod",
+"etages": 1
+},
+"weeping_vines": {
+"n": "Lianes pleureuses",
+"c": 6,
+"img": "block/weeping_vines_plant",
+"etages": 1
+},
+"wet_sponge": {
+"n": "Éponge mouillée",
+"c": 6,
+"img": "block/wet_sponge",
+"etages": 1
+},
+"wheat": {
+"n": "Blé",
+"c": 5,
+"img": "item/wheat",
+"etages": 1
+},
+"wheat_seeds": {
+"n": "Graines de blé",
+"c": 5,
+"img": "item/wheat_seeds",
+"etages": 1
+},
+"white_banner": {
+"n": "Bannière blanche",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"white_bed": {
+"n": "Lit blanc",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"white_bundle": {
+"n": "Sac blanc",
+"c": 3,
+"img": "item/white_bundle",
+"etages": 1
+},
+"white_candle": {
+"n": "Bougie blanche",
+"c": 6,
+"img": "item/white_candle",
+"etages": 1
+},
+"white_carpet": {
+"n": "Tapis blanc",
+"c": 6,
+"img": "block/white_wool",
+"etages": 1
+},
+"white_concrete": {
+"n": "Béton blanc",
+"c": 6,
+"img": "block/white_concrete",
+"etages": 1
+},
+"white_concrete_powder": {
+"n": "Béton blanc en poudre",
+"c": 6,
+"img": "block/white_concrete_powder",
+"etages": 1
+},
+"white_concrete_slab": {
+"n": "Dalle de béton blanc",
+"c": 6,
+"img": "block/white_concrete",
+"etages": 1
+},
+"white_concrete_stairs": {
+"n": "Escalier en béton blanc",
+"c": 6,
+"img": "block/white_concrete",
+"etages": 1
+},
+"white_cushion": {
+"n": "Coussin blanc",
+"c": 5,
+"img": "item/white_cushion",
+"etages": 1
+},
+"white_dye": {
+"n": "Teinture blanche",
+"c": 5,
+"img": "item/white_dye",
+"etages": 1
+},
+"white_glazed_terracotta": {
+"n": "Terre cuite émaillée blanche",
+"c": 6,
+"img": "block/white_glazed_terracotta",
+"etages": 1
+},
+"white_harness": {
+"n": "Harnais blanc",
+"c": 2,
+"img": "item/white_harness",
+"etages": 1
+},
+"white_shulker_box": {
+"n": "Boîte de Shulker blanche",
+"c": 6,
+"img": "block/white_shulker_box",
+"etages": 1
+},
+"white_stained_glass": {
+"n": "Verre blanc",
+"c": 6,
+"img": "block/white_stained_glass",
+"etages": 1
+},
+"white_stained_glass_pane": {
+"n": "Vitre blanche",
+"c": 6,
+"img": "block/white_stained_glass",
+"etages": 1
+},
+"white_terracotta": {
+"n": "Terre cuite blanche",
+"c": 6,
+"img": "block/white_terracotta",
+"etages": 1
+},
+"white_tulip": {
+"n": "Tulipe blanche",
+"c": 6,
+"img": "block/white_tulip",
+"etages": 1
+},
+"white_wool": {
+"n": "Laine blanche",
+"c": 6,
+"img": "block/white_wool",
+"etages": 1
+},
+"white_wool_slab": {
+"n": "Dalle de laine blanche",
+"c": 6,
+"img": "block/white_wool",
+"etages": 1
+},
+"white_wool_stairs": {
+"n": "Escalier en laine blanche",
+"c": 6,
+"img": "block/white_wool",
+"etages": 1
+},
+"wild_armor_trim_smithing_template": {
+"n": "Modèle de forge",
+"c": 5,
+"img": "item/wild_armor_trim_smithing_template",
+"etages": 1
+},
+"wildflowers": {
+"n": "Fleurs sauvages",
+"c": 6,
+"img": "item/wildflowers",
+"etages": 1
+},
+"wind_charge": {
+"n": "Charge de vent",
+"c": 1,
+"img": "item/wind_charge",
+"etages": 1
+},
+"witch_spawn_egg": {
+"n": "Oeuf d'apparition de sorcière",
+"c": 5,
+"img": "item/witch_spawn_egg",
+"etages": 1
+},
+"wither_rose": {
+"n": "Rose de Wither",
+"c": 6,
+"img": "block/wither_rose",
+"etages": 1
+},
+"wither_skeleton_skull": {
+"n": "Crâne de Wither squelette",
+"c": 6,
+"img": "block/soul_sand",
+"etages": 1
+},
+"wither_skeleton_spawn_egg": {
+"n": "Oeuf d'apparition de Wither squelette",
+"c": 5,
+"img": "item/wither_skeleton_spawn_egg",
+"etages": 1
+},
+"wither_spawn_egg": {
+"n": "Oeuf d'apparition de Wither",
+"c": 5,
+"img": "item/wither_spawn_egg",
+"etages": 1
+},
+"wolf_armor": {
+"n": "Armure pour loup",
+"c": 2,
+"img": "item/wolf_armor",
+"etages": 1
+},
+"wolf_spawn_egg": {
+"n": "Oeuf d'apparition de loup",
+"c": 5,
+"img": "item/wolf_spawn_egg",
+"etages": 1
+},
+"wooden_axe": {
+"n": "Hache en bois",
+"c": 1,
+"img": "item/wooden_axe",
+"etages": 1
+},
+"wooden_hoe": {
+"n": "Houe en bois",
+"c": 3,
+"img": "item/wooden_hoe",
+"etages": 1
+},
+"wooden_pickaxe": {
+"n": "Pioche en bois",
+"c": 3,
+"img": "item/wooden_pickaxe",
+"etages": 1
+},
+"wooden_shovel": {
+"n": "Pelle en bois",
+"c": 3,
+"img": "item/wooden_shovel",
+"etages": 1
+},
+"wooden_spear": {
+"n": "Lance en bois",
+"c": 1,
+"img": "item/wooden_spear",
+"etages": 1
+},
+"wooden_sword": {
+"n": "Épée en bois",
+"c": 1,
+"img": "item/wooden_sword",
+"etages": 1
+},
+"woodland_mansion_map": {
+"n": "Carte de manoir des bois",
+"c": 3,
+"img": "item/woodland_mansion_map",
+"etages": 1
+},
+"writable_book": {
+"n": "Livre et plume",
+"c": 3,
+"img": "item/writable_book",
+"etages": 1
+},
+"written_book": {
+"n": "Livre écrit",
+"c": 3,
+"img": "item/written_book",
+"etages": 1
+},
+"yellow_banner": {
+"n": "Bannière jaune",
+"c": 6,
+"img": "block/oak_planks",
+"etages": 1
+},
+"yellow_bed": {
+"n": "Lit jaune",
+"c": 6,
+"img": "block/bed_head_north",
+"etages": 1
+},
+"yellow_bundle": {
+"n": "Sac jaune",
+"c": 3,
+"img": "item/yellow_bundle",
+"etages": 1
+},
+"yellow_candle": {
+"n": "Bougie jaune",
+"c": 6,
+"img": "item/yellow_candle",
+"etages": 1
+},
+"yellow_carpet": {
+"n": "Tapis jaune",
+"c": 6,
+"img": "block/yellow_wool",
+"etages": 1
+},
+"yellow_concrete": {
+"n": "Béton jaune",
+"c": 6,
+"img": "block/yellow_concrete",
+"etages": 1
+},
+"yellow_concrete_powder": {
+"n": "Béton jaune en poudre",
+"c": 6,
+"img": "block/yellow_concrete_powder",
+"etages": 1
+},
+"yellow_concrete_slab": {
+"n": "Dalle de béton jaune",
+"c": 6,
+"img": "block/yellow_concrete",
+"etages": 1
+},
+"yellow_concrete_stairs": {
+"n": "Escalier en béton jaune",
+"c": 6,
+"img": "block/yellow_concrete",
+"etages": 1
+},
+"yellow_cushion": {
+"n": "Coussin jaune",
+"c": 5,
+"img": "item/yellow_cushion",
+"etages": 1
+},
+"yellow_dye": {
+"n": "Teinture jaune",
+"c": 5,
+"img": "item/yellow_dye",
+"etages": 1
+},
+"yellow_glazed_terracotta": {
+"n": "Terre cuite émaillée jaune",
+"c": 6,
+"img": "block/yellow_glazed_terracotta",
+"etages": 1
+},
+"yellow_harness": {
+"n": "Harnais jaune",
+"c": 2,
+"img": "item/yellow_harness",
+"etages": 1
+},
+"yellow_poplar_leaves": {
+"n": "Feuilles de peuplier jaunes",
+"c": 6,
+"img": "block/yellow_poplar_leaves",
+"etages": 1
+},
+"yellow_shulker_box": {
+"n": "Boîte de Shulker jaune",
+"c": 6,
+"img": "block/yellow_shulker_box",
+"etages": 1
+},
+"yellow_stained_glass": {
+"n": "Verre jaune",
+"c": 6,
+"img": "block/yellow_stained_glass",
+"etages": 1
+},
+"yellow_stained_glass_pane": {
+"n": "Vitre jaune",
+"c": 6,
+"img": "block/yellow_stained_glass",
+"etages": 1
+},
+"yellow_terracotta": {
+"n": "Terre cuite jaune",
+"c": 6,
+"img": "block/yellow_terracotta",
+"etages": 1
+},
+"yellow_wool": {
+"n": "Laine jaune",
+"c": 6,
+"img": "block/yellow_wool",
+"etages": 1
+},
+"yellow_wool_slab": {
+"n": "Dalle de laine jaune",
+"c": 6,
+"img": "block/yellow_wool",
+"etages": 1
+},
+"yellow_wool_stairs": {
+"n": "Escalier en laine jaune",
+"c": 6,
+"img": "block/yellow_wool",
+"etages": 1
+},
+"zoglin_spawn_egg": {
+"n": "Oeuf d'apparition de Zoglin",
+"c": 5,
+"img": "item/zoglin_spawn_egg",
+"etages": 1
+},
+"zombie_head": {
+"n": "Tête de zombie",
+"c": 6,
+"img": "block/soul_sand",
+"etages": 1
+},
+"zombie_horse_spawn_egg": {
+"n": "Oeuf d'apparition de cheval-zombie",
+"c": 5,
+"img": "item/zombie_horse_spawn_egg",
+"etages": 1
+},
+"zombie_nautilus_spawn_egg": {
+"n": "Oeuf d'apparition de nautile-zombie",
+"c": 5,
+"img": "item/zombie_nautilus_spawn_egg",
+"etages": 1
+},
+"zombie_spawn_egg": {
+"n": "Oeuf d'apparition de zombie",
+"c": 5,
+"img": "item/zombie_spawn_egg",
+"etages": 1
+},
+"zombie_villager_spawn_egg": {
+"n": "Oeuf d'apparition de zombie-villageois",
+"c": 5,
+"img": "item/zombie_villager_spawn_egg",
+"etages": 1
+},
+"zombified_piglin_spawn_egg": {
+"n": "Oeuf d'apparition de Piglin zombifié",
+"c": 5,
+"img": "item/zombified_piglin_spawn_egg",
+"etages": 1
+}
+},
+"potions": {
+"minecraft:lingering_potionminecraft:awkward": "Potion étrange persistante",
+"minecraft:lingering_potionminecraft:empty": "Potion persistante non fabricable",
+"minecraft:lingering_potionminecraft:fire_resistance": "Potion de résistance au feu persistante",
+"minecraft:lingering_potionminecraft:freezing": "Potion de gel persistante",
+"minecraft:lingering_potionminecraft:harming": "Potion de dégâts persistante",
+"minecraft:lingering_potionminecraft:healing": "Potion de soin persistante",
+"minecraft:lingering_potionminecraft:infested": "Potion d'infestation persistante",
+"minecraft:lingering_potionminecraft:invisibility": "Potion d'invisibilité persistante",
+"minecraft:lingering_potionminecraft:leaping": "Potion de saut persistante",
+"minecraft:lingering_potionminecraft:levitation": "Potion de lévitation persistante",
+"minecraft:lingering_potionminecraft:luck": "Potion de chance persistante",
+"minecraft:lingering_potionminecraft:mundane": "Potion banale persistante",
+"minecraft:lingering_potionminecraft:night_vision": "Potion de vision nocturne persistante",
+"minecraft:lingering_potionminecraft:oozing": "Potion de viscosité persistante",
+"minecraft:lingering_potionminecraft:poison": "Potion de poison persistante",
+"minecraft:lingering_potionminecraft:regeneration": "Potion de régénération persistante",
+"minecraft:lingering_potionminecraft:slow_falling": "Potion de chute lente persistante",
+"minecraft:lingering_potionminecraft:slowness": "Potion de lenteur persistante",
+"minecraft:lingering_potionminecraft:strength": "Potion de force persistante",
+"minecraft:lingering_potionminecraft:swiftness": "Potion de rapidité persistante",
+"minecraft:lingering_potionminecraft:thick": "Potion épaisse persistante",
+"minecraft:lingering_potionminecraft:turtle_master": "Potion du Maître Tortue persistante",
+"minecraft:lingering_potionminecraft:water": "Fiole d'eau persistante",
+"minecraft:lingering_potionminecraft:water_breathing": "Potion de respiration aquatique persistante",
+"minecraft:lingering_potionminecraft:weakness": "Potion de faiblesse persistante",
+"minecraft:lingering_potionminecraft:weaving": "Potion de tissage persistante",
+"minecraft:lingering_potionminecraft:wind_charged": "Potion de souffle persistante",
+"minecraft:potionminecraft:awkward": "Potion étrange",
+"minecraft:potionminecraft:empty": "Potion non fabricable",
+"minecraft:potionminecraft:fire_resistance": "Potion de résistance au feu",
+"minecraft:potionminecraft:freezing": "Potion de gel",
+"minecraft:potionminecraft:harming": "Potion de dégâts",
+"minecraft:potionminecraft:healing": "Potion de soin",
+"minecraft:potionminecraft:infested": "Potion d'infestation",
+"minecraft:potionminecraft:invisibility": "Potion d'invisibilité",
+"minecraft:potionminecraft:leaping": "Potion de saut",
+"minecraft:potionminecraft:levitation": "Potion de lévitation",
+"minecraft:potionminecraft:luck": "Potion de chance",
+"minecraft:potionminecraft:mundane": "Potion banale",
+"minecraft:potionminecraft:night_vision": "Potion de vision nocturne",
+"minecraft:potionminecraft:oozing": "Potion de viscosité",
+"minecraft:potionminecraft:poison": "Potion de poison",
+"minecraft:potionminecraft:regeneration": "Potion de régénération",
+"minecraft:potionminecraft:slow_falling": "Potion de chute lente",
+"minecraft:potionminecraft:slowness": "Potion de lenteur",
+"minecraft:potionminecraft:strength": "Potion de force",
+"minecraft:potionminecraft:swiftness": "Potion de rapidité",
+"minecraft:potionminecraft:thick": "Potion épaisse",
+"minecraft:potionminecraft:turtle_master": "Potion du Maître Tortue",
+"minecraft:potionminecraft:water": "Fiole d'eau",
+"minecraft:potionminecraft:water_breathing": "Potion de respiration aquatique",
+"minecraft:potionminecraft:weakness": "Potion de faiblesse",
+"minecraft:potionminecraft:weaving": "Potion de tissage",
+"minecraft:potionminecraft:wind_charged": "Potion de souffle",
+"minecraft:splash_potionminecraft:awkward": "Potion étrange jetable",
+"minecraft:splash_potionminecraft:empty": "Potion jetable non fabricable",
+"minecraft:splash_potionminecraft:fire_resistance": "Potion de résistance au feu jetable",
+"minecraft:splash_potionminecraft:freezing": "Potion de gel jetable",
+"minecraft:splash_potionminecraft:harming": "Potion de dégâts jetable",
+"minecraft:splash_potionminecraft:healing": "Potion de soin jetable",
+"minecraft:splash_potionminecraft:infested": "Potion d'infestation jetable",
+"minecraft:splash_potionminecraft:invisibility": "Potion d'invisibilité jetable",
+"minecraft:splash_potionminecraft:leaping": "Potion de saut jetable",
+"minecraft:splash_potionminecraft:levitation": "Potion de lévitation jetable",
+"minecraft:splash_potionminecraft:luck": "Potion de chance jetable",
+"minecraft:splash_potionminecraft:mundane": "Potion banale jetable",
+"minecraft:splash_potionminecraft:night_vision": "Potion de vision nocturne jetable",
+"minecraft:splash_potionminecraft:oozing": "Potion de viscosité jetable",
+"minecraft:splash_potionminecraft:poison": "Potion de poison jetable",
+"minecraft:splash_potionminecraft:regeneration": "Potion de régénération jetable",
+"minecraft:splash_potionminecraft:slow_falling": "Potion de chute lente jetable",
+"minecraft:splash_potionminecraft:slowness": "Potion de lenteur jetable",
+"minecraft:splash_potionminecraft:strength": "Potion de force jetable",
+"minecraft:splash_potionminecraft:swiftness": "Potion de rapidité jetable",
+"minecraft:splash_potionminecraft:thick": "Potion épaisse jetable",
+"minecraft:splash_potionminecraft:turtle_master": "Potion du Maître Tortue jetable",
+"minecraft:splash_potionminecraft:water": "Fiole d'eau jetable",
+"minecraft:splash_potionminecraft:water_breathing": "Potion de respiration aquatique jetable",
+"minecraft:splash_potionminecraft:weakness": "Potion de faiblesse jetable",
+"minecraft:splash_potionminecraft:weaving": "Potion de tissage jetable",
+"minecraft:splash_potionminecraft:wind_charged": "Potion de souffle jetable",
+"minecraft:tipped_arrowminecraft:awkward": "Flèche à eau étrange",
+"minecraft:tipped_arrowminecraft:empty": "Flèche à effet non fabricable",
+"minecraft:tipped_arrowminecraft:fire_resistance": "Flèche de résistance au feu",
+"minecraft:tipped_arrowminecraft:freezing": "Flèche de gel",
+"minecraft:tipped_arrowminecraft:harming": "Flèche de dégâts",
+"minecraft:tipped_arrowminecraft:healing": "Flèche de soin",
+"minecraft:tipped_arrowminecraft:infested": "Flèche d'infestation",
+"minecraft:tipped_arrowminecraft:invisibility": "Flèche d'invisibilité",
+"minecraft:tipped_arrowminecraft:leaping": "Flèche de saut",
+"minecraft:tipped_arrowminecraft:levitation": "Flèche de lévitation",
+"minecraft:tipped_arrowminecraft:luck": "Flèche de chance",
+"minecraft:tipped_arrowminecraft:mundane": "Flèche à eau banale",
+"minecraft:tipped_arrowminecraft:night_vision": "Flèche de vision nocturne",
+"minecraft:tipped_arrowminecraft:oozing": "Flèche de viscosité",
+"minecraft:tipped_arrowminecraft:poison": "Flèche de poison",
+"minecraft:tipped_arrowminecraft:regeneration": "Flèche de régénération",
+"minecraft:tipped_arrowminecraft:slow_falling": "Flèche de chute lente",
+"minecraft:tipped_arrowminecraft:slowness": "Flèche de lenteur",
+"minecraft:tipped_arrowminecraft:strength": "Flèche de force",
+"minecraft:tipped_arrowminecraft:swiftness": "Flèche de rapidité",
+"minecraft:tipped_arrowminecraft:thick": "Flèche à eau épaisse",
+"minecraft:tipped_arrowminecraft:turtle_master": "Flèche du Maître Tortue",
+"minecraft:tipped_arrowminecraft:water": "Flèche à eau",
+"minecraft:tipped_arrowminecraft:water_breathing": "Flèche de respiration aquatique",
+"minecraft:tipped_arrowminecraft:weakness": "Flèche de faiblesse",
+"minecraft:tipped_arrowminecraft:weaving": "Flèche de tissage",
+"minecraft:tipped_arrowminecraft:wind_charged": "Flèche de souffle"
+}
+}

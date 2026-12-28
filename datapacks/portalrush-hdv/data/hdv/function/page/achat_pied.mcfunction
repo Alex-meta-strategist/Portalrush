@@ -1,0 +1,1 @@
+$data modify storage hdv:tmp d.actions[19] set value {"label":{"text":"","font":"hdv:ui","color":"white","shadow_color":0,"extra":["",{"text":"Page $(x) / $(y)","color":"#F8E0E8","font":"hdv:pied"},""]},"width":196,"tooltip":"Page suivante","action":{"type":"minecraft:run_command","command":"trigger hdv set 4"}}

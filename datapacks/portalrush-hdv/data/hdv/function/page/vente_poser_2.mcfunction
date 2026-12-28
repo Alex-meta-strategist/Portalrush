@@ -1,0 +1,1 @@
+$data modify storage hdv:tmp d.actions[$(b)] set value {"label":{"text":"","font":"hdv:ui","color":"white","shadow_color":0,"extra":["",{"text":"$(i)","font":"hdv:icones","color":"$(k)"},"",{"text":"$(a)","font":"hdv:compte"},""]},"width":20,"tooltip":{"text":"$(n)"},"action":{"type":"minecraft:run_command","command":"trigger hdv set $(v)"}}

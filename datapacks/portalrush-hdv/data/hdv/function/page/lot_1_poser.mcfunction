@@ -1,0 +1,1 @@
+$data modify storage hdv:tmp d.actions[5] set value {"label":{"text":"","font":"hdv:ui","color":"white","shadow_color":0,"extra":["",{"text":"×1","color":"#1E3A0C"},"$(g)",{"text":"$(p)","color":"#1E3A0C"},""]},"width":80,"tooltip":"Acheter un lot de 1","action":{"type":"minecraft:run_command","command":"trigger hdv set 21"}}

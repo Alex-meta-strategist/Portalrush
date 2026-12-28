@@ -1,0 +1,1 @@
+$data modify storage hdv:tmp d.actions[17] set value {"label":{"text":"","font":"hdv:ui","color":"white","shadow_color":0,"extra":["$(g)",{"text":"$(p)","color":"#8A4A10"},""]},"width":80}

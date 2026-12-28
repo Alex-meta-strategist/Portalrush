@@ -1,0 +1,1 @@
+$data modify storage hdv:tmp d.body[1].description.contents.extra set value [{"text":"$(n)","color":"$(q)"},{"text":"  ×$(l)","color":"#4A2838"},{"text":"\nVendu par $(v)","color":"#8A6A58"},{"text":"\n$(p) ","color":"#8A4A10"},""]

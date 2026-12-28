@@ -1,0 +1,1 @@
+{"criteria":{"vaincu":{"trigger":"minecraft:player_killed_entity","conditions":{"entity":{"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:nbt":"{Tags:[\"golems.monstres.murmuroche\"]}"}}}}},"rewards":{"function":"hdv:gain/golems_murmuroche"}}
