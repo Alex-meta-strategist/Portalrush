@@ -1,0 +1,81 @@
+execute in minecraft:overworld run forceload add -96 -64 -65 -33
+execute in minecraft:overworld unless loaded -96 300 -64 run return run schedule function lumieres:retirer/29 10t replace
+execute in minecraft:overworld unless loaded -96 300 -33 run return run schedule function lumieres:retirer/29 10t replace
+execute in minecraft:overworld unless loaded -65 300 -64 run return run schedule function lumieres:retirer/29 10t replace
+execute in minecraft:overworld unless loaded -65 300 -33 run return run schedule function lumieres:retirer/29 10t replace
+execute in minecraft:overworld if block -96 209 -52 minecraft:light[level=12] run setblock -96 209 -52 minecraft:air
+execute in minecraft:overworld if block -96 212 -60 minecraft:light[level=12] run setblock -96 212 -60 minecraft:air
+execute in minecraft:overworld if block -96 213 -35 minecraft:light[level=12] run setblock -96 213 -35 minecraft:air
+execute in minecraft:overworld if block -95 212 -63 minecraft:light[level=12] run setblock -95 212 -63 minecraft:air
+execute in minecraft:overworld if block -95 213 -33 minecraft:light[level=12] run setblock -95 213 -33 minecraft:air
+execute in minecraft:overworld if block -94 212 -59 minecraft:light[level=12] run setblock -94 212 -59 minecraft:air
+execute in minecraft:overworld if block -93 212 -55 minecraft:light[level=12] run setblock -93 212 -55 minecraft:air
+execute in minecraft:overworld if block -93 213 -36 minecraft:light[level=12] run setblock -93 213 -36 minecraft:air
+execute in minecraft:overworld if block -92 212 -57 minecraft:light[level=12] run setblock -92 212 -57 minecraft:air
+execute in minecraft:overworld if block -90 212 -63 minecraft:light[level=12] run setblock -90 212 -63 minecraft:air
+execute in minecraft:overworld if block -90 212 -60 minecraft:light[level=12] run setblock -90 212 -60 minecraft:air
+execute in minecraft:overworld if block -90 213 -35 minecraft:light[level=12] run setblock -90 213 -35 minecraft:air
+execute in minecraft:overworld if block -89 210 -58 minecraft:light[level=12] run setblock -89 210 -58 minecraft:air
+execute in minecraft:overworld if block -88 212 -61 minecraft:light[level=12] run setblock -88 212 -61 minecraft:air
+execute in minecraft:overworld if block -87 213 -39 minecraft:light[level=12] run setblock -87 213 -39 minecraft:air
+execute in minecraft:overworld if block -87 213 -36 minecraft:light[level=12] run setblock -87 213 -36 minecraft:air
+execute in minecraft:overworld if block -87 215 -47 minecraft:light[level=12] run setblock -87 215 -47 minecraft:air
+execute in minecraft:overworld if block -85 213 -45 minecraft:light[level=12] run setblock -85 213 -45 minecraft:air
+execute in minecraft:overworld if block -85 213 -41 minecraft:light[level=12] run setblock -85 213 -41 minecraft:air
+execute in minecraft:overworld if block -85 214 -35 minecraft:light[level=12] run setblock -85 214 -35 minecraft:air
+execute in minecraft:overworld if block -84 210 -62 minecraft:light[level=12] run setblock -84 210 -62 minecraft:air
+execute in minecraft:overworld if block -84 213 -43 minecraft:light[level=12] run setblock -84 213 -43 minecraft:air
+execute in minecraft:overworld if block -84 213 -37 minecraft:light[level=12] run setblock -84 213 -37 minecraft:air
+execute in minecraft:overworld if block -83 213 -39 minecraft:light[level=12] run setblock -83 213 -39 minecraft:air
+execute in minecraft:overworld if block -82 213 -44 minecraft:light[level=12] run setblock -82 213 -44 minecraft:air
+execute in minecraft:overworld if block -82 214 -36 minecraft:light[level=12] run setblock -82 214 -36 minecraft:air
+execute in minecraft:overworld if block -82 214 -33 minecraft:light[level=12] run setblock -82 214 -33 minecraft:air
+execute in minecraft:overworld if block -81 88 -35 minecraft:light[level=12] run setblock -81 88 -35 minecraft:air
+execute in minecraft:overworld if block -81 213 -48 minecraft:light[level=12] run setblock -81 213 -48 minecraft:air
+execute in minecraft:overworld if block -81 215 -50 minecraft:light[level=12] run setblock -81 215 -50 minecraft:air
+execute in minecraft:overworld if block -80 213 -45 minecraft:light[level=12] run setblock -80 213 -45 minecraft:air
+execute in minecraft:overworld if block -79 87 -37 minecraft:light[level=12] run setblock -79 87 -37 minecraft:air
+execute in minecraft:overworld if block -79 213 -47 minecraft:light[level=12] run setblock -79 213 -47 minecraft:air
+execute in minecraft:overworld if block -79 214 -39 minecraft:light[level=12] run setblock -79 214 -39 minecraft:air
+execute in minecraft:overworld if block -77 87 -39 minecraft:light[level=12] run setblock -77 87 -39 minecraft:air
+execute in minecraft:overworld if block -77 205 -34 minecraft:light[level=12] run setblock -77 205 -34 minecraft:air
+execute in minecraft:overworld if block -77 214 -41 minecraft:light[level=12] run setblock -77 214 -41 minecraft:air
+execute in minecraft:overworld if block -76 214 -47 minecraft:light[level=12] run setblock -76 214 -47 minecraft:air
+execute in minecraft:overworld if block -76 214 -39 minecraft:light[level=12] run setblock -76 214 -39 minecraft:air
+execute in minecraft:overworld if block -76 216 -52 minecraft:light[level=12] run setblock -76 216 -52 minecraft:air
+execute in minecraft:overworld if block -75 87 -41 minecraft:light[level=12] run setblock -75 87 -41 minecraft:air
+execute in minecraft:overworld if block -75 89 -33 minecraft:light[level=12] run setblock -75 89 -33 minecraft:air
+execute in minecraft:overworld if block -75 214 -37 minecraft:light[level=12] run setblock -75 214 -37 minecraft:air
+execute in minecraft:overworld if block -74 89 -36 minecraft:light[level=12] run setblock -74 89 -36 minecraft:air
+execute in minecraft:overworld if block -74 205 -34 minecraft:light[level=12] run setblock -74 205 -34 minecraft:air
+execute in minecraft:overworld if block -74 214 -49 minecraft:light[level=12] run setblock -74 214 -49 minecraft:air
+execute in minecraft:overworld if block -73 87 -42 minecraft:light[level=12] run setblock -73 87 -42 minecraft:air
+execute in minecraft:overworld if block -73 88 -39 minecraft:light[level=12] run setblock -73 88 -39 minecraft:air
+execute in minecraft:overworld if block -73 206 -35 minecraft:light[level=12] run setblock -73 206 -35 minecraft:air
+execute in minecraft:overworld if block -73 213 -51 minecraft:light[level=12] run setblock -73 213 -51 minecraft:air
+execute in minecraft:overworld if block -73 213 -48 minecraft:light[level=12] run setblock -73 213 -48 minecraft:air
+execute in minecraft:overworld if block -71 88 -41 minecraft:light[level=12] run setblock -71 88 -41 minecraft:air
+execute in minecraft:overworld if block -71 206 -36 minecraft:light[level=12] run setblock -71 206 -36 minecraft:air
+execute in minecraft:overworld if block -71 213 -56 minecraft:light[level=12] run setblock -71 213 -56 minecraft:air
+execute in minecraft:overworld if block -71 213 -50 minecraft:light[level=12] run setblock -71 213 -50 minecraft:air
+execute in minecraft:overworld if block -70 86 -33 minecraft:light[level=12] run setblock -70 86 -33 minecraft:air
+execute in minecraft:overworld if block -69 87 -45 minecraft:light[level=12] run setblock -69 87 -45 minecraft:air
+execute in minecraft:overworld if block -69 88 -42 minecraft:light[level=12] run setblock -69 88 -42 minecraft:air
+execute in minecraft:overworld if block -69 212 -58 minecraft:light[level=12] run setblock -69 212 -58 minecraft:air
+execute in minecraft:overworld if block -69 213 -49 minecraft:light[level=12] run setblock -69 213 -49 minecraft:air
+execute in minecraft:overworld if block -68 213 -51 minecraft:light[level=12] run setblock -68 213 -51 minecraft:air
+execute in minecraft:overworld if block -68 213 -43 minecraft:light[level=12] run setblock -68 213 -43 minecraft:air
+execute in minecraft:overworld if block -67 85 -34 minecraft:light[level=12] run setblock -67 85 -34 minecraft:air
+execute in minecraft:overworld if block -67 87 -40 minecraft:light[level=12] run setblock -67 87 -40 minecraft:air
+execute in minecraft:overworld if block -67 212 -56 minecraft:light[level=12] run setblock -67 212 -56 minecraft:air
+execute in minecraft:overworld if block -66 85 -36 minecraft:light[level=12] run setblock -66 85 -36 minecraft:air
+execute in minecraft:overworld if block -66 87 -42 minecraft:light[level=12] run setblock -66 87 -42 minecraft:air
+execute in minecraft:overworld if block -66 212 -59 minecraft:light[level=12] run setblock -66 212 -59 minecraft:air
+execute in minecraft:overworld if block -66 212 -54 minecraft:light[level=12] run setblock -66 212 -54 minecraft:air
+execute in minecraft:overworld if block -66 213 -46 minecraft:light[level=12] run setblock -66 213 -46 minecraft:air
+execute in minecraft:overworld if block -65 84 -33 minecraft:light[level=12] run setblock -65 84 -33 minecraft:air
+execute in minecraft:overworld if block -65 86 -39 minecraft:light[level=12] run setblock -65 86 -39 minecraft:air
+execute in minecraft:overworld if block -65 212 -62 minecraft:light[level=12] run setblock -65 212 -62 minecraft:air
+execute in minecraft:overworld if block -65 213 -37 minecraft:light[level=12] run setblock -65 213 -37 minecraft:air
+execute in minecraft:overworld run forceload remove -96 -64 -65 -33
+schedule function lumieres:retirer/30 2t replace

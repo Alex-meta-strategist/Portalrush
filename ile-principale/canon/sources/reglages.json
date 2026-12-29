@@ -1,0 +1,10 @@
+{
+  "prix": 500,
+  "nom": "Boutefeu",
+  "canon": [-157.0, 303.4, 34.5],
+  "pnj": [-154.5, 301, 38.5],
+  "arrivee": [-226.593, 254, 46.213],
+  "inclinaison": 45,
+  "attente_ticks": 60,
+  "vol_ticks": 85
+}

@@ -1,0 +1,13 @@
+execute positioned 28.5 61 45.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:couveciel/0 with storage coffres:t c
+execute positioned 46.5 60 29.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:couveciel/1 with storage coffres:t c
+execute positioned -5.5 59 -19.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:couveciel/2 with storage coffres:t c
+execute positioned -69.5 136 -18.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:couveciel/3 with storage coffres:t c
+execute positioned -65.5 136 -12.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:couveciel/4 with storage coffres:t c
+execute positioned -20.5 80 0.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:couveciel/5 with storage coffres:t c
+execute positioned -49.5 99 -20.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:couveciel/6 with storage coffres:t c
+execute positioned -66.5 116 5.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:couveciel/7 with storage coffres:t c
+execute positioned 71.5 137 -19.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:couveciel/8 with storage coffres:t c
+execute positioned 62.5 156 -52.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:couveciel/9 with storage coffres:t c
+execute positioned 92.5 181 -47.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:couveciel/10 with storage coffres:t c
+execute positioned 40.5 181 -47.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:couveciel/11 with storage coffres:t c
+execute positioned 51.5 181 -24.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:couveciel/12 with storage coffres:t c

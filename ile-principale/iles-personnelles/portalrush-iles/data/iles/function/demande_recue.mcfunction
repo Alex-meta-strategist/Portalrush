@@ -1,0 +1,2 @@
+$tellraw @s ["",{"text":"Brumelin : ","color":"#7CC8F0","bold":true},{"text":"$(nom)","color":"#FFD76A"},{"text":" demande à rejoindre ton île. ","color":"#E8EEF6"},{"text":"[Accepter]","color":"#9BE070","bold":true,"click_event":{"action":"run_command","command":"/trigger iles set $(j)23"}},{"text":" ","color":"#E8EEF6"},{"text":"[Refuser]","color":"#FF9080","bold":true,"click_event":{"action":"run_command","command":"/trigger iles set $(j)24"}}]
+playsound minecraft:block.note_block.chime player @s ~ ~ ~ 1 1.2

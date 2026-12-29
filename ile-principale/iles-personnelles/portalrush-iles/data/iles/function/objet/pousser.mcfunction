@@ -1,0 +1,36 @@
+# Ce qui occupe le 9e emplacement va dans une case libre.
+execute unless items entity @s container.0 * run return run function iles:objet/pousser_vers {i:0}
+execute unless items entity @s container.1 * run return run function iles:objet/pousser_vers {i:1}
+execute unless items entity @s container.2 * run return run function iles:objet/pousser_vers {i:2}
+execute unless items entity @s container.3 * run return run function iles:objet/pousser_vers {i:3}
+execute unless items entity @s container.4 * run return run function iles:objet/pousser_vers {i:4}
+execute unless items entity @s container.5 * run return run function iles:objet/pousser_vers {i:5}
+execute unless items entity @s container.6 * run return run function iles:objet/pousser_vers {i:6}
+execute unless items entity @s container.7 * run return run function iles:objet/pousser_vers {i:7}
+execute unless items entity @s container.9 * run return run function iles:objet/pousser_vers {i:9}
+execute unless items entity @s container.10 * run return run function iles:objet/pousser_vers {i:10}
+execute unless items entity @s container.11 * run return run function iles:objet/pousser_vers {i:11}
+execute unless items entity @s container.12 * run return run function iles:objet/pousser_vers {i:12}
+execute unless items entity @s container.13 * run return run function iles:objet/pousser_vers {i:13}
+execute unless items entity @s container.14 * run return run function iles:objet/pousser_vers {i:14}
+execute unless items entity @s container.15 * run return run function iles:objet/pousser_vers {i:15}
+execute unless items entity @s container.16 * run return run function iles:objet/pousser_vers {i:16}
+execute unless items entity @s container.18 * run return run function iles:objet/pousser_vers {i:18}
+execute unless items entity @s container.19 * run return run function iles:objet/pousser_vers {i:19}
+execute unless items entity @s container.20 * run return run function iles:objet/pousser_vers {i:20}
+execute unless items entity @s container.21 * run return run function iles:objet/pousser_vers {i:21}
+execute unless items entity @s container.22 * run return run function iles:objet/pousser_vers {i:22}
+execute unless items entity @s container.23 * run return run function iles:objet/pousser_vers {i:23}
+execute unless items entity @s container.24 * run return run function iles:objet/pousser_vers {i:24}
+execute unless items entity @s container.25 * run return run function iles:objet/pousser_vers {i:25}
+execute unless items entity @s container.26 * run return run function iles:objet/pousser_vers {i:26}
+execute unless items entity @s container.27 * run return run function iles:objet/pousser_vers {i:27}
+execute unless items entity @s container.28 * run return run function iles:objet/pousser_vers {i:28}
+execute unless items entity @s container.29 * run return run function iles:objet/pousser_vers {i:29}
+execute unless items entity @s container.30 * run return run function iles:objet/pousser_vers {i:30}
+execute unless items entity @s container.31 * run return run function iles:objet/pousser_vers {i:31}
+execute unless items entity @s container.32 * run return run function iles:objet/pousser_vers {i:32}
+execute unless items entity @s container.33 * run return run function iles:objet/pousser_vers {i:33}
+execute unless items entity @s container.34 * run return run function iles:objet/pousser_vers {i:34}
+execute unless items entity @s container.35 * run return run function iles:objet/pousser_vers {i:35}
+scoreboard players set #place iles.var 0

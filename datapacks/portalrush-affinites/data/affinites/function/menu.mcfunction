@@ -1,0 +1,1 @@
+tellraw @s ["",{text:"  Affinités  ",color:"gray"},{text:"[Mes scores]",color:"gold",click_event:{action:"run_command",command:"/function affinites:voir"}}," ",{text:"[Qui bat qui]",color:"aqua",click_event:{action:"run_command",command:"/function affinites:regles"}}]

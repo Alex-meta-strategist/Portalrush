@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:display_context","cases":[{"when":"gui","model":{"type":"minecraft:model","model":"clignombre:item/icones/patte_crachesoie"}}],"fallback":{"type":"minecraft:model","model":"clignombre:item/armes/patte_crachesoie"}}}

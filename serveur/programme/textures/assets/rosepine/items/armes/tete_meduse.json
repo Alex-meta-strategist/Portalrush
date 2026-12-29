@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:display_context","cases":[{"when":"gui","model":{"type":"minecraft:model","model":"rosepine:item/icones/tete_meduse"}}],"fallback":{"type":"minecraft:model","model":"rosepine:item/armes/tete_meduse"}}}

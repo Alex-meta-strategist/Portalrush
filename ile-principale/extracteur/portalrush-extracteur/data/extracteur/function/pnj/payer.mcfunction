@@ -1,0 +1,5 @@
+tag @s remove ext.pret
+scoreboard players operation @s skycoins -= #prix ext.var
+give @s minecraft:carrot_on_a_stick[minecraft:item_model="extracteur:extracteur",minecraft:item_name={"text":"Extracteur","color":"#E8B060"},minecraft:lore=[{"text":"Clic droit sur ton île personnelle : le lancer.","color":"#D8DDE6","italic":false},{"text":"Il s'installe là où il tombe.","color":"#D8DDE6","italic":false},{"text":"Change l'équipement à affinités en cristaux.","color":"#D8DDE6","italic":false}],minecraft:custom_data={extracteur:1b},minecraft:max_stack_size=1,minecraft:rarity="epic",minecraft:unbreakable={},minecraft:tooltip_display={"hidden_components":["minecraft:unbreakable"]}]
+tellraw @s ["",{"text":"Facette : ","color":"#C58BFF","bold":true},{"text":"Marché conclu ! ","color":"#D8DDE6"},{"text":"-10 000 Skycoins","color":"#FFD76A"},{"text":". Lance-le sur ton île, puis apporte tes cristaux à la table de sertissage de l'Artisanat.","color":"#D8DDE6"}]
+playsound minecraft:entity.player.levelup master @s ~ ~ ~ 0.6 1.4

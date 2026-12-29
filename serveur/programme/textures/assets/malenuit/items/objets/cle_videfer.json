@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:display_context","cases":[{"when":"gui","model":{"type":"minecraft:model","model":"malenuit:item/icones/cle_videfer"}}],"fallback":{"type":"minecraft:model","model":"malenuit:item/objets/cle_videfer"}}}

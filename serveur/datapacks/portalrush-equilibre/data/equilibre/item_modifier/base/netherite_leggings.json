@@ -1,0 +1,1 @@
+{"type":"minecraft:set_components","components":{"minecraft:attribute_modifiers":[{"type":"minecraft:armor","amount":3.5,"operation":"add_value","id":"minecraft:armor.leggings","slot":"legs"},{"type":"minecraft:knockback_resistance","amount":0.10000000149011612,"id":"minecraft:armor.leggings","operation":"add_value","slot":"legs"}]}}

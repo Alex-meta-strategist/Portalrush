@@ -1,0 +1,1 @@
+{"gui_light": "front", "textures": {"0": "affinites:item/panneau", "particle": "affinites:item/panneau"}, "elements": [{"from": [-14.0, 0.75, 8.0], "to": [30.0, 10.5, 8.0], "shade": false, "faces": {"south": {"uv": [0.0, 0.0, 16.0, 16.0], "texture": "#0"}}}], "display": {"gui": {"scale": [4, 4, 4], "translation": [-72, -80, 0]}}}

@@ -13,13 +13,14 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+HORS = {".git", "serveur", "ile-principale"}          # ce qui ne vit que sur le serveur, avec toutes les îles à la fois
 NOM = r"[a-z0-9_.-]+:[a-z0-9_./-]+"
 
 
 def lire(dossiers):
     """Recense tout ce qui existe."""
     existe, etiquettes, textes, problemes = defaultdict(set), defaultdict(list), {}, []
-    for paquet in sorted(p.parent for d in dossiers for p in Path(d).rglob("pack.mcmeta") if ".git" not in p.parts):
+    for paquet in sorted(p.parent for d in dossiers for p in Path(d).rglob("pack.mcmeta") if not HORS & set(p.relative_to(d).parts)):
         for f in sorted(q for q in paquet.rglob("*") if q.is_file()):
             parties = f.relative_to(paquet).parts
             if parties[0] not in ("data", "assets") or len(parties) < 4:
@@ -77,7 +78,8 @@ def verifier(dossiers):
             for nom in re.findall(rf'"value": ?"({NOM})"', texte):
                 attendre("loot_table", nom, f)
         elif "items" in f.parts:
-            attendre("models", json.loads(texte)["model"]["model"], f)
+            m = json.loads(texte)["model"].get("model")          # un objet peut avoir un modèle composé
+            if m: attendre("models", m, f)
         elif "models" in f.parts:
             for nom in json.loads(texte).get("textures", {}).values():
                 attendre("textures", nom, f)

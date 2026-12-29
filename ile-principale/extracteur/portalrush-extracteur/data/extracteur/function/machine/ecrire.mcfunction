@@ -1,0 +1,1 @@
+$execute positioned ~ ~1 ~ as @e[type=minecraft:text_display,tag=ext.texte,distance=..3] if score @s ext.m = #m ext.var run data modify entity @s text set value [{"text":"Extraction\n","color":"#E8B060","bold":true},{"text":"$(a)","color":"#FFD76A"},{"text":"$(b)","color":"#5A5060"}]

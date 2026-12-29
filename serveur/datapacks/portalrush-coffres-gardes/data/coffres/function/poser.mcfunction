@@ -1,0 +1,1 @@
+$summon minecraft:item_display ~ ~1.35 ~ {Tags:["coffres.icone"],billboard:"center",brightness:{sky:15,block:15},view_range:0.6f,item:{id:"minecraft:paper",count:1,components:{"minecraft:item_model":"coffres:$(icone)"}},item_display:"none",transformation:{translation:[0f,0f,0f],left_rotation:[0f,0f,0f,1f],scale:[0.7f,0.7f,0.7f],right_rotation:[0f,0f,0f,1f]}}

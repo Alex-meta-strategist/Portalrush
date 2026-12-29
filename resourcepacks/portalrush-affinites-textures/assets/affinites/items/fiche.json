@@ -1,0 +1,4041 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": "gui",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "affinites:item/fiche"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "affinites:item/panneau"
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 0,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_10"
+                  }
+                },
+                {
+                  "threshold": 11,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_11"
+                  }
+                },
+                {
+                  "threshold": 12,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_12"
+                  }
+                },
+                {
+                  "threshold": 13,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_13"
+                  }
+                },
+                {
+                  "threshold": 14,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_14"
+                  }
+                },
+                {
+                  "threshold": 15,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_15"
+                  }
+                },
+                {
+                  "threshold": 16,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_16"
+                  }
+                },
+                {
+                  "threshold": 17,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_17"
+                  }
+                },
+                {
+                  "threshold": 18,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_18"
+                  }
+                },
+                {
+                  "threshold": 19,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_19"
+                  }
+                },
+                {
+                  "threshold": 20,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_20"
+                  }
+                },
+                {
+                  "threshold": 21,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_21"
+                  }
+                },
+                {
+                  "threshold": 22,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_22"
+                  }
+                },
+                {
+                  "threshold": 23,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_23"
+                  }
+                },
+                {
+                  "threshold": 24,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_24"
+                  }
+                },
+                {
+                  "threshold": 25,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_25"
+                  }
+                },
+                {
+                  "threshold": 26,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_26"
+                  }
+                },
+                {
+                  "threshold": 27,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_27"
+                  }
+                },
+                {
+                  "threshold": 28,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_28"
+                  }
+                },
+                {
+                  "threshold": 29,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_29"
+                  }
+                },
+                {
+                  "threshold": 30,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_30"
+                  }
+                },
+                {
+                  "threshold": 31,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_31"
+                  }
+                },
+                {
+                  "threshold": 32,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_32"
+                  }
+                },
+                {
+                  "threshold": 33,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_33"
+                  }
+                },
+                {
+                  "threshold": 34,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_34"
+                  }
+                },
+                {
+                  "threshold": 35,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_35"
+                  }
+                },
+                {
+                  "threshold": 36,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_barre_36"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 1,
+              "entries": [
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie0_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie0_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie0_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie0_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie0_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie0_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie0_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie0_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie0_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 2,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie1_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie1_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie1_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie1_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie1_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie1_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie1_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie1_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie1_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie1_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 3,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie2_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie2_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie2_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie2_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie2_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie2_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie2_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie2_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie2_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_vie2_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 4,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points0_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points0_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points0_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points0_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points0_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points0_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points0_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points0_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points0_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points0_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 5,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points1_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points1_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points1_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points1_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points1_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points1_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points1_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points1_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points1_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points1_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 6,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points2_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points2_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points2_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points2_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points2_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points2_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points2_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points2_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points2_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_points2_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 7,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats0_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats0_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats0_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats0_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats0_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats0_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats0_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats0_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats0_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats0_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats0_10"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 8,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats1_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats1_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats1_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats1_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats1_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats1_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats1_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats1_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats1_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats1_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats1_10"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 9,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats2_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats2_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats2_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats2_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats2_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats2_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats2_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats2_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats2_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats2_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/nether_degats2_10"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 10,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_10"
+                  }
+                },
+                {
+                  "threshold": 11,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_11"
+                  }
+                },
+                {
+                  "threshold": 12,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_12"
+                  }
+                },
+                {
+                  "threshold": 13,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_13"
+                  }
+                },
+                {
+                  "threshold": 14,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_14"
+                  }
+                },
+                {
+                  "threshold": 15,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_15"
+                  }
+                },
+                {
+                  "threshold": 16,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_16"
+                  }
+                },
+                {
+                  "threshold": 17,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_17"
+                  }
+                },
+                {
+                  "threshold": 18,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_18"
+                  }
+                },
+                {
+                  "threshold": 19,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_19"
+                  }
+                },
+                {
+                  "threshold": 20,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_20"
+                  }
+                },
+                {
+                  "threshold": 21,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_21"
+                  }
+                },
+                {
+                  "threshold": 22,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_22"
+                  }
+                },
+                {
+                  "threshold": 23,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_23"
+                  }
+                },
+                {
+                  "threshold": 24,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_24"
+                  }
+                },
+                {
+                  "threshold": 25,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_25"
+                  }
+                },
+                {
+                  "threshold": 26,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_26"
+                  }
+                },
+                {
+                  "threshold": 27,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_27"
+                  }
+                },
+                {
+                  "threshold": 28,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_28"
+                  }
+                },
+                {
+                  "threshold": 29,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_29"
+                  }
+                },
+                {
+                  "threshold": 30,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_30"
+                  }
+                },
+                {
+                  "threshold": 31,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_31"
+                  }
+                },
+                {
+                  "threshold": 32,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_32"
+                  }
+                },
+                {
+                  "threshold": 33,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_33"
+                  }
+                },
+                {
+                  "threshold": 34,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_34"
+                  }
+                },
+                {
+                  "threshold": 35,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_35"
+                  }
+                },
+                {
+                  "threshold": 36,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_barre_36"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 11,
+              "entries": [
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie0_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie0_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie0_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie0_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie0_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie0_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie0_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie0_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie0_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 12,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie1_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie1_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie1_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie1_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie1_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie1_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie1_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie1_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie1_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie1_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 13,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie2_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie2_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie2_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie2_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie2_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie2_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie2_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie2_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie2_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_vie2_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 14,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points0_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points0_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points0_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points0_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points0_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points0_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points0_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points0_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points0_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points0_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 15,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points1_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points1_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points1_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points1_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points1_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points1_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points1_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points1_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points1_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points1_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 16,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points2_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points2_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points2_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points2_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points2_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points2_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points2_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points2_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points2_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_points2_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 17,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats0_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats0_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats0_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats0_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats0_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats0_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats0_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats0_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats0_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats0_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats0_10"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 18,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats1_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats1_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats1_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats1_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats1_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats1_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats1_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats1_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats1_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats1_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats1_10"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 19,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats2_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats2_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats2_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats2_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats2_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats2_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats2_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats2_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats2_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats2_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/end_degats2_10"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 20,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_10"
+                  }
+                },
+                {
+                  "threshold": 11,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_11"
+                  }
+                },
+                {
+                  "threshold": 12,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_12"
+                  }
+                },
+                {
+                  "threshold": 13,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_13"
+                  }
+                },
+                {
+                  "threshold": 14,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_14"
+                  }
+                },
+                {
+                  "threshold": 15,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_15"
+                  }
+                },
+                {
+                  "threshold": 16,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_16"
+                  }
+                },
+                {
+                  "threshold": 17,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_17"
+                  }
+                },
+                {
+                  "threshold": 18,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_18"
+                  }
+                },
+                {
+                  "threshold": 19,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_19"
+                  }
+                },
+                {
+                  "threshold": 20,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_20"
+                  }
+                },
+                {
+                  "threshold": 21,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_21"
+                  }
+                },
+                {
+                  "threshold": 22,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_22"
+                  }
+                },
+                {
+                  "threshold": 23,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_23"
+                  }
+                },
+                {
+                  "threshold": 24,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_24"
+                  }
+                },
+                {
+                  "threshold": 25,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_25"
+                  }
+                },
+                {
+                  "threshold": 26,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_26"
+                  }
+                },
+                {
+                  "threshold": 27,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_27"
+                  }
+                },
+                {
+                  "threshold": 28,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_28"
+                  }
+                },
+                {
+                  "threshold": 29,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_29"
+                  }
+                },
+                {
+                  "threshold": 30,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_30"
+                  }
+                },
+                {
+                  "threshold": 31,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_31"
+                  }
+                },
+                {
+                  "threshold": 32,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_32"
+                  }
+                },
+                {
+                  "threshold": 33,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_33"
+                  }
+                },
+                {
+                  "threshold": 34,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_34"
+                  }
+                },
+                {
+                  "threshold": 35,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_35"
+                  }
+                },
+                {
+                  "threshold": 36,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_barre_36"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 21,
+              "entries": [
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie0_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie0_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie0_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie0_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie0_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie0_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie0_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie0_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie0_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 22,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie1_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie1_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie1_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie1_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie1_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie1_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie1_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie1_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie1_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie1_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 23,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie2_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie2_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie2_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie2_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie2_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie2_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie2_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie2_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie2_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_vie2_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 24,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points0_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points0_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points0_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points0_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points0_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points0_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points0_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points0_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points0_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points0_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 25,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points1_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points1_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points1_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points1_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points1_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points1_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points1_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points1_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points1_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points1_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 26,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points2_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points2_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points2_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points2_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points2_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points2_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points2_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points2_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points2_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_points2_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 27,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats0_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats0_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats0_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats0_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats0_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats0_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats0_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats0_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats0_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats0_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats0_10"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 28,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats1_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats1_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats1_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats1_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats1_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats1_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats1_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats1_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats1_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats1_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats1_10"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 29,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats2_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats2_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats2_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats2_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats2_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats2_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats2_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats2_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats2_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats2_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sift_degats2_10"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 30,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_10"
+                  }
+                },
+                {
+                  "threshold": 11,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_11"
+                  }
+                },
+                {
+                  "threshold": 12,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_12"
+                  }
+                },
+                {
+                  "threshold": 13,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_13"
+                  }
+                },
+                {
+                  "threshold": 14,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_14"
+                  }
+                },
+                {
+                  "threshold": 15,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_15"
+                  }
+                },
+                {
+                  "threshold": 16,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_16"
+                  }
+                },
+                {
+                  "threshold": 17,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_17"
+                  }
+                },
+                {
+                  "threshold": 18,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_18"
+                  }
+                },
+                {
+                  "threshold": 19,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_19"
+                  }
+                },
+                {
+                  "threshold": 20,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_20"
+                  }
+                },
+                {
+                  "threshold": 21,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_21"
+                  }
+                },
+                {
+                  "threshold": 22,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_22"
+                  }
+                },
+                {
+                  "threshold": 23,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_23"
+                  }
+                },
+                {
+                  "threshold": 24,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_24"
+                  }
+                },
+                {
+                  "threshold": 25,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_25"
+                  }
+                },
+                {
+                  "threshold": 26,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_26"
+                  }
+                },
+                {
+                  "threshold": 27,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_27"
+                  }
+                },
+                {
+                  "threshold": 28,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_28"
+                  }
+                },
+                {
+                  "threshold": 29,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_29"
+                  }
+                },
+                {
+                  "threshold": 30,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_30"
+                  }
+                },
+                {
+                  "threshold": 31,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_31"
+                  }
+                },
+                {
+                  "threshold": 32,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_32"
+                  }
+                },
+                {
+                  "threshold": 33,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_33"
+                  }
+                },
+                {
+                  "threshold": 34,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_34"
+                  }
+                },
+                {
+                  "threshold": 35,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_35"
+                  }
+                },
+                {
+                  "threshold": 36,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_barre_36"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 31,
+              "entries": [
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie0_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie0_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie0_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie0_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie0_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie0_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie0_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie0_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie0_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 32,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie1_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie1_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie1_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie1_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie1_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie1_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie1_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie1_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie1_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie1_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 33,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie2_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie2_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie2_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie2_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie2_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie2_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie2_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie2_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie2_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_vie2_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 34,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points0_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points0_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points0_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points0_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points0_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points0_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points0_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points0_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points0_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points0_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 35,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points1_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points1_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points1_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points1_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points1_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points1_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points1_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points1_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points1_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points1_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 36,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points2_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points2_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points2_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points2_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points2_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points2_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points2_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points2_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points2_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_points2_9"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 37,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats0_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats0_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats0_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats0_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats0_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats0_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats0_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats0_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats0_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats0_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats0_10"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 38,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats1_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats1_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats1_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats1_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats1_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats1_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats1_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats1_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats1_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats1_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats1_10"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 39,
+              "entries": [
+                {
+                  "threshold": 0,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats2_0"
+                  }
+                },
+                {
+                  "threshold": 1,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats2_1"
+                  }
+                },
+                {
+                  "threshold": 2,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats2_2"
+                  }
+                },
+                {
+                  "threshold": 3,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats2_3"
+                  }
+                },
+                {
+                  "threshold": 4,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats2_4"
+                  }
+                },
+                {
+                  "threshold": 5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats2_5"
+                  }
+                },
+                {
+                  "threshold": 6,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats2_6"
+                  }
+                },
+                {
+                  "threshold": 7,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats2_7"
+                  }
+                },
+                {
+                  "threshold": 8,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats2_8"
+                  }
+                },
+                {
+                  "threshold": 9,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats2_9"
+                  }
+                },
+                {
+                  "threshold": 10,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "affinites:item/valeur/sculk_degats2_10"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "affinites:item/fiche"
+    }
+  },
+  "oversized_in_gui": true
+}

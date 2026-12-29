@@ -1,0 +1,5 @@
+{
+  "seuil_sift": 50,
+  "saut_niveau": 1,
+  "chute_en_plus": 5
+}

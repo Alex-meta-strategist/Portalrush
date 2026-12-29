@@ -1,0 +1,43 @@
+{
+  "membres_max": 8,
+  "demi_taille": 128,
+  "minutes_entre_deux_creations": 2,
+  "generateur": {
+    "_note": "un objet par seconde ; parts sur le total",
+    "cobblestone": 870,
+    "coal": 50,
+    "raw_iron": 35,
+    "raw_copper": 22,
+    "redstone": 10,
+    "raw_gold": 6,
+    "lapis_lazuli": 5,
+    "diamond": 1,
+    "emerald": 1
+  },
+  "passeur": {
+    "nom": "Brumelin",
+    "x": -3.5,
+    "y": 300,
+    "z": 209.5,
+    "orientation": -140
+  },
+  "bout_du_ponton": {
+    "x": -20,
+    "y": 301,
+    "z": 220,
+    "dx": 3,
+    "dy": 3,
+    "dz": 2
+  },
+  "retour_en_ville": [
+    -14.5,
+    301,
+    213.5,
+    -122
+  ],
+  "apparition_de_la_map": [
+    38,
+    302,
+    243
+  ]
+}

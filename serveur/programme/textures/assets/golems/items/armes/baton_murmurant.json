@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:display_context","cases":[{"when":"gui","model":{"type":"minecraft:model","model":"golems:item/icones/baton_murmurant"}}],"fallback":{"type":"minecraft:model","model":"golems:item/armes/baton_murmurant"}}}

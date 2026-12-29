@@ -1,0 +1,12 @@
+# Retire la fiche des coffres à portée de main.
+execute positioned ~ ~ ~ run data remove block ~ ~ ~ Items[{components:{"minecraft:custom_data":{affinites_fiche:1b}}}]
+execute positioned ~ ~ ~1 run data remove block ~ ~ ~ Items[{components:{"minecraft:custom_data":{affinites_fiche:1b}}}]
+execute positioned ~ ~ ~2 run data remove block ~ ~ ~ Items[{components:{"minecraft:custom_data":{affinites_fiche:1b}}}]
+execute positioned ~ ~ ~3 run data remove block ~ ~ ~ Items[{components:{"minecraft:custom_data":{affinites_fiche:1b}}}]
+execute positioned ~ ~ ~4 run data remove block ~ ~ ~ Items[{components:{"minecraft:custom_data":{affinites_fiche:1b}}}]
+execute positioned ~ ~ ~5 run data remove block ~ ~ ~ Items[{components:{"minecraft:custom_data":{affinites_fiche:1b}}}]
+execute positioned ~ ~ ~6 run data remove block ~ ~ ~ Items[{components:{"minecraft:custom_data":{affinites_fiche:1b}}}]
+execute positioned ~ ~ ~7 run data remove block ~ ~ ~ Items[{components:{"minecraft:custom_data":{affinites_fiche:1b}}}]
+execute positioned ~ ~ ~8 run data remove block ~ ~ ~ Items[{components:{"minecraft:custom_data":{affinites_fiche:1b}}}]
+execute positioned ~ ~ ~9 run data remove block ~ ~ ~ Items[{components:{"minecraft:custom_data":{affinites_fiche:1b}}}]
+execute positioned ~ ~ ~10 run data remove block ~ ~ ~ Items[{components:{"minecraft:custom_data":{affinites_fiche:1b}}}]

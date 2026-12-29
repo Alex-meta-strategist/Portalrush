@@ -1,0 +1,5 @@
+$data modify storage iles:tmp d.actions append value {"label":{"text":"","extra":[{"text":"","font":"iles:ui","color":"white","shadow_color":0},{"text":"$(nom)","color":"#FFF6E0"},{"text":"$(nom)","font":"iles:recul"},{"text":"","font":"iles:ui","color":"white","shadow_color":0}]},"width":150,"tooltip":"Demande à rejoindre l'île"}
+$data modify storage iles:tmp d.actions append value {"label":{"text":"","extra":[{"text":"","font":"iles:ui","color":"white","shadow_color":0},{"text":"Accepter","color":"#FFF6E0"},{"text":"","font":"iles:ui","color":"white","shadow_color":0}]},"width":100,"action":{"type":"minecraft:run_command","command":"trigger iles set $(j)23"}}
+$data modify storage iles:tmp d.actions append value {"label":{"text":"","extra":[{"text":"","font":"iles:ui","color":"white","shadow_color":0},{"text":"Refuser","color":"#FFF6E0"},{"text":"","font":"iles:ui","color":"white","shadow_color":0}]},"width":100,"action":{"type":"minecraft:run_command","command":"trigger iles set $(j)24"}}
+data remove storage iles:tmp l[0]
+execute if data storage iles:tmp l[0] run function iles:page/demande_un with storage iles:tmp l[0]
