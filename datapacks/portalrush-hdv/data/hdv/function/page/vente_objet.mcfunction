@@ -1,3 +1,6 @@
+execute if data storage hdv:tmp l[0].components."minecraft:custom_data"{affinites_fiche:1b} run return 0
+execute if data storage hdv:tmp l[0].components."minecraft:custom_data"{carnaval_marotte:1b} run return 0
+execute if data storage hdv:tmp l[0].components."minecraft:custom_data"{iles_poche:1b} run return 0
 data modify storage hdv:tmp c set value {}
 data modify storage hdv:tmp c.objet set from storage hdv:tmp l[0]
 data remove storage hdv:tmp c.objet.Slot
