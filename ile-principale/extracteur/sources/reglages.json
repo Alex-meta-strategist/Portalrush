@@ -1,0 +1,9 @@
+{
+  "prix": 10000,
+  "pnj": {"nom": "Facette", "x": -573.5, "y": 244, "z": -142.0, "orientation": 0},
+  "table": {"x": -10.5, "y": 300, "z": 173.5, "orientation": 0},
+  "secondes_par_objet": 10,
+  "points_par_cristal": 3,
+  "niveaux_max": 3,
+  "cristaux_par_niveau": 3
+}

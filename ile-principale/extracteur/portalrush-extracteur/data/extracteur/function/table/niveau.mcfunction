@@ -1,0 +1,3 @@
+$data modify storage extracteur:tmp d.body append value {"type":"minecraft:plain_message","contents":["",{"text":"Sertissage : ","color":"#D8DDE6"},{"text":"$(n)","color":"#FFD76A"},{"text":" sur 3","color":"#D8DDE6"}],"width":280}
+execute if score #niveau ext.var matches 3.. run data modify storage extracteur:tmp d.body append value {"type":"minecraft:plain_message","contents":["",{"text":"Cet équipement est au maximum.","color":"#9BE070"}],"width":280}
+$execute if score #niveau ext.var matches ..2 run data modify storage extracteur:tmp d.body append value {"type":"minecraft:plain_message","contents":["",{"text":"Prochain point d'affinité : ","color":"#D8DDE6"},{"text":"$(c)","color":"#FFD76A"},{"text":" cristaux du même élément.","color":"#D8DDE6"}],"width":280}

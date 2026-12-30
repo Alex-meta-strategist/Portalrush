@@ -1,0 +1,2 @@
+$summon minecraft:text_display ~ ~ ~ {Tags:["academie","academie.chiffre","academie.neuf"],billboard:"center",background:0,shadow:1b,view_range:.5f,teleport_duration:0,brightness:{sky:15,block:15},text:["",{text:"$(i)",font:"affinites:icones",color:"white"},{text:" $(total),$(total_d)",color:"$(c)",bold:true}],transformation:{translation:[0f,0f,0f],left_rotation:[0f,0f,0f,1f],scale:[1.3f,1.3f,1.3f],right_rotation:[0f,0f,0f,1f]}}
+execute as @e[type=minecraft:text_display,tag=academie.neuf] at @s run function academie:coup/chiffre_naitre

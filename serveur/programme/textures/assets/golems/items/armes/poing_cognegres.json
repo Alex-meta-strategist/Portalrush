@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:display_context","cases":[{"when":"gui","model":{"type":"minecraft:model","model":"golems:item/icones/poing_cognegres"}}],"fallback":{"type":"minecraft:model","model":"golems:item/armes/poing_cognegres"}}}

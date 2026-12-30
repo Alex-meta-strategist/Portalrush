@@ -4,3 +4,4 @@
 *.nbt binary
 *.mca binary
 *.dat binary
+*.cmd text eol=crlf

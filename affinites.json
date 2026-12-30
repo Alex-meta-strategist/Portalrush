@@ -1,0 +1,16 @@
+{
+  "elements": {
+    "nether": {"nom": "Nether", "couleur": "#ff7a33", "bat": "end"},
+    "end": {"nom": "End", "couleur": "#c58bff", "bat": "sift"},
+    "sift": {"nom": "Sift", "couleur": "#ff8fa8", "bat": "sculk"},
+    "sculk": {"nom": "Sculk", "couleur": "#2fd6dc", "bat": "nether"}
+  },
+  "formule": {"puissance": 0.5, "armure_par_point": 5, "armure_par_robustesse": 2},
+  "raretes": {
+    "common": {"nom": "Commun", "couleur": "#ffffff"},
+    "uncommon": {"nom": "Peu commun", "couleur": "#f2e35c"},
+    "rare": {"nom": "Rare", "couleur": "#5ee6f0"},
+    "epic": {"nom": "Épique", "couleur": "#f07af0"}
+  },
+  "niveaux": {"1": {"emblematique": {"common": 2, "uncommon": 4, "rare": 7, "epic": 10}, "secondaire": {"chance": 80, "max": 10}}}
+}

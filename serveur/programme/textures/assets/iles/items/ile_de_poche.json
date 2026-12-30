@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:display_context","cases":[{"when":"gui","model":{"type":"minecraft:model","model":"iles:item/ile_de_poche"}}],"fallback":{"type":"minecraft:model","model":"iles:item/ile_de_poche_3d"}}}

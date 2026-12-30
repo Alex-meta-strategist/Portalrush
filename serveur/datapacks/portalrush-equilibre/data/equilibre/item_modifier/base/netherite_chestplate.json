@@ -1,0 +1,1 @@
+{"type":"minecraft:set_components","components":{"minecraft:attribute_modifiers":[{"type":"minecraft:armor","amount":5,"operation":"add_value","id":"minecraft:armor.chestplate","slot":"chest"},{"type":"minecraft:knockback_resistance","amount":0.10000000149011612,"id":"minecraft:armor.chestplate","operation":"add_value","slot":"chest"}]}}

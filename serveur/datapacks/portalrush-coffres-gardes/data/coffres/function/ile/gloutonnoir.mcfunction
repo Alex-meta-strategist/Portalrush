@@ -1,0 +1,17 @@
+execute positioned -25.5 216 10.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/2 with storage coffres:t c
+execute positioned 27.5 194 1.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/3 with storage coffres:t c
+execute positioned -28.5 172 2.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/4 with storage coffres:t c
+execute positioned 28.5 150 7.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/5 with storage coffres:t c
+execute positioned -38.5 126 20.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/6 with storage coffres:t c
+execute positioned 39.5 99 -19.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/7 with storage coffres:t c
+execute positioned 29.5 99 29.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/8 with storage coffres:t c
+execute positioned -8.5 99 41.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/9 with storage coffres:t c
+execute positioned -42.5 99 -19.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/10 with storage coffres:t c
+execute positioned -42.5 86 -30.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/11 with storage coffres:t c
+execute positioned 0.5 63 -48.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/12 with storage coffres:t c
+execute positioned 42.5 34 -5.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/13 with storage coffres:t c
+execute positioned 8.5 27 26.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/14 with storage coffres:t c
+execute positioned -26.5 27 -4.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/15 with storage coffres:t c
+execute positioned 17.5 27 -19.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/16 with storage coffres:t c
+execute positioned 6.5 9 2.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/17 with storage coffres:t c
+execute positioned -6.5 9 2.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:gloutonnoir/18 with storage coffres:t c

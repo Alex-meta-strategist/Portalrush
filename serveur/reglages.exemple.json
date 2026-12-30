@@ -1,0 +1,94 @@
+{
+  "depots": {
+    "socle": "Alex-meta-strategist/Portalrush",
+    "pierrame": "Alex-meta-strategist/Portalrush-pierrame",
+    "golems": "Alex-meta-strategist/Portalrush-golems",
+    "rosepine": "Alex-meta-strategist/Portalrush-rosepine",
+    "gloutonnoir": "Alex-meta-strategist/Portalrush-gloutonnoir",
+    "malenuit": "Alex-meta-strategist/Portalrush-malenuit",
+    "clignombre": "Alex-meta-strategist/Portalrush-clignombre",
+    "termitaille": "Alex-meta-strategist/Portalrush-termitaille",
+    "couveciel": "Alex-meta-strategist/Portalrush-couveciel"
+  },
+  "copies_par_ile": 100,
+  "copies_d_avance": 3,
+  "distance_des_monstres": 48,
+  "portails": {
+    "pierrame": {
+      "axe": "z",
+      "x": 157,
+      "y": 299,
+      "z": 11,
+      "rx": -4,
+      "rz": 0,
+      "yaw": 90
+    },
+    "golems": {
+      "axe": "x",
+      "x": 70,
+      "y": 299,
+      "z": -123,
+      "rx": 0,
+      "rz": 4,
+      "yaw": 0
+    },
+    "rosepine": {
+      "axe": "z",
+      "x": -157,
+      "y": 301,
+      "z": -43,
+      "rx": 4,
+      "rz": 0,
+      "yaw": -90
+    },
+    "gloutonnoir": {
+      "axe": "z",
+      "x": -126,
+      "y": 298,
+      "z": 82,
+      "rx": 4,
+      "rz": 0,
+      "yaw": -90
+    },
+    "malenuit": {
+      "axe": "z",
+      "x": -149,
+      "y": 253,
+      "z": 59,
+      "rx": -4,
+      "rz": 0,
+      "yaw": 90
+    },
+    "clignombre": {
+      "axe": "z",
+      "x": -148,
+      "y": 253,
+      "z": -28,
+      "rx": -10,
+      "rz": 0,
+      "yaw": 90
+    },
+    "termitaille": {
+      "axe": "z",
+      "x": -353,
+      "y": 247,
+      "z": -163,
+      "rx": 4,
+      "rz": 0,
+      "yaw": -90
+    },
+    "couveciel": {
+      "axe": "z",
+      "x": 184,
+      "y": 253,
+      "z": -107,
+      "rx": -4,
+      "rz": 0,
+      "yaw": 90
+    }
+  },
+  "horizon": "",
+  "adresse_du_pack": "",
+  "port_du_pack": 25580,
+  "adresse_publique": "127.0.0.1"
+}

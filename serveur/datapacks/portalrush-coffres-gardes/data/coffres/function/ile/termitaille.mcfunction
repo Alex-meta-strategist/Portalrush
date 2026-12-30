@@ -1,0 +1,16 @@
+execute positioned 18.5 101 101.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/0 with storage coffres:t c
+execute positioned -25.5 101 87.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/1 with storage coffres:t c
+execute positioned -11.5 101 79.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/2 with storage coffres:t c
+execute positioned -45.5 93 27.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/3 with storage coffres:t c
+execute positioned -27.5 93 13.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/4 with storage coffres:t c
+execute positioned 44.5 87 -2.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/5 with storage coffres:t c
+execute positioned 28.5 87 10.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/6 with storage coffres:t c
+execute positioned 28.5 87 -18.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/7 with storage coffres:t c
+execute positioned -44.5 80 -33.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/8 with storage coffres:t c
+execute positioned -39.5 80 -58.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/9 with storage coffres:t c
+execute positioned -9.5 80 -36.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/10 with storage coffres:t c
+execute positioned 46.5 73 -69.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/11 with storage coffres:t c
+execute positioned 28.5 72 -88.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/12 with storage coffres:t c
+execute positioned 37.5 73 -60.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/13 with storage coffres:t c
+execute positioned -22.5 65 -148.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/14 with storage coffres:t c
+execute positioned -2.5 65 -148.5 if entity @a[gamemode=!spectator,distance=..40] run function coffres:termitaille/15 with storage coffres:t c

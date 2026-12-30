@@ -1,0 +1,31 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "": 2
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "donjons:font/coeur.png",
+   "height": 8,
+   "ascent": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "reference",
+   "id": "minecraft:include/space"
+  },
+  {
+   "type": "reference",
+   "id": "minecraft:include/default"
+  },
+  {
+   "type": "reference",
+   "id": "minecraft:include/unifont"
+  }
+ ]
+}
