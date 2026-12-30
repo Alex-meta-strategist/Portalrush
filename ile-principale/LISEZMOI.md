@@ -4,6 +4,8 @@ Un dossier par lieu : le datapack (`portalrush-…`), prêt à copier dans `worl
 
 | Dossier | Contenu |
 |---|---|
+| [`ville`](ville) | La ville de départ, ses murailles, la montgolfière et le dirigeable |
+| [`chemins-campagne`](chemins-campagne) | Les chemins de campagne et le pont cassé |
 | [`affinites-en-ville`](affinites-en-ville) | La maison des affinités et les quatre mannequins |
 | [`arbres-plateau`](arbres-plateau) | Les saules pleureurs et les arbres morts du plateau |
 | [`canon`](canon) | Boutefeu et son canon à joueurs |

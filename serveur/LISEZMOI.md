@@ -18,11 +18,11 @@ Une île principale, et des îles-donjons derrière des portails. Chaque groupe 
 
 ## Lancer
 
-`python programme/donjons.py`, avec le chemin du serveur Horizon dans `horizon` (`reglages.json`). Les îles viennent de leurs dépôts GitHub. Un zip placé dans `donjon/telechargements/<île>.zip` passe avant.
+Sous Windows, double-clique sur `Lancer le serveur.cmd` (il faut Python). Ailleurs : `python programme/donjons.py`. Si le serveur Horizon n'est pas trouvé tout seul, mets son chemin dans `horizon` (`reglages.json`). Les îles viennent de leurs dépôts GitHub. Un zip placé dans `donjon/telechargements/<île>.zip` passe avant.
 
 ## Ce qui n'est pas publié ici
 
 - Le monde, les sauvegardes, les journaux et les données des joueurs.
 - `programme/textures/assets/minecraft/shaders/core/text.vsh`, un fichier du jeu retouché. Sans lui, le titre du groupe s'affiche au milieu au lieu d'être en haut à gauche.
 - Les quatre enchantements de dégâts retouchés de `portalrush-equilibre`, et les fichiers du jeu dont `equilibre.py` se sert (`objets-de-base.json`, `enchantements-de-base/`). Ils viennent des données de Minecraft : à extraire de ton propre jeu.
-- `portalrush-hauteur`, qui change un réglage de lumière du monde du jeu, pour la même raison.
+- `portalrush-hauteur`, le réglage `dimension_type/overworld.json` du jeu avec `height` et `logical_height` à 448, `min_y` à -64 et `ambient_light` à 0.1. **La ville en a besoin** : sans lui, tout ce qui dépasse la hauteur 319 est perdu.

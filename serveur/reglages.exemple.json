@@ -10,8 +10,8 @@
     "termitaille": "Alex-meta-strategist/Portalrush-termitaille",
     "couveciel": "Alex-meta-strategist/Portalrush-couveciel"
   },
-  "copies_par_ile": 6,
-  "copies_d_avance": 1,
+  "copies_par_ile": 100,
+  "copies_d_avance": 3,
   "distance_des_monstres": 48,
   "portails": {
     "pierrame": {
@@ -89,6 +89,6 @@
   },
   "horizon": "",
   "adresse_du_pack": "",
-  "port_du_pack": 25582,
+  "port_du_pack": 25580,
   "adresse_publique": "127.0.0.1"
 }
